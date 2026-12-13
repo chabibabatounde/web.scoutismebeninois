@@ -32,7 +32,7 @@ jobs:
           request_pty: true
           script: |
             APP_DIR=/home/scoutismebeninois/www
-            BRANCH=main
+            BRANCH=master
             cd $APP_DIR
             git fetch origin
             git checkout $BRANCH
