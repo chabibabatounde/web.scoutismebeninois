@@ -1,0 +1,366 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:24802:"Like liquor, wine, and fine spirits? The finest (and most expensive) of these are the wines from the great châteaux of the Haut-Médoc and the Right Bank appellations Saint-Émilion and Pomerol. Details. A number of Bordeaux 2016 wines have improved in the bottle since en primeur season. The best Right Bank wines are not quite at the level of 2000, but they sell for much less money and they are delicious. This is pure and classic Bordeaux. Wines from the Right Bank are known for their bold style, but because of the proportions of Merlot, they tend to be slightly smoother, with more subtle tannin. Seasoned perfectly with lovely cedarwood notes and a sprinkle of clove spice. Merlot has more tannin, body, alcohol, and a darker hue, and hails from the right bank of Bordeaux where it has been made famous by the wines of Pomerol and Saint-Émilion. On the Right Bank, Pomerol is a … This is pure and classic Bordeaux. Jon Thorsen is an independent wine consumer who has been helping millions of people (3.9 million visits in 2021 alone) find great wines without breaking the bank since 2011. On the Right Bank, in areas like St. Emilion, the wines feature Merlot and Cabernet Franc grapes Both wines start with ripe grapes, and each variety of grape is harvested, cold-soaked, and then fermented into wine on its own. Located on the Left Bank of the Gironde river, northwest of Margaux, Moulis-en-Médoc is a go-to destination for bang for buck in Bordeaux. This is pure and classic Bordeaux. The Wine Country. Plus, when to drink the wines at their best. Find top rated wines in stock at the LCBO, BCLDB, and SAQ. LCBO Wines in LCBO. Rating: 5/5 on Left Bank | 4.5/5 on the Right Bank. FREE Delivery on eligible orders. Wine from Argentina has long been associated with Malbec.And while a lot of them are very affordable and taste great (see our list below for examples) don't let that be where your exploration of Argentinean wine ends! Seasoned perfectly with lovely cedarwood notes and a sprinkle of clove spice. Competitive Prices. Where does Merlot come from? Merlot is grown and made all over the world. Merlot is grown and made all over the world. 1998 Bordeaux Wine – Sublime Bordeaux wine was produced in Pomerol and St. Emilion. A delicious elegance delivers the crisp dark red berry fruit. Merlot is the principal variety of the Right Bank; Cabernet Franc adds structure and complexity to Merlot, creating wines that are concentrated, supple, and more imminently ready for drinking, compared with their Left Bank counterparts. A delicious elegance delivers the crisp dark red berry fruit. On the Right Bank, in areas like St. Emilion, the wines feature Merlot and Cabernet Franc grapes Both wines start with ripe grapes, and each variety of grape is harvested, cold-soaked, and then fermented into wine on its own. Learn more . The majority of Bordeaux wines (nearly 90 percent of production volume) are the dry, medium- and full-bodied red Bordeaux Blends that established its reputation. Like liquor, wine, and fine spirits? The two prevailing red wine-producing subregions of Bordeaux are aptly referred to as … Using ratings from members and professional wine critics we can help you find the right wine for the right price, right now. #4 Merlot and Cabernet Franc are the two most important grapes used to produce wine in Pomerol. The Libournais area, or “Right Bank” as it’s informally named, makes wines with Merlot as the primary blending grape. Merlot makes a very tasty wine, period.You may not realize it, but wine made from merlot grapes is probably your favorite wine. The finest (and most expensive) of these are the wines from the great châteaux of the Haut-Médoc and the Right Bank appellations Saint-Émilion and Pomerol. The best Médoc red wines since 2010 as a general rule, although several estates also produced excellent 2015s, especially in Margaux and southern parts of Médoc and Left Bank in general. Plus, when to drink the wines at their best. Its origins are often traced to Bordeaux, where the Right Bank is home to Merlot-based red wines that connoisseurs and collectors clamor for. Learn more . Intensely aromatic, it is fruity and spicy, with a brilliant deep ruby red color. Wine merchants since 1978. Bordeaux. Bordeaux winemakers may use the two regional appellations throughout the entire wine region; however, approximately half of the Bordeaux vineyard is specifically designated under Bordeaux and Bordeaux Supérieur AOCs. This is drinking brilliantly now - and tradit...(read more) L&S Tasting Notes for Bordeaux Blends. Where does Merlot come from? Argentinean Wine - The Best Wines From Argentina. ... Made with consultation from the Mitjavile family, who own renowned chateaux on Bordeaux's Right Bank, Favière is fermented in oak and aged for 18 months it's step up from its peers. Merlot makes a very tasty wine, period.You may not realize it, but wine made from merlot grapes is probably your favorite wine. The Libournais area, or “Right Bank” as it’s informally named, makes wines with Merlot as the primary blending grape. At Mr. Wheeler, we specialise in selling world-class wine, and we've done so since 1883. Over 85% of the wine produced in Bordeaux is red, primarily from Cabernet Sauvignon, Cabernet Franc, and Merlot grapes. A number of Bordeaux 2016 wines have improved in the bottle since en primeur season. Key appellations of the Right Bank include St. Emilion and Pomerol. On the Right Bank, in areas like St. Emilion, the wines feature Merlot and Cabernet Franc grapes Both wines start with ripe grapes, and each variety of grape is harvested, cold-soaked, and then fermented into wine on its own. Learn more about Zogby, a top tier liquor store with the best possible prices. The most well-known and sought after sub-regions including Pomerol and Saint-Emilion. The right bank received the best of the August rains (5.5 inches/140 mm in some areas), and this set the scene for a very healthy Merlot and Cabernet Franc crop, with the harvest beginning in the third week in September for Merlot and early October for Cabernet Franc. Wines from the Right Bank are known for their bold style, but because of the proportions of Merlot, they tend to be slightly smoother, with more subtle tannin. Merlot makes a very tasty wine, period.You may not realize it, but wine made from merlot grapes is probably your favorite wine. The best Médoc red wines since 2010 as a general rule, although several estates also produced excellent 2015s, especially in Margaux and southern parts of Médoc and Left Bank in general. Left vs Right bank Bordeaux: Vintages. Seasoned perfectly with lovely cedarwood notes and a sprinkle of clove spice. The best Right Bank wines are not quite at the level of 2000, but they sell for much less money and they are delicious. Find ratings for recent vintages in the Left Bank of Bordeaux, France, summing up the quality and character of the Cabernet Sauvignon–based reds, from appellations including Médoc and Pessac-Léognan. Merlot is the principal variety of the Right Bank; Cabernet Franc adds structure and complexity to Merlot, creating wines that are concentrated, supple, and more imminently ready for drinking, compared with their Left Bank counterparts. Château Angélus is a Premier Grand Cru Classé A estate on south-facing slopes in Saint-Émilion, on the right bank of the Gironde in Bordeaux. Originating in the Bordeaux region of France, merlot is classically known for producing a softer, fleshier wine than its outsized counterpoint, cabernet sauvignon, which is often blended with merlot because the merlot softens the cabernet. Find better wines by receiving personalized recommendations, reading ratings & reviews, and searching the LCBO, BCLDB, and SAQ database. Find ratings for recent vintages in the Right Bank of Bordeaux, France, summing up the quality and character of the Merlot–based reds, from appellations including Pomerol and St.-Emilion. Its origins are often traced to Bordeaux, where the Right Bank is home to Merlot-based red wines that connoisseurs and collectors clamor for. The two prevailing red wine-producing subregions of Bordeaux are aptly referred to as … The right bank received the best of the August rains (5.5 inches/140 mm in some areas), and this set the scene for a very healthy Merlot and Cabernet Franc crop, with the harvest beginning in the third week in September for Merlot and early October for Cabernet Franc. Like liquor, wine, and fine spirits? The majority of Bordeaux wines (nearly 90 percent of production volume) are the dry, medium- and full-bodied red Bordeaux Blends that established its reputation. Bordeaux Blends are dry, red wines and generally have aromas and flavors of black currant, black cherry plum, graphite, cedar and violet. Merlot has more tannin, body, alcohol, and a darker hue, and hails from the right bank of Bordeaux where it has been made famous by the wines of Pomerol and Saint-Émilion. Plus, when to drink the wines at their best. The Wine Country. Effectively half-and-half Merlot and Cabernet Franc, this is a tremendous wine. #6 Pomerol was the last of the top Bordeaux appellations to become fully planted. Details. Bordeaux 2016. Pessac Leognan offers good wines. If you're new to Reverse Wine Snob® sign up for my free … Originating in the Bordeaux region of France, merlot is classically known for producing a softer, fleshier wine than its outsized counterpoint, cabernet sauvignon, which is often blended with merlot because the merlot softens the cabernet. Located on the Left Bank of the Gironde river, northwest of Margaux, Moulis-en-Médoc is a go-to destination for bang for buck in Bordeaux. Bordeaux Blends are dry, red wines and generally have aromas and flavors of black currant, black cherry plum, graphite, cedar and violet. Cabernet-based, Left-Bank-styled wines are typically more tannic and structured, while Merlot-based wines, modeled after the Right Bank, are softer and suppler. Tasting Notes for Bordeaux Blends. Plus, when to drink the wines at their best. Sourced from a single 60-hectare estate in Périssac, in Bordeaux's Right Bank region, the AOC wine is a blend of 80% Merlot and 20% Cabernet Sauvignon. Competitive Prices. Merlot's soft plummy fruit character is often used to soften Cabernet Sauvignon in red blends, and is also a delicious single varietal wine. On the Right Bank, Pomerol is a … #4 Merlot and Cabernet Franc are the two most important grapes used to produce wine in Pomerol. 1998 Bordeaux Wine – Sublime Bordeaux wine was produced in Pomerol and St. Emilion. LCBO Wines in LCBO. We're the best Home service. This is a vintage to buy. Sourced from a single 60-hectare estate in Périssac, in Bordeaux's Right Bank region, the AOC wine is a blend of 80% Merlot and 20% Cabernet Sauvignon. Tasting Notes for Bordeaux Blends. #5 Pomerol is the smallest, major appellation in Bordeaux with close to 800 planted hectares and about 150 producers and growers. If you're new to Reverse Wine Snob® sign up for my free … Strong wines are harder to find in the Left Bank. ... Made with consultation from the Mitjavile family, who own renowned chateaux on Bordeaux's Right Bank, Favière is fermented in oak and aged for 18 months it's step up from its peers. #4 Merlot and Cabernet Franc are the two most important grapes used to produce wine in Pomerol. Find better wines by receiving personalized recommendations, reading ratings & reviews, and searching the LCBO, BCLDB, and SAQ database. Find ratings for recent vintages in the Right Bank of Bordeaux, France, summing up the quality and character of the Merlot–based reds, from appellations including Pomerol and St.-Emilion. “Right Bank” Bordeaux. Intensely aromatic, it is fruity and spicy, with a brilliant deep ruby red color. The Bordeaux region is naturally divided by the Gironde Estuary into a Left Bank area which … The two prevailing red wine-producing subregions of Bordeaux are aptly referred to as … Its origins are often traced to Bordeaux, where the Right Bank is home to Merlot-based red wines that connoisseurs and collectors clamor for. Wines from the Right Bank are known for their bold style, but because of the proportions of Merlot, they tend to be slightly smoother, with more subtle tannin. We believe wine, whether buying or drinking it, should be an experience in of itself from the moment you discover something new to the moment you sit back and admire that first sip. A delicious elegance delivers the crisp dark red berry fruit. We're the best Home service. Details. #6 Pomerol was the last of the top Bordeaux appellations to become fully planted. Bordeaux winemakers may use the two regional appellations throughout the entire wine region; however, approximately half of the Bordeaux vineyard is specifically designated under Bordeaux and Bordeaux Supérieur AOCs. With over 10,000 winegrowers and over 60 diverse growing appellations, it is no wonder that Bordeaux is the red wine round of France. ... Made with consultation from the Mitjavile family, who own renowned chateaux on Bordeaux's Right Bank, Favière is fermented in oak and aged for 18 months it's step up from its peers. The Medoc was mixed. Top Left and Right Bank Bordeaux châteaux can produce extremely long-lived wines, particularly in the right vintage conditions. Effectively half-and-half Merlot and Cabernet Franc, this is a tremendous wine. Merlot's soft plummy fruit character is often used to soften Cabernet Sauvignon in red blends, and is also a delicious single varietal wine. The Libournais area, or “Right Bank” as it’s informally named, makes wines with Merlot as the primary blending grape. Left vs Right bank Bordeaux: Vintages. Bordeaux 2016. Libournais aka “Right Bank” This area in Bordeaux is known for its red clay soils that produce bold plummy red wines with a dominance of Merlot. The right bank received the best of the August rains (5.5 inches/140 mm in some areas), and this set the scene for a very healthy Merlot and Cabernet Franc crop, with the harvest beginning in the third week in September for Merlot and early October for Cabernet Franc. Jon Thorsen is an independent wine consumer who has been helping millions of people (3.9 million visits in 2021 alone) find great wines without breaking the bank since 2011. Wine merchants since 1978. This is a vintage to buy. Learn more about Zogby, a top tier liquor store with the best possible prices. Plus, when to drink the wines at their best. Dry Merlot is the most well-known, but many consumers also love sweet Merlot, which makes sense—it's delicious! This is drinking brilliantly now - and tradit...(read more) L&S Using ratings from members and professional wine critics we can help you find the right wine for the right price, right now. The wine regions of Bordeaux are a large number of wine growing areas, differing widely in size and sometimes overlapping, which lie within the overarching wine region of Bordeaux, centred on the city of Bordeaux and covering the whole area of the Gironde department of Aquitaine.. Over 85% of the wine produced in Bordeaux is red, primarily from Cabernet Sauvignon, Cabernet Franc, and Merlot grapes. The Medoc was mixed. Intensely aromatic, it is fruity and spicy, with a brilliant deep ruby red color.  At Mr. Wheeler, we specialise in selling world-class wine, and we've done so since 1883. The majority of Bordeaux wines (nearly 90 percent of production volume) are the dry, medium- and full-bodied red Bordeaux Blends that established its reputation. Top Left and Right Bank Bordeaux châteaux can produce extremely long-lived wines, particularly in the right vintage conditions. “Right Bank” Bordeaux. 1998 Bordeaux Wine – Sublime Bordeaux wine was produced in Pomerol and St. Emilion. Bordeaux 2016. The most well-known and sought after sub-regions including Pomerol and Saint-Emilion. A UK independent fine wine merchant, we've been hand selecting the world’s most sought-after bottles for more than 15 years. Sourced from a single 60-hectare estate in Périssac, in Bordeaux's Right Bank region, the AOC wine is a blend of 80% Merlot and 20% Cabernet Sauvignon. Cabernet-based, Left-Bank-styled wines are typically more tannic and structured, while Merlot-based wines, modeled after the Right Bank, are softer and suppler. LCBO Wines in LCBO. The most well-known and sought after sub-regions including Pomerol and Saint-Emilion. Southern California's Favorite Destination for Fine Wine, Natural Wine, Artisan Spirits, Craft Beer, Gourmet Foods, Wine Accessories & Gift Ba Pessac Leognan offers good wines. Key appellations of the Right Bank include St. Emilion and Pomerol. Over 85% of the wine produced in Bordeaux is red, primarily from Cabernet Sauvignon, Cabernet Franc, and Merlot grapes. Bordeaux Blends are dry, red wines and generally have aromas and flavors of black currant, black cherry plum, graphite, cedar and violet. This is drinking brilliantly now - and tradit...(read more) L&S Find ratings for recent vintages in the Left Bank of Bordeaux, France, summing up the quality and character of the Cabernet Sauvignon–based reds, from appellations including Médoc and Pessac-Léognan. Libournais aka “Right Bank” This area in Bordeaux is known for its red clay soils that produce bold plummy red wines with a dominance of Merlot. Drink 92 Pts The Medoc was mixed. The wine regions of Bordeaux are a large number of wine growing areas, differing widely in size and sometimes overlapping, which lie within the overarching wine region of Bordeaux, centred on the city of Bordeaux and covering the whole area of the Gironde department of Aquitaine.. Our direct sourcing of wines from abroad and four decades of experience combine to bring you exceptional selection and value. Find ratings for recent vintages in the Left Bank of Bordeaux, France, summing up the quality and character of the Cabernet Sauvignon–based reds, from appellations including Médoc and Pessac-Léognan. Dry Merlot is the most well-known, but many consumers also love sweet Merlot, which makes sense—it's delicious! #6 Pomerol was the last of the top Bordeaux appellations to become fully planted. The finest (and most expensive) of these are the wines from the great châteaux of the Haut-Médoc and the Right Bank appellations Saint-Émilion and Pomerol. Dry Merlot is the most well-known, but many consumers also love sweet Merlot, which makes sense—it's delicious! Southern California's Favorite Destination for Fine Wine, Natural Wine, Artisan Spirits, Craft Beer, Gourmet Foods, Wine Accessories & Gift Ba Where does Merlot come from? Find top rated wines in stock at the LCBO, BCLDB, and SAQ. Drink 92 Pts Merlot's soft plummy fruit character is often used to soften Cabernet Sauvignon in red blends, and is also a delicious single varietal wine. We're the best Home service. Find ratings for recent vintages in the Right Bank of Bordeaux, France, summing up the quality and character of the Merlot–based reds, from appellations including Pomerol and St.-Emilion. The Bordeaux region is naturally divided by the Gironde Estuary into a Left Bank area which … Château Angélus is a Premier Grand Cru Classé A estate on south-facing slopes in Saint-Émilion, on the right bank of the Gironde in Bordeaux. Bordeaux winemakers may use the two regional appellations throughout the entire wine region; however, approximately half of the Bordeaux vineyard is specifically designated under Bordeaux and Bordeaux Supérieur AOCs. Bordeaux France 13.0% Red Cabernet Sauvignon, Merlot, Cabernet Franc. At Mr. Wheeler, we specialise in selling world-class wine, and we've done so since 1883. Our direct sourcing of wines from abroad and four decades of experience combine to bring you exceptional selection and value. Merlot is the principal variety of the Right Bank; Cabernet Franc adds structure and complexity to Merlot, creating wines that are concentrated, supple, and more imminently ready for drinking, compared with their Left Bank counterparts. #5 Pomerol is the smallest, major appellation in Bordeaux with close to 800 planted hectares and about 150 producers and growers. On the Right Bank, Pomerol is a … Bordeaux France 13.0% Red Cabernet Sauvignon, Merlot, Cabernet Franc. Plus, when to drink the wines at their best. The Bordeaux region is naturally divided by the Gironde Estuary into a Left Bank area which … Using ratings from members and professional wine critics we can help you find the right wine for the right price, right now. This is a vintage to buy. The best Right Bank wines are not quite at the level of 2000, but they sell for much less money and they are delicious. Learn more about Zogby, a top tier liquor store with the best possible prices. Find top rated wines in stock at the LCBO, BCLDB, and SAQ. A UK independent fine wine merchant, we've been hand selecting the world’s most sought-after bottles for more than 15 years. The wine regions of Bordeaux are a large number of wine growing areas, differing widely in size and sometimes overlapping, which lie within the overarching wine region of Bordeaux, centred on the city of Bordeaux and covering the whole area of the Gironde department of Aquitaine.. Rating: 5/5 on Left Bank | 4.5/5 on the Right Bank. The best Médoc red wines since 2010 as a general rule, although several estates also produced excellent 2015s, especially in Margaux and southern parts of Médoc and Left Bank in general. Originating in the Bordeaux region of France, merlot is classically known for producing a softer, fleshier wine than its outsized counterpoint, cabernet sauvignon, which is often blended with merlot because the merlot softens the cabernet. With over 10,000 winegrowers and over 60 diverse growing appellations, it is no wonder that Bordeaux is the red wine round of France. Top Left and Right Bank Bordeaux châteaux can produce extremely long-lived wines, particularly in the right vintage conditions. Strong wines are harder to find in the Left Bank. Find better wines by receiving personalized recommendations, reading ratings & reviews, and searching the LCBO, BCLDB, and SAQ database. Bordeaux. Rating: 5/5 on Left Bank | 4.5/5 on the Right Bank. We believe wine, whether buying or drinking it, should be an experience in of itself from the moment you discover something new to the moment you sit back and admire that first sip. A number of Bordeaux 2016 wines have improved in the bottle since en primeur season. Competitive Prices. Left vs Right bank Bordeaux: Vintages. Bordeaux. Drink 92 Pts Southern California's Favorite Destination for Fine Wine, Natural Wine, Artisan Spirits, Craft Beer, Gourmet Foods, Wine Accessories & Gift Ba Learn more . The Wine Country. “Right Bank” Bordeaux. A UK independent fine wine merchant, we've been hand selecting the world’s most sought-after bottles for more than 15 years. Cabernet-based, Left-Bank-styled wines are typically more tannic and structured, while Merlot-based wines, modeled after the Right Bank, are softer and suppler. FREE Delivery on eligible orders. Pessac Leognan offers good wines. Bordeaux France 13.0% Red Cabernet Sauvignon, Merlot, Cabernet Franc. Located on the Left Bank of the Gironde river, northwest of Margaux, Moulis-en-Médoc is a go-to destination for bang for buck in Bordeaux. Our direct sourcing of wines from abroad and four decades of experience combine to bring you exceptional selection and value. Merlot is grown and made all over the world. #5 Pomerol is the smallest, major appellation in Bordeaux with close to 800 planted hectares and about 150 producers and growers. FREE Delivery on eligible orders. Strong wines are harder to find in the Left Bank. Effectively half-and-half Merlot and Cabernet Franc, this is a tremendous wine. Merlot has more tannin, body, alcohol, and a darker hue, and hails from the right bank of Bordeaux where it has been made famous by the wines of Pomerol and Saint-Émilion. Château Angélus is a Premier Grand Cru Classé A estate on south-facing slopes in Saint-Émilion, on the right bank of the Gironde in Bordeaux. With over 10,000 winegrowers and over 60 diverse growing appellations, it is no wonder that Bordeaux is the red wine round of France. Libournais aka “Right Bank” This area in Bordeaux is known for its red clay soils that produce bold plummy red wines with a dominance of Merlot. Key appellations of the Right Bank include St. Emilion and Pomerol. Wine merchants since 1978. We believe wine, whether buying or drinking it, should be an experience in of itself from the moment you discover something new to the moment you sit back and admire that first sip. ";s:7:"keyword";s:26:"right bank bordeaux merlot";s:5:"links";s:1750:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=rainbow-six-siege-maestro-elite">Rainbow Six Siege Maestro Elite</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=max-hospital-vaccine-helpline-number">Max Hospital Vaccine Helpline Number</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=are-physicals-preventive-care">Are Physicals Preventive Care</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=seafood-pittsburgh-strip-district">Seafood Pittsburgh Strip District</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=needham-public-schools">Needham Public Schools</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=royalshave-conk-safety-razor-stand">Royalshave Conk Safety Razor Stand</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=how-many-trainees-are-there-in-yg-2021">How Many Trainees Are There In Yg 2021</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=religious-tenets-and-practices">Religious Tenets And Practices</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=football-sponsorship-proposal">Football Sponsorship Proposal</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=vizsla-rescue-arizona">Vizsla Rescue Arizona</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=how-much-does-a-physical-exam-cost-without-insurance">How Much Does A Physical Exam Cost Without Insurance</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=surat-climate-analysis">Surat Climate Analysis</a>,
+";s:7:"expired";i:-1;}

@@ -1,0 +1,367 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:14738:"Clinton predicted that 2022 will be more about the Apple Car than the MR headset as there is a &quot;bit more pressure&quot; for Apple to move faster on the car project. FY Report Date: 9/2022: Last Quarter&#x27;s Earnings: 1.24: Year Ago Earnings: 5.60: Current . JPMorgan expects Apple to beat on earnings, raise its outlook and then the shares to rise JPMorgan expects Apple to beat on earnings, raise its outlook and then the shares to rise Published Thu,. Namely, the company is set to launch its iPhone SE 3 during the first half of 2022. What &#x27;the Street&#x27; expects from Apple Q1 2022 results? He added that Apple&#x27;s iPhone . Based on early performance data, presented on the first-quarter 2022 earnings call, to date Apple already has 1.8 billion active devices and could reach 2,000 million this year.. of all devices the iPhone represents the majority.Unlike the previous year when the iPhone accounted for the . The fast and furious rally has been driven by a streak of strong corporate earnings. $1.24 . Price at the end 161, change for January -9.55%. . The iPhone represents the majority of active Apple devices! Fwd Payout Ratio is used to examine if a company&#x27;s earnings can support the current dividend payment amount. Apple will host the 2022 Annual Meeting of Shareholders on March 4, 2022 at 9:00 am P.T. Jan. 18, 2022 9:00 p.m. PT. It is possible that this date will be updated in the . For the full year, the blended earnings growth rate for CY 2021 is 45.5%. Apple Inc. (AAPL) - NASDAQ Next Earnings Date: OS Estimate: May 3, 2022 AC OS Projected Window: April 28, 2022 to May 3, 2022 This statistic presents the forecast of street earnings of Apple Inc from the second quarter of 2021 to the fourth quarter of 2022. Apple reported a record first-quarter revenue of $124 billion and said it expects solid year-over-year growth in 2022 as it continues to navigate supply chain disruptions. Total Apple earnings for the quarter were $20.55 billion. Apple stock ( AAPL) - Get Apple Inc. Report continues to slowly recover from its 2022 low of $172 per share. In the same quarter last year, Apple Hospitality REIT&#x27;s earnings per share (EPS) was -$0.18. May 10, 2022. . This . Announce Date. Don&#x27;t miss out for 2022. . Apple Inc. the world&#x27;s largest company by market capitalization, is set to report first-quarter (Q1) 2022 earnings on 26 January 2022. As good as Alphabet&#x27;s quarterly results were - it earned $30.69 per share on $75.3 billion in revenues, topping respective estimates for $27.34 per share on . In a paywalled report, DigiTimes claims that Apple&#x27;s supply chain partners are expected to &quot;remain in high gear&quot; through February 2022 as demand for the latest iPhone, iPad, and MacBook Pro models remain strong. On Invalid Date, Apple (NASDAQ: AAPL) reported Q3 2021 earnings per share (EPS) of $1.25, up 66.67% year over year. 25, Apple has provided 1-year trailing total returns of 12.5%, just behind the S&amp;P 500 . Justifying modest bullishness may be mounting evidence that the Cupertino company is . Apple Earnings Preview: Upbeat Sales Outlook Key To Reversing Recent. Apple Inc. (NASDAQ:AAPL) - Research analysts at KeyCorp issued their Q1 2022 earnings per share (EPS) estimates for Apple in a report issued on Sunday, December 5th. On Jan. 27, Apple reported its Q1 2022 earnings.The following day, AAPL stock rocketed to a 6.98% gain. Averaged Apple stock price for month 168.  Apple to Announce Q1 2022 Earnings on January 27 Tuesday January 4, 2022 2:17 pm PST by Juli Clover Apple today updated its investor relations page to announce that earnings for the first fiscal. The next expected annoucement date for quarterly earnings is 2022-04-27, with an average estimated earnings per share of $1.44 for the fiscal quarter ending 2022-03-31.. Apple revenue and margins are on fire. This earnings release will cover the ever-important holiday shopping season for Apple. Apple stock had a solid 2021, rallying by almost 39% year-to-date, trading at all-time highs of about $180 per share, valuing the company at close to $3 trillion. In Q1 2021, Apple reported EPS of US$1.68 on revenue of $111.4 billion, the first time the company topped $100 billion in revenue . Step 2: SEll AAPL shares when price recovers. KeyCorp analyst B. Nispel anticipates that the iPhone maker will post earnings of $1.97 per share for the quarter. Upcoming Ex-dividend date. Apple stock predictions for next months and years. Apple continues to break records in 2022. By Haris Anwar/Investing.com - Jan 27, 2022 2 3 C3.ai Stock Trades For Investors Expecting The AI Sector To Take Off By . Tags: AAPL, Apple, Apple earnings, Apple Q122 earnings, Citi, Jim Suva Apple&#x27;s stock notches biggest one-day gain since July 2020 Friday, January 28, 2022 5:35 pm Friday, January 28, 2022 3 Comments This compares to the S&amp;P 500 . Apple (NASDAQ:AAPL) is no . We expect Apple&#x27;s Revenues to come in at about $76.6 billion, marking an . Overall, Apple reported revenue of $123.9 billion, which . Starting with Apple and Microsoft last week, the better-than-expected earnings reports . This is expected to be January 27, 2022. Apple (NASDAQ:AAPL) is expected to publish its Q2 FY&#x27;21 results on April 28. The report will be followed by a conference call with investors and analysts to offer more detail. On Invalid Date, Apple Hospitality REIT (NYSE: APLE) reported Q3 2021 earnings per share (EPS) of $0.14, up 177.78% year over year. At these levels, Apple shares may have looked a . Apple services reported $19.5 billion in revenue as the tech giant reported a total earnings win, raking in $123.9 billion in sales during the first fiscal quarter of 2022.. Wall Street analysts . The AirPods Pro (pictured) may get an upgrade in 2022. Apple and Microsoft topped estimates on profit and . At the time the company announced its plans to report its earnings on January 27, Apple did not provide any official guidance for Q1 2022 due to uncertainty caused by manufacturing disruptions and. Apple trades at about 30x our projected 2022 EPS, up from just about 11x in 2016 and around 22x in 2019. Here&#x27;s why the market was so happy with Apple. Apple on Tuesday announced that the company will release its earnings report for Q1 2022 on Thursday, January 27. Apple is investing in new product development and investors should expect to see these materialize in 2022. Apple will be holding an earnings conference call on Thursday, January 27th at 5:00 PM Eastern. Dividend Summary. For the next earning release, we expect the company to report earnings of $1.87 per share, reflecting a year-over-year . Find Apple earnings date updates and upcoming Apple earnings report May 03, 2022 as well as EPS Forecast and AAPL top analyst price target consensus for Apple 2022 Annual Meeting of Shareholders. Many of the policy makers at the Fed expect PCE inflation to fall back toward 3% or below in 2022. Apple earnings report date 2020. The previous Apple Inc dividend was 22c and it went ex 3 months ago and it was paid 3 months ago. The forward 12-month P/E ratio is 19.2, which is above the five-year average (18.5) and above the 10-year average (16.7). Apple Inc. [REPORT] AAPL vs Benchmark, Jan 2022 Dividend policy No Change . Note: Earnings figures are calculated as diluted earnings per . Apple today reported its earnings results for the fourth quarter of 2021, which corresponds with the first quarter of the 2022 fiscal year. Maximum value 183, while minimum 151. Earnings per share: $ . Apple reports its latest quarterly results on Thursday. On this page we presented the AAPL Next Earnings Date information for Apple along with recent past earnings dates. For Q1 of 2022, AAPL reported earnings of 2.100/share, with the earnings report taking place on 1/27/2022. Published by Statista Research Department , Jan 11, 2022. The call, which . - Jan. 26th 2022 2:03 pm PT. Apple has scheduled its first-quarter earnings call for FY 2022. The Company posted an all-time revenue record of $123.9 billion, up 11 percent year over year, and quarterly earnings per diluted share of $2.10. TV Shows. Apple on Tuesday announced that the company will release its earnings report for Q1 2022 on Thursday, January 27. Apple Inc. Common Stock (AAPL) . Analysts now predict that Q1 FY 2022 EPS growth will slow to 11.9% YOY, only a third of the growth rate in the same quarter a year earlier. The Company posted an all-time revenue record of $123.9 billion, up 11 percent year over year, and quarterly earnings per diluted share of $2.10. WESTLAKE VILLAGE, Calif.-- (BUSINESS WIRE)-- LTC Properties, Inc. (NYSE: LTC) will release fourth quarter earnings on Thursday, February 17, 2022 after market close. In Nov, the negative dynamics for Momo shares will prevail with possible monthly volatility of 10.814% volatility is expected. The show is an adaptation of a New York . . EPS rose 118.6% while revenue grew 53.6% compared to the year-ago quarter. The report will be followed by a conference call with investors and analysts to offer more detail. Axelle/Bauer-Griffin/FilmMagic Apple jumped 3% on Friday after it reported first-quarter earnings that beat analyst estimates. Top-line revenue . @bzamayo. in a virtual format. Earnings for Apple are expected to grow by 7.22% in the coming year, from $5.82 to $6.24 per share. Led by an increase in iPhone sales, fiscal 2021 (ended Sept. 30) saw Apple return to the growth investors have sought for several years. PCE inflation, year . February 2, 2022, 1:12 PM . Data by YCharts. Jan 20, 2022 Apple will report its fiscal Q1 results on Thursday, January 27. We value Apple stock at about $159 per share, marking a discount of about 11% from the. Earnings Date EPS Estimate Reported EPS Surprise(%) AAPL. EPS Normalized Actual. Jan 20, 2022 at 7:51AM Author Bio Key Points Apple&#x27;s revenue growth is expected to slow in fiscal 2022. Apple on Tuesday announced that it will detail earnings for the first fiscal quarter of 2022 on January 27, with an ensuing investor conference call expected to include a discussion from CEO Tim. January 27, 2022 1:44pm. There are typically 4 dividends per year (excluding specials), and the dividend cover is approximately 3.5. Alphabet&#x27;s stock jumped 10% and turned positive for the year after reporting better-than-expected earnings, with quarterly revenue of $75.3 billion up 32% from a year ago as the . The strongest growth in Apple product categories aside from iPhones was in its services business, which includes . In the same quarter last year, Apple&#x27;s earnings per share (EPS) was $0.75. CUPERTINO, California January 27, 2022 Apple today announced financial results for its fiscal 2022 first quarter ended December 25, 2021. Apple Stock in 2022. Looking ahead to the first half of CY 2022, analysts expect earnings growth of 5.6% for Q1 2022 and 4.3% for Q2 2022. Apple crushed analyst EPS and revenue estimates in Q2 FY 2021. It&#x27;s also a fraction of the pace of growth in the most recent three reported quarters. sell date (estimate) May 16, 2022. Sarah Tew/CNET. The iPhone maker revealed a. The next Apple Inc dividend will go ex in 5 days for 22c and will be paid in 11 days. Supply constraints and logistical challenges are weighing on the tech giant. Apple today announced financial results for its fiscal 2022 first quarter ended December 25, 2021. Apple&#x27;s annual revenue for its fiscal 2021 was up 33% from 2020 to $366 billion. The weighted average target price per Apple share in Nov 2022 is: 173.94. January 25, 2022 By Louis Navellier and the InvestorPlace Research Staff Jan 25, 2022, 1:38 pm EST January 25, 2022 Recent volatility has sent tech stocks lower. Facebook parent Meta&#x27;s shares took a beating after the company missed on Q4 earnings amid Apple&#x27;s iOS privacy changes. Apple Reports Fourth Quarter Results. Apple earnings. The call will kick off at 2:00 PM PT on Thursday, January 27, 2021. Apple&#x27;s Q1 Earnings Blow Past Expectations. Look out for AAPL&#x27;s next earnings release expected on January 26, 2022. The Apple Maven has already started to preview the event, and we will cover the results and earnings call in real time.. Benjamin Mayo. [4/16/2021] Apple&#x27;s Q2 Earnings Preview. When are the Apple results? Avg Price Recovery. Apple Inc: Jul 25, 2022, 3 PM EST---AAPL. Here&#x27;s what to expect from the company&#x27;s call with. Apple Inc: Oct 26, 2022, 3 PM EST---AAPL. KeyCorp also issued estimates for Apple&#x27;s Q3 2022 earnings at $1.20 EPS, Q4 2022 earnings at $1.43 EPS, FY2022 earnings at $6.16 EPS, Q1 2023 earnings at $2.25 EPS, Q2 2023 earnings at $1.52 EPS . 2022-02-02T21:04:06Z . Apple TV+ today announced a release date for its next major international project, &#x27;Pachinko&#x27;. Q1 2022 Earnings Release: 01/27/22 | 05:00pm : Q1 2022 Earnings Call: 03/04/22 | 12:00pm : Annual General Meeting: 05/03/22 : Interim 2022 Earnings Release (Projected) 08/02/22 : Q3 2022 Earnings Release (Projected) 11/03/22 : FY 2022 Earnings Release (Projected) 01/31/23 : Q1 2023 Earnings Release (Projected) Apple on Tuesday released its first fiscal quarter earnings report, citing an all-time revenue record with revenues of $123.9 billion. on Apple posts $34.6 billion profit on $123.9 billion in revenues for Q1 2022. . Apple has announced that it will reveal its Q1 2022 earnings in a conference call that is scheduled to take place on Thursday, January 27, 2021. The Company posted a September quarter revenue record of $83.4 billion, up 29 percent year over year, and quarterly earnings per diluted share of $1.24. Apple stock price predictions for January 2022. Apple Inc. analyst estimates, including AAPL earnings per share estimates and analyst recommendations. There is every reason to think the tech giant will continue its recent pattern and blow away analyst expectations. Apple faced severe component shortages and logistical difficulties late last year, hindering its ability to meet demand for the iPhone 13 and iPhone 13 Pro. Management&#x27;s. The stock is currently up over 30% year-to-date and up over 16% over the last 30 days. It was the fastest pace of growth . Key Facts. The 22 Best Stocks to Buy for 2022. GFL Environmental Inc. Sets Date for Full Year 2021 Earnings Release and 2022 Outlook Article Stock Quotes (2) FREE Breaking News Alerts from StreetInsider.com! Apple (AAPL) Tesla (TSLA) . Pessimistic target level: 162.12. Apple reports fiscal fourth-quarter earnings on Thursday. announces quarterly earnings release date.&quot; Accessed Jan. 21 . For Q4 of 2021, AAPL reported earnings of 1.240/share, with the earnings report taking place on 10/28/2021. ";s:7:"keyword";s:24:"apple earnings date 2022";s:5:"links";s:1885:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=greenwave-kelp-noodles">Greenwave Kelp Noodles</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=homemade-mac-and-cheese-that-tastes-like-boxed">Homemade Mac And Cheese That Tastes Like Boxed</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=nike-winterized-utility-bag">Nike Winterized Utility Bag</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=captain-antilles-star-wars">Captain Antilles Star Wars</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=star-wars-acclamator-model">Star Wars Acclamator Model</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=evil-clown-animatronics">Evil Clown Animatronics</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=fletcher-and-the-falling-leaves-scholastic">Fletcher And The Falling Leaves Scholastic</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=a-nice-restaurant%2C-floyds-knobs-menu">A Nice Restaurant, Floyds Knobs Menu</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=top-canadian-fashion-brands">Top Canadian Fashion Brands</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=first-look-feature-product-management">First Look Feature Product Management</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=bell-metal-is-an-alloy-of-copper-and">Bell Metal Is An Alloy Of Copper And</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=grand-convocation-chamber">Grand Convocation Chamber</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=sketching-tools-for-beginners">Sketching Tools For Beginners</a>,
+";s:7:"expired";i:-1;}

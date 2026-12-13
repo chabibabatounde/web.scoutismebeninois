@@ -1,0 +1,368 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:18713:"Winners Share at Dubai Desert Classic | According to news sources this year there will be distribution of $8 million among golfers, the $1.33 million is the share of the winner in Dubai Desert Classic. The tournament will take place on 22-25 September 2022, the same week in the golfing calendar as the 2018 Ryder Cup, where Thomas Bjørn&#x27;s Team Europe defeated the United States 17½ - 10½ in . German Open Snooker Ranking - Event 32 - 2 Star. The 2022 Cazoo Open de France will have a prize fund of €3million - double the amount played for in the last edition of the tournament in 2019. This is the standard 16.67 percent payout to the winner as per the European Tour&#x27;s money distribution chart. How much money each golfer won at the 2021 Cazoo Open. €37,500 8. €53,000 6. [6] [7] The 2021 event was sponsored by Cazoo as part of a multi-year sponsorship deal which also included the English Open . The event the fourth event of a 6-week &quot;UK Swing&quot;, and was again hosted at Celtic Manor and sponsored by ISPS Handa, although with reduced prize money of €1,000,000. UK£136.4m. 26 April 2021. The Cazoo Classic in the season 2021 is being played in Ash, Kent, England at the The London Golf Club. The Chingford man finished 18th in the Cazoo Classic, then missed the cut from the wrong side of the draw in the Hero. €25,000 11. German Masters Championship. The 2022 Cazoo Open de France will have a prize fund of 3 million euros — double the amount played for in the last edition of the tournament in 2019. Several Classic candidates for the upcoming . 2021/22 William Hill World Championship draw. Cazoo to become headline sponsor of the St Leger Festival. Purse $8,000,000 Defending Champion Tyrrell Hatton. POSITION PAYOUT Winner €208,330 Runner-up €138,888 Third-place €78,250 The European Tour season continues next week with the Cazoo Classic in England. FB-137, Highland Corporate Centre, High Street Mall Kapurbawdi Junction, Thane ( West ) - 400607 No Tournament Data Available. 1st: £2,342.00 2nd: £1,079.00 3rd: . . The champion shot a score of 68, 67, 70, 67 for a total of -16 under par to win the tournament. 2021 Cazoo Classic purse, winner&#x27;s share, prize money payout 1. Prize money: 1 million euros. The St Leger is the final Classic of the British Flat season, the longest in distance and the oldest in years. The tournament starts at the Thursday, 12th of August and ends at the Sunday, 15th of August 2021. Northern Trust 2021 R4 - Finau Finally; DeChambeau&#x27;s intriguing plans after the Ryder Cup . Richard Bland, Jamie Donaldson, Callum Shinkwin and Rasmus Hojgaard finished tied for third on 14-under total. How much money each golfer won at the 2021 Cazoo Classic. Thread See how much money each golfer made. German Open Snooker Ranking - Event 28 - 1 Star. Nacho Elvira won his maiden European Tour title and a cheque for € 191,570.00 after winning the 2021 Cazoo Open supported by Gareth Bale. Classic Tune. Yards: 7,424. €208,330 2. Winners Share at Ras Al Khaimah Championship | It&#x27;s confirmed that $333k will be provided to the winner of Ras Al Khaimah Championship first edition. €17,625 Winner&#x27;s payout at the Cazoo Classic 2021 The official prize pool for this year&#x27;s event will be €1,250,000, out of which €208,330 will be awarded to the winner. Prize money for the Cazoo Players Championship is: Winner: £125,000 Runner-up: £50,000 Semi-finals: £30,000 Quarter-finals: £15,000 Television: Friday-Sunday, 4-6 a.m. (Golf Channel-Tape Delay); Monday, 3-5 a.m. (Golf Channel-Tape Delay). The field will be playing for a €1.25 million purse, with none of the top 50 in the Official World Golf Ranking among the top contenders. In 2021 all players competing for a total prize money of € 1.250.000. ADVERTISEMENT Article continues below this ad Fans around the globe can tune in and watch the Cazoo Players Championship live. 11 11-3. Category 4 - Events with a minimum of 32 players and offering between $25,000 and $50,000 of added prize money. Date: 27 - 30 January 2022. T: Miss . Prize money: $9.5 million. And with Cazoo&#x27;s 7-Day Money Back Guarantee, if you receive your subscription car and decide it&#x27;s not for you, you can return it, or have it collected within the first week and receive a full refund! German Open Snooker Ranking - Event 31 - 4 Star - Dornstadt Classic. Prize Presentation The Prize Presentation will be held on the 18th green upon the conclusion of play (approximately 16:55) on Sunday 15th August. Prize money €1.25m (€189,530 to the winner) Length 7,327 yards Par 72 Full result with video replay from the Cazoo Search Drive Smile Handicap Hurdle at Uttoxeter . 08/15/2021 at 1:34 pm. The European Tour continues this week with the Cazoo Classic at the Heritage Course, London Golf Club, Kent.. German Open Snooker Ranking - Event 14 - 1 Star. The draw and format will be released once the top 16 seeding is confirmed. Cazoo Masters Prize Money World Snooker 17:11 7-Jan-22. €21,500 13. 2021 Hero Open final leaderboard, results and prize money payouts Click header to sort; rotate mobile screens for . The Cazoo Classic is part of the European Tour in the season 2021. Ras Al Khaimah Championship prize money reported for the 2022 edition. January 20 - 23, 2022. The runners for the Cazoo St Leger, the final Classic of the 2021 British racing season, are due to leave the start at 3.35pm on Saturday September 11 th. CueSports International (CSI) and Predator Group are excited to announce that the 2022 US Pro Billiard Series will feature nearly a half million dollars in added prize money and a total prize fund of approximately $775,000, representing more than a 300% increase in added money over the inaugural 2021 season. 2021 Tenerife Open European Tour final results: Prize money payouts and leaderboard.  2021 Cazoo Classic final results: Prize money payout, leaderboard and how much each golfer won. €78,250 4. Hill won the. German Open Snooker Ranking - Event 16 - 4 Star - Gifhorn Open. Cazoo, the UK&#x27;s leading online car retailer, which makes buying your next car as simple and seamless as purchasing any other product online, has today announced a partnership with Arena Racing Company (&#x27;ARC&#x27;) to become the headline sponsor of the World&#x27;s oldest Classic, the St Leger Stakes. The showpiece race consistently attracts leading stables from across Britain and Ireland and boasts a glittering roll of honour . 2021 Cazoo Open field Pep Angles Maverick Antcliff James. Cazoo is the UK&#x27;s leading online car retailer, which makes ordering a car as simple and seamless as buying any other product online today.. Prize money for the Cazoo Tour Championship is: Winner: £150,000 Runner-up: £60,000 Semi-finals: £40,000 Quarter-finals: £20,000 (does not count towards ranking lists) There will be distribution of $2 million among the golfers who will participate in the competition. Abu Dhabi HSBC Championship. European Tour 2021 Cazoo Classic purse, winner&#x27;s share, prize money payout. The new-look DP World Tour will see total prize money break through the $200m mark for the first time, with a new minimum prize fund of $2m for all tournaments solely sanctioned by the DP World . Horse Racing . In the biggest-ever shake-up, the PDC announces &quot;massive&quot; prize money for Premier League Darts. Calum Hill set for Cazoo Classic title defence at Hillside The Scotsman 15:23 17-Jan-22. . German Open Snooker Ranking - Event 18 - 2 Star. The tournament will take place on 22-25 September 2022, the same week in the golfing calendar as the 2018 Ryder Cup, where Thomas Bjørn&#x27;s Team Europe defeated the United States 17½ - 10½ in . December 2-5, 2021: SA Open Championship @ Gary Player CC, South Africa. €20,125 14. Bernhard Langer is a two-time winner of the Boeing Classic, but his last win was five years ago. Northern areas, especially the northwest, are likely to see nearer average temperatures with more rain and strong winds interspersed with a few short-lived colder spells. Only the top eight on the one-year list will qualify for the Cazoo Tour Championship which runs from March 22 to 28. &quot;This event is eagerly anticipated from players, fans and officials in the . 2021 Cazoo Classic final results: Prize money payout, leaderboard and how much each golfer won. €43,750 7. * Local Time * He . The 2021 Cazoo Classic purse is set for €1,250,000, with the winner&#x27;s share coming in at €208,330 -- the standard 16.67 percent payout according to the European Tour&#x27;s prize money distribution. Ongoing tournaments no ongoing tournaments … Become part of the most active golf community Register for free or Continue with Facebook Already have an account? 08/15/2021 at 1:34 pm. The winner gets 335 Race to Dubai points, with players making the 36-hole cut earning points. The Cazoo St Leger Festival&#x27;s flagship day brings the four days to a dramatic climax. Paul Casey looks hopeful to defend the title in 2022. 40/1. The Cazoo Classic 2021is part of the European Tour in the season 2021. Prize Money. Winner&#x27;s payout at the Cazoo Classic 2021 The official prize pool for this year&#x27;s event will be €1,250,000, out of which €208,330 will be awarded to the winner. The tournament starts at the Thursday, 21st of July and ends at the Sunday, 24th of July 2022. Winner Prize Money £150,000 Current Champion (s) Judd Trump Wednesday 27 Mar 2019 09:52PM Judd Trump won the 2021 Cazoo Champion of Champions in Bolton, beating John Higgins 10-4 in the final. Here&#x27;s the prize money payout for each golfer at the 2021 Cazoo Classic: Thorbjorn Olesen . Cazoo Classic scores refresh automatically without delay. The champion shot a score of 68, 67, 70, 67 for a total of -16 under par to win the tournament. 1st: £4,139.00 2nd: £1,907.00 3rd: . (refer point III) b) 1/8 part of the participant field must come from two or more continents. The course for the tournament at TBC plays at Par . Par: 72. Calum Hill claimed his maiden European Tour title and a cheque for €189,360.00 after winning the 2021 Cazoo Classic. Here&#x27;s the prize money payout for each golfer at the 2021 Cazoo Classic: Tags Cazoo Classic Earned money The Cazoo Classic in the season 2022 is being played in at the TBC. &quot;On top of these televised tournaments, we are committed to increasing the number of PDC Pro Tour events to at least 25 from January 2007 onwards. In 2022 all players competing for a total prize money of . €31,250 9. 12 10-13. Cazoo Classic 2021: Complete Breakdown of the Prize Money From Winner to Last-Place . Day 4 - Cazoo St Leger Day. Prize Money Prize fund €1,250,000 R2D points 2,000 ** Television Broadcast * The Cazoo Classic is beamed to over millions of homes around the world and will be broadcast live on SKY SPORTS. The race, at a mile and six furlongs, is the longest Classic race in the country and will take just over three minutes to run. Prize Money: $8,000,000. Dubai Desert Classic. . thegolfnewsnet.com. €28,000 10. Hill posted 16-under 272 en route to his first European Tour win. Category D. Open and Invitational events the following criteria determines any requirements:-a) the amount of added prize money being paid. . The current north-south split to the weather is likely to continue from mid-February and through to the second half of the month. The biggest day of the week and home to the World&#x27;s oldest Classic, the Cazoo St Leger Stakes. &quot;The prize funds for the Stan James World Matchplay and SkyBet World Grand Prix will move up to £200,000, and further increases will also take place for the UK Open and Las Vegas Desert Classic. The first and second at the Celtic Classic, Sam Horsfield and Thomas Detry, had finished 14th and eighth in Paris the year before and last year&#x27;s Cazoo Open winner, Langasque was just behind them . 2021 Cazoo Classic final results: Prize money payout, leaderboard and how much each golfer won. The 2021 Cazoo Open purse is set for €1,250,000, with the winner&#x27;s share coming in at €208,330 -- the standard 16.67 percent payout according to the European Tour&#x27;s prize money distribution chart.. How much money each golfer won at the 2021 Cazoo Classic By Mladen Aleksandrov 15.08.2021 0 252 Calum Hill claimed his maiden European Tour title and a cheque for €189,360.00 after winning the 2021 Cazoo Classic. The Cazoo Premier League has undergone some changes over the years, but in 2022, the tournament will undergo its most significant overhaul yet, with a massive prize pool on offer for the winner. Sign in now Golf Post App Defending champion: Thomas Pieters (2019). Prize money for the Cazoo Players Championship is: Winner: £125,000. Full result with video replay from the Cazoo Handicap Hurdle at Southwell. WTA FINALS CHAMPION $4,725,000 - if undefeated (3 round-robin wins) $4,420,000 - if 2 round-robin wins $4,115,000 - if 1 round-robin win WTA FINALS RUNNER-UP $2,400,000 - The Cazoo Classic is part of the European Tour in the season 2022. 2022 DP World Tour Schedule. This is the standard 16.67 percent payout to the winner as per the European Tour&#x27;s money distribution chart. A first British Classic win on a beautiful day at Epsom, in front of crowds for the first time since 2019. &#x27;Dream come true&#x27; for Biggins after EDGA Cazoo Classic triumph Sunday, August 15, 2021 Chris Biggins said it was a &quot;dream come true&quot; to claim a maiden EDGA European Tour victory at the EDGA Cazoo Classic, after he overcame last week&#x27;s winner Kipp Popert in a thrilling finish to book his place in the season-ending finale in Dubai. [8] Winner&#x27;s share: $1,170,000. Dubai Desert Classic prize money reported. Yas Links - Abu Dhabi, United Arab Emirates. 2021 Pinnacle Bank Championship purse, winner&#x27;s share, prize money payout; 2021 Cazoo Classic purse, winner&#x27;s share, prize money payout; Tour veterans on the FedEx Cup bubble at the Wyndham Championship; Pete&#x27;s Picks: Wyndham Championship; Who has the honor and hits first on the first tee shot of the third and fourth rounds on the PGA Tour? €23,000 12. Here&#x27;s the prize money payout for each golfer 2021 Cazoo Open supported by Gareth Bale: T: Miss C . Most of the money is being awarded at Marathons. Carlsbad, CA - Pro&#x27;s Choice Golf Shafts, Inc. announced today that the winner of the European Tour Cazoo Classic, held at London GC, Ash, Kent, England was playing Graphite Design Tour AD DI-7 X wood shafts in both of his Ping G425 MAX 14.5° and 17.5° fairway metal woods. Instead, he was given the Godolphin third string Adayar to ride on Cazoo Derby Day - and what a ride in turned out to be. €19,125 15. 1 Neil Robertson0. The prize fund has now overtaken the £265,000 Holsten Premier League Darts, as well as the £224,000 on offer at the BDO Championship. German Open Snooker Ranking - Event 33 - 2 Star. Race to Dubai leader: Collin Morikawa. Tournament Field. The Cazoo Derby Festival on June 4-5 and Coral-Eclipse Day on July 3 both received an increase in prize money, The Jockey Club announced on Tuesday. Last week: Calum Hill won the Cazoo Classic. German Open Snooker Ranking - Event 15 - 1 Star. January 20-23: Abu Dhabi HSBC Championship @ Yas Links, UAE. The Cazoo European Championship will be held from October 14-17 at the Salzburgarena. German Open Snooker Ranking - Event 30 - 2 Star. Open to three-year-old colts and fillies and staged in September at Doncaster over 1 mile 6 furlongs and 132 yards (2,920 metres), the race began life in 1776. The tournament brings together the winners of certain events over the previous year. Follow Cazoo Classic leaderboard, latest golf results and all major golf tournaments around the world. Help: Cazoo Classic leaderboard service offers scores, Cazoo Classic final results and statistics. Prize Money. Jockey Adam Kirby dealt the Cazoo Derby a 16/1 shock on Adayar, just days after losing the ride on John Leeper to Frankie Dettori.. Player Total Tot Thru Round 1 R1 Round 2 R2 Round 3 R3 Round 4 R4 Strokes; 1 . Scroll down for the list of broadcasters. Calum Hill won the Cazoo Classic. 4 months ago. Enjoy the Cazoo Premier League with sportsbreaks.com packages PDC - Professional Darts Corporation 13:44 17-Jan-22. German Open Snooker Ranking - Event 29 - 2 Star. German Open. €138,888 3. Carlsbad, CA - August 18, 2021 - Pro&#x27;s Choice Golf Shafts, Inc. announced today that the winner of the European Tour Cazoo Classic, held at London GC, Ash, Kent, England was playing Graphite Design Tour AD DI-7 X wood shafts in both of his Ping G425 MAX 14.5° and 17.5° fairway metal woods. German Open Snooker Ranking - Event 17 - 2 Star. 2021 Cazoo Classic purse, winner&#x27;s share, prize money payout. The tournament will take place on 22-25 September 2022, the same week in the golfing calendar as the 2018 Ryder Cup, where Thomas Bjørn&#x27;s Team Europe defeated the United States 17½ - 10½ in . Classic Tune. . 12/1. Cazoo Derby Festival and Coral-Eclipse Day Receive Prize Money Boosts May 25, 2021 The Cazoo Derby Festival on June 4-5 and Coral-Eclipse Day on July 3 both received an increase in prize money . The 143 field will be competing around this par 72 parkland course for the €1.25m prize pot with the winner collecting the title and €189,530. December 9-12, 2021: Alfred Dunhill Championship @ Leopard Creek CC, South Africa. Winner&#x27;s share: 166,667 euros. European Tour 2021 Cazoo Classic TV schedule: How to watch on Golf Channel. Recap. November 25-28, 2021: Joburg Open @ Randpark GC, South Africa. €18,375 16. The 2022 Cazoo Open de France will have a prize fund of €3million - double the amount played for in the last edition of the tournament in 2019. Cazoo is the UK&#x27;s leading online car retailer, which makes ordering a car as simple and seamless as buying any other product online today. The 350-1 is tempting given solid London Club form figures of 24-32. Snooker. In 2021 all players competing for a total prize money of € 1.250.000. The overall prize money payout in England was $11.5 million, and increase of $1 million from 2019, with the winner, Collin Morikawa earning $2.070 million for his victory Prize Money € 2,279,736.27. Course: Emirates GC. €62,500 5. &quot;It is a pleasure to welcome PartyBets.com as the exclusive title sponsor for the Grand Slam of Darts,&quot; said PDC Chairman Barry Hearn. You don&#x27;t need to refresh the scoreboard. The 2022 Cazoo Open de France will have a prize fund of €3million - double the amount played for in the last edition of the tournament in 2019. ";s:7:"keyword";s:25:"cazoo classic prize money";s:5:"links";s:2022:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=rooftop-at-exchange-place-yelp">Rooftop At Exchange Place Yelp</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=sweetwater-hazy-ipa-beer-advocate">Sweetwater Hazy Ipa Beer Advocate</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=county-governments-in-alaska-are-called">County Governments In Alaska Are Called</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=rikiya-katsukame-height">Rikiya Katsukame Height</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=pennsylvania-teacher-salaries-2019-2020">Pennsylvania Teacher Salaries 2019-2020</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=flash-flood-alley-texas">Flash Flood Alley Texas</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=michigan-association-of-planning-jobs">Michigan Association Of Planning Jobs</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=animal-encyclopedia-for-kids">Animal Encyclopedia For Kids</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=bioshock-infinite-protecting-flagship-core">Bioshock Infinite Protecting Flagship Core</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=halloween-activities-kindergarten">Halloween Activities Kindergarten</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=elkay-stainless-steel-sink">Elkay Stainless Steel Sink</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=wendover-middle-school">Wendover Middle School</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=gardein-turkey-cutlets">Gardein Turkey Cutlets</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=what-blood-alcohol-level-is-drunk">What Blood Alcohol Level Is Drunk</a>,
+";s:7:"expired";i:-1;}

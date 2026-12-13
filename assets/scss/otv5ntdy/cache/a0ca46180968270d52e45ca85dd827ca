@@ -1,0 +1,362 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:18795:"The 10 largest yachts, in ascending order, are Nord, El Mahrousa, Prince Abdulaziz, A+, Al Said, Dilbar, Dubai, Eclipse, Fulk Al Salamah, Azzam. A digital marketplace for more than 20 years, YATCO has over $50 billion in new and used yachts always listed for sale and supports more than 2,000 . The vast, highly private explorer is built by German shipyard Lloyd Werft and underwent sea. Valkyrie. The Top 100. A comprehensive and accurate list of the largest luxury yachts set to launch in 2021. would far surpass the length of the 591 foot-long yacht, Azzam. Coming in with a length of 156 meters (511.8 . She was launched by Lürssen Yachts in 2006 and has been operated since as one of the most private vessels in the world. Eclipse . Length: 136m Beam: 22.5m Draft: 5.1m On-reef related activities, like snorkelling and scuba diving, bring Egypt $7 billion (€6.2 bn) in revenue each year, making it the world&#x27;s largest revenue maker in a global coral reef tourism . The 182m/596ft expedition yacht REV will hit the water today (August 23) at VARD&#x27;s facilities in Romania. Research expedition vessel REV will hit the water for the first time at around 17.00 GMT today, according to live data published by the company behind the project. It was designed by British naval architect . M/Y Azzam, seen here in Cadiz, Spain during the summer of 2020, is currently the world&#x27;s longest luxury yacht This list of motor yachts by length, is a table of the world&#x27;s longest, currently active superyachts, with an overall length of at least 75 metres (246 ft) and up. Glass played a key role in her construction. At present, The World, which measures 643 feet, is the largest private residential yacht on the globe, with a combination of studios as well as one to three-bedroom apartments on board. Azzam is the world&#x27;s largest yacht, with a length of 180 meters.Azzam is actually &quot;just&quot; the world&#x27;s longest yacht, as superyacht Dilbar has a higher volume and bigger displacement.. Yacht Value. That&#x27;s how Steven Myers turned his lifelong passion for boating into YATCO, the official MLS and sole online service dedicated exclusively to yacht and boat listings by qualified professionals. The owner and REV Ocean team have been open about their desire to break records and generate a media storm within the superyacht industry and beyond, thus providing the . Dubai has four MTU diesel . The top 25 largest yachts in the world now total a combined 11,849 feet, with the smallest yacht on the list, Maryah, measuring a whopping 410 feet. She is the largest yacht launched by Delta Marine and of the largest yachts built in the United States in the past 86 years. The Meyer Group plans to enter the superyacht sector with the world&#x27;s largest and greenest megayachts powered entirely by fuel cells and batteries Yachting News The Palm Beach 70 made her world debut at the 2019 Fort Lauderdale International Boat Show This superyacht was launched in 2013 by Lürssen Yachts, and currently owned by Sheikh Khalifa bin Zayed Al Nahyan, President of the United Arab Emirates and Ruler of Abu Dhabi. Size matters. She is owned by Sheikh Mohammed bin Rashid Al Maktoum - the ruler of Dubai who has a Net Worth $5 billion. The exterior of the world&#x27;s largest yacht was designed by Nauta Designs while Christophe Leoni was responsible for its interior. It is way ahead in technology, dimensions, and performance. Al Said. It&#x27;s official: On October 22, Lürssen delivered Azzam, which at 591 feet (180 meters) makes her the world&#x27;s largest yacht.. For those of you who keep track of the world&#x27;s largest yachts, Azzam measures a full 57 feet longer than Eclipse. El Mahrousa was built in 1865 on the River Thames and held the title for world&#x27;s biggest yacht for more than 100 years. 30 December 2021 | 13:30 (UTC) In our latest video, Merijn de Waard takes you through the list of the world&#x27;s largest sailing yachts, including some of which haven&#x27;t been launched yet, a few which are yet to be built and one which was lost in recent years. Platinum Yachts took the mega yacht to completion and in 2006 launched Dubai to become the world&#x27;s largest private yacht. BLACK PEARL (ex.PROJECT SOLAR) is a 106m/348ft superyacht built by Oceanco in 2016 and one of the world&#x27;s largest sailing yachts. Superich will be able to buy £8million apartments on the world&#x27;s largest yacht: Stunning 728ft-long, 32,500gt, £430m &#x27;floating condo&#x27; will have 39 ultra-luxu. For many, the Fulk Al Salamah&#x27;s design looks like a cruise ship rather than a private mega yacht. While the identity of the owners will be kept secret, those who make the cut will benefit . It currently sits on Monaco-based Imperial&#x27;s fleet of charter yachts, and was built by German yacht maker, Lürssen. Dilbar, the world&#x27;s largest super yacht owner. Tamara Hardingham-Gill, CNN • Updated 11th November 2021 (CNN) — It&#x27;s set to be one of the largest private residence yachts in the world when it launches in 2024, but what does a luxury apartment on board the 728 foot Somnio actually look like?Interior renderings of the $600 million vessel have just been unveiled, offering a glimpse inside what&#x27;s being described as the world&#x27;s first . &quot;The cost of inaction is evident and will be . She is owned by Sheikh Mohammed bin Rashid Al Maktoum - the ruler of Dubai who has a Net Worth $5 billion. The team of designers and engineers was led by Mubarak Saad al Ahbabi. What is the biggest yacht in the world? , which currently holds the record for the world&#x27;s biggest superyacht. The yacht, known as Y721, is set to become the world&#x27;s largest sailing superyacht and will be delivered to the billionaire later this year. Measuring in at a length of 162m Dubai is the world&#x27;s third biggest yacht, built by Platinum Yachts. El Mahrousa - 478ft. The largest boat delivered this year was 140-metre (nearly 500 feet) Solaris, built by German yard Lloyd Werft. The yacht&#x27;s helipad is visible in photographs, and she apparently has a cinema aboard as well, plus accommodations for what sounds like (if it&#x27;s true) a staggering 150 crew. Here, SuperYacht Times has rounds up the comprehensive list of the world&#x27;s largest yachts. At first glance, Valkyrie seems . Somnio is an amalgamation of a superyacht, cruise ship and a residential home, referred to as a &#x27;yacht liner&#x27;. The Flying Fox is the world&#x27;s largest superyacht available for charter — and it&#x27;s drop-dead gorgeous. Having completed a number of circumnavigations, she is now listed for sale. Somnio, the 220-metre vessel due to launch in 2024, will provide buyers with the intimacy of a private yacht alongside the chance to network in a vibrant . This stunning megayacht is part of the Saudi family&#x27;s royal fleet of yachts. Probably not. World&#x27;s Largest Yachts. Dilbar (156 metres) While Azzam is deemed world&#x27;s largest yacht when looking at length, Dilbar, 30 metres shorter than Azzam, dominates in terms of interior volume at 15,917 GT. The luxury motor yacht is 136 meters in length. The Fulk Al Salamah of Mariotti Yachts is one of the largest motor yachts in the world. M/Y Flying Fox is the world&#x27;s largest charter yacht!. Even so, this is one impressive vessel - housing a 16 metre long swimming pool, the longest on any yacht, and an owner&#x27;s deck that is some 56 metres long. Built in 2019 by Lurssen, and designed by Espen Øino, M/Y Flying Fox at 136m is the largest charter yacht in the world.Here are some eye watering details for you to try and take in! She&#x27;s even far longer than Savarona, which for decades was the world&#x27;s largest yacht.Savarona comes in at 408 feet, or 446 feet if you count her . With a length of 155 meters/508 feet does the Al Said not even make it . With more than 50 superyachts launched and currently in operation above 100 metres, we can expect projects from some of the biggest players in the industry to be newcomers to the list. While no longer ranked even in the top 10 biggest yachts, she retains her crown as . 1. First of all, the yacht Azzam is the largest Superyacht in the world. The yacht is expected to be the biggest and most luxurious sailing yacht in the world once finished. Not much more is known about Al Saïd except that her owner, for a while, claimed she was the largest yacht in the world. Named after the late mother of the owner,. Mogambo • 241&#x27;3&quot; Year Launched: 2012 Builder: Nobiskrug, Germany Naval Architect: builder/Reymond Langton Design Hull Material: steel Engines: 2/2,360-hp MTUs A new addition to the world&#x27;s megayacht fleet, Mogambo was a highly anticipated launch. Paired with her unusual futuristic design, her length of 143 meters (469 ft), beam of 25 metres (82 ft) and draft of 8 metres (26 ft) make her a more than impressive vessel. Heesen&#x27;s &#x27;Galactica&#x27; Makes Maiden Voyage The 262-foot yacht is scheduled for delivery to the owner in April. Azzam | 180.61m Built in 2013 , Germany Credit: Klaus Jordan for Lürssen In October 2013, Lürssen delivered the largest privately owned superyacht in the world in the form Azzam. Here are a few stats for you to marvel at: Length: 142.81, Beam: 24.88m. Once the world&#x27;s largest private yacht, Roman Abramovich&#x27;s Eclipse is some 162.5 metres long, which now falls 17.5 metres short of Azzam. The world&#x27;s super yachts are some of the biggest and most expensive toys of the super rich, floating palaces with unique features that can carry price tags into the hundreds of millions. So, it&#x27;s cool to see the world&#x27;s largest superyacht refit group is working to make that large part of the industry more sustainable too. World&#x27;s largest yacht REV due to launch today. The yacht is expected to be the biggest and most luxurious sailing yacht in the world once finished. The . Azzam is actually &quot;just&quot; the world&#x27;s longest yacht, as superyacht Dilbar has a higher volume and bigger displacement. Jeff Bezos&#x27; new yacht is so big, it won&#x27;t make it out to sea unless a Dutch city removes part . At 15,850 tons, she had more volume than . But a more accurate factor is the displacement and/or the volume of a yacht. Measuring in at a length of 162m Dubai is the world&#x27;s third biggest yacht, built by Platinum Yachts. Paired with her unusual futuristic design, her length of 143 meters (469 ft), beam of 25 metres (82 ft) and draft of 8 metres (26 ft) make her a more than impressive vessel. The Espen Øino -designed superyacht belongs to Uzbekistani billionaire Alisher Usmanov. The Top 100 luxury yachts launched in 2020 who deﬁned the last year in large yachting. Faster than the largest yacht in the world can be crowned, plans are already drawn up to exceed its length. 4. 1. It was built in 1984 at 482 feet, making it the largest yacht built in the 20th century, and held the spot as world&#x27;s largest until Dubai was launched in 2006. 3. Azzam is the world&#x27;s largest yacht, with a length of 180 meters. Despite its size, this superyacht can reach a top speed of 30-knots. Has your yacht ever been in the Top 100? Yacht Style has released Issue 54 (July-August), its Charter Issue for 2020. Read on to discover our official list of the largest, privately owned yachts in the world. The world&#x27;s largest yacht is called Azzam (&quot;resolute&quot; or &quot;determined&quot; in English). At 140m (459ft), the Solaris (pictured) is the largest new entry for 2021.  The Dilbar, a ship launched in 2016, is still considered the largest motor yacht in the world according to gross tonnage, but also by interior volume. The REV Ocean dethroned the 590-foot Azzam, which held the record for largest yacht in . These yachts are expensive, luxurious, but they are also huge.Here is the list of the largest yachts that exist . This is 164-meter long and the biggest yacht with regards to volume with 22,000 gross tonnages. The largest warships in the. Azzam // 180.61m // Lürssen // 2013 Photo: Fraser Gow 2. The 126m megayacht Octopus, originally built by Lürssen for Microsoft co-founder Paul Allen, is often referred to as the world&#x27;s pinnacle explorer yacht. Flying Fox, the world&#x27;s largest charter yacht, stars on the front cover of the 208-page magazine, as the 136m megayacht prepares to return to Asia later this year. The yacht, known as Y721, is set to become the world&#x27;s largest sailing superyacht and will be delivered to the billionaire later this year. It translates to English as the Ship of Peace. Launched in October 2013, it is slightly longer than 180 meters, or over 590 feet. The 136m-gargantuan towers 32m above the waterline and can accommodate up to 22 guests and 54 crew members. Yachts, Luxury Yachts, World&#x27;s Largest Yachts | Yachting Mag Yachts The Sunreef 80 Eco Has Launched Sunreef&#x27;s 80 Eco is an all-electric yacht with solar panels integrated into the design. At 17.5 metres longer than Roman Abramovich&#x27;s Eclipse, this boat takes the prestigious title of the world&#x27;s largest yacht. It was the largest yacht in the world from 2006 - 2009 however it was replaced by Eclipse and Azzam. Measuring 728 feet (222 meters), Somnio will also be the world&#x27;s largest yacht by volume and length. The world&#x27;s super yachts are some of the biggest and most expensive toys of the super rich, floating palaces with unique features that can carry price tags into the hundreds of millions. Usmanov has an estimated networth of $13.4 billion USD, making him one of Russia&#x27;s richest citizens. Eclipse • 534&#x27;8&quot; Year Launched: 2010 Builder: Blohm &amp; Voss, Germany Naval Architect: Terence Disdale Hull Material: steel Engines: 4/9,923-hp MTUs If you believe everything you read, then you&#x27;ll believe that Eclipse is outfitted with a missile-defense system, ready to shoot down incoming rockets at a moment&#x27;s notice. The World&#x27;s Largest Yachts—2012 91. Once completed later this year, the ship is set to become the world&#x27;s largest sailing yacht. 3. The superyacht industry annual Crew Awards and Porto Montenegro Superyacht Winter Games are part of a roster of scheduled superyacht events coming to Port Montenegro, in a busy 2022 summer season. At 15,917 tonnes, Dilbar is considered the world&#x27;s largest yacht in volume. Constructed with a steel hull and aluminium superstructure, her sleek appearance and design are a result of a collaboration between Oceanco, Nuvolari-Lenard and naval architects Dykstra Naval Architects. The bridge dates back to 1878 and was rebuilt after it . The 751-foot-long. Should the largest, nearly 600-foot-long yacht fall into the same naming category as the 200-foot yacht? This is the current top 5: 5. 2013 is the manufacturing year of this superyacht that stands at 180.60m (592&#x27;6&quot; ft). Savarona takes the seventh place in the world&#x27;s largest yachts rate. Read our full guide to discover the largest yachts in the world. Designer: Philippe Starck Shipyard: Nobiskrug Delivered: 2017. With a 30,000-kilowatt diesel-electric power plant, it&#x27;s able to travel at a top speed of 22.5 knots. The Savarona was . Meet the top 10 largest yachts in the world. It was the largest motor yacht when it launched in 1931. These are the world&#x27;s biggest yachts by length. Somnio will accommodate 39 customizable apartments in extraordinary style. The world&#x27;s largest superyacht, a 600-foot vessel owned by a Norwegian billionaire, just launched in Romania. The largest yachts measured by length In general, the size of a large yacht is measured by its length. Dilbar. Making it into the top five of largest private yachts in the world will not be easy. It was the largest yacht in the world from 2006 - 2009 however it was replaced by Eclipse and Azzam. 4. SAILING YACHT A is incredibly large for a sailing yacht, and even compared to the longest motor yachts in the world, she would rank in the top ten. Apartments on board Somnio will cost upwards of €9.5m, with owners collectively deciding on an annual itinerary. It cost more than $600 million to build. It is one of the most expensive superyachts on the planet. 8. The Lürssen yacht was under construction for more than four years, with Espen Øeino International responsible for the exterior, which is defined by its . Her gross tonnage will be 33,500 GT. Dilbar was custom-built for Alisher Usmanov, a 62-year-old Russian billionaire who is one of Arsenal FC&#x27;s largest shareholders. A statement for the unveiling of Somnio said: &#x27;Somnio is the world&#x27;s first &quot;yacht liner&quot;, conceived to provide all the benefits of superyacht ownership and finished to the highest possible standards, with onboard amenities reflecting the service and offering only found in the world&#x27;s finest hotels. The 476-foot Solaris is one of the largest yachts to deliver in 2021, and yet little is known about it. Due for launch in mid-2024, Somnio is expected to become the world&#x27;s largest superyacht, measuring an astounding 222m (728ft) in length. Once completed later this year, the ship is set to become the world&#x27;s largest sailing yacht. We come to this value due to her large displacement (13,136 ton). World&#x27;s largest superyacht to offer multimillion-euro apartments for sale. But it first has to pass through Rotterdam to reach the sea. Biggest Yacht The yacht Dilbar is currently considered to be the biggest private yacht in the world. She&#x27;s available for charter, too, with a sauna, steam room, and massage services sure to be put to good use. For this reason, many more in the maritime industry will put the largest of the large luxury yachts into the giga yacht . At a whopping 180 meters in length, AZZAM is the longest private yacht in the world. The World&#x27;s Largest Sailing Yacht lists are about to be toppled by record-breaking 127M vessel known only as &quot;Project Y721.&quot; Set to launch in 2022, this behemoth, black-hulled yacht is rumoured to belong to Amazon&#x27;s Jeff Besos. Jeff Bezos&#x27; new yacht is so big, it won&#x27;t make it out to sea unless a Dutch city removes part . This mammoth beauty features eight decks and sleeps up to 36 guests. At 182.9m (600ft) expedition yacht REV OCEAN is set to be larger than the luxury behemoth AZZAM, currently the world&#x27;s largest superyacht at 181m (593ft). Also, it was the first custom-made vessel built by German&#x27;s Blohm &amp; Voss with an original cost of $4 million USD (much more by today&#x27;s standards). The eight-deck yacht&#x27;s striking exterior and interiors were designed by Australian . Reported Value: $400m USD ";s:7:"keyword";s:22:"world's largest yachts";s:5:"links";s:1208:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=patton-middle-school-students">Patton Middle School Students</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=sources-of-water-in-punjabi-language">Sources Of Water In Punjabi Language</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=wow-classic-arms-warrior-leveling-guide">Wow Classic Arms Warrior Leveling Guide</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=swedish-medical-records-fax">Swedish Medical Records Fax</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=beaufort-county-mental-health">Beaufort County Mental Health</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=1956-andhra-pradesh-commission-chairman">1956 Andhra Pradesh Commission Chairman</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=cripple-creek-victor-high-school-phone-number">Cripple Creek Victor High School Phone Number</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=llanybydder-horse-sales-2022">Llanybydder Horse Sales 2022</a>,
+";s:7:"expired";i:-1;}

@@ -105,10 +105,10 @@
 
 							<a class="dropdown-item" href="<?php echo lien('Organisation','directionExecutive'); ?>">Direction Exécutive</a>
 
-							<a class="dropdown-item" href="<?php echo lien('Organisation','comiteNational'); ?>"> Comité National</a>
+							<a class="dropdown-item" href="<?php echo lien('Organisation','comiteNational'); ?>"> Bureau de la Conférence Nationale </a>
 
 
-							<a class="dropdown-item" href="<?php echo lien('Organisation','verificateurs'); ?>"> Vérificateurs de Comptes </a>
+							<a class="dropdown-item" href="<?php echo lien('Organisation','verificateurs'); ?>"> Commissariat aux Comptes </a>
 
 							<a class="dropdown-item" href="<?php echo lien('Organisation','commissariatDeRegion'); ?>">Commissariats Régionaux</a>
 							
@@ -132,7 +132,18 @@
 
 
 						<li><a class="" href="<?php echo lien('Welcome','#agenda-page'); ?>">Agenda</a></li>
-						<li><a class="" href="<?php echo lien('Mediatheque','bibliotheque'); ?>">Bibliothèque</a></li>
+
+						<li class="dropdown">
+							<a class="dropdown-toggle" href="#" id="navbardrop" data-toggle="dropdown">
+								Bibliothèque
+							</a>
+							<div class="dropdown-menu">
+								<a class="dropdown-item" href="<?php echo lien('Mediatheque','bibliotheque'); ?>">Ressources doumentaires</a>
+								<a class="dropdown-item" href="<?php echo lien('Mediatheque','abrimaltraitance'); ?>">A l'abri de la maltraitance</a>
+							</div>
+						</li>
+
+
 						<li class="dropdown">
 							<a class="dropdown-toggle" href="#" id="navbardrop" data-toggle="dropdown">
 								Collecte

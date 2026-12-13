@@ -24,9 +24,9 @@
 		        <div class="col-lg-4 posts-list">
 					<div class="blog-author">
 			            <div class="media align-items-center">
-			              <img  style="border-radius: 0px" src="<?php echo img_url('organisation/region/yessoufa.jpg') ?>" alt="">
+			              <img  style="border-radius: 0px" src="<?php echo img_url('organisation/default.png') ?>" alt="">
 			              <div class="media-body">
-			                <h4>Yessoufa YAROU</h4>
+			                <h4>Arouna DJIBRIL SEKO DRAMANE</h4>
 			                <p>C.S.R Atacora-Donga</p>
 			              </div>
 			            </div>
@@ -36,9 +36,9 @@
 		        <div class="col-lg-4 posts-list">
 					<div class="blog-author">
 			            <div class="media align-items-center">
-			              <img style="border-radius: 0px" src="<?php echo img_url('organisation/region/csr-atl-lit.jpg') ?>" alt="">
+			              <img style="border-radius: 0px" src="<?php echo img_url('organisation/region/stan.jpg') ?>" alt="">
 			              <div class="media-body">
-			                <h4>Augustin BOYA</h4>
+			                <h4>Stanislas M. TONAKPA</h4>
 			                <p>C.S.R Atlantique Littoral</p>
 			              </div>
 			            </div>
@@ -60,9 +60,9 @@
 		        <div class="col-lg-4 posts-list">
 					<div class="blog-author">
 			            <div class="media align-items-center">
-			              <img  style="border-radius: 0px" src="<?php echo img_url('organisation/region/mono_csr.jpg') ?>" alt="">
+			              <img  style="border-radius: 0px" src="<?php echo img_url('organisation/default.png') ?>" alt="">
 			              <div class="media-body">
-			                <h4>Bruno DANSI</h4>
+			                <h4>Pacôme SODOKIN</h4>
 			                <p>C.S.R Mono-Couffo</p>
 			              </div>
 			            </div>
@@ -84,10 +84,10 @@
 		        <div class="col-lg-4 posts-list">
 					<div class="blog-author">
 			            <div class="media align-items-center">
-			              <img style="border-radius: 0px" src="<?php echo img_url('organisation/region/csr-u.jpg') ?>" alt="">
+			              <img style="border-radius: 0px" src="<?php echo img_url('organisation/default.png') ?>" alt="">
 			              <div class="media-body">
-			                <h4>Parfait OLOUKPEDE</h4>
-			                <p>C.S.R Universités</p>
+			                <h4>Razack ADEBIAYE</h4>
+			                <p>C.S.R Université d'Abomey-Calavi</p>
 			              </div>
 			            </div>
 		            </div>
@@ -96,9 +96,9 @@
 		        <div class="col-lg-4 posts-list">
 					<div class="blog-author">
 			            <div class="media align-items-center">
-			              <img  style="border-radius: 0px" src="<?php echo img_url('organisation/region/daasi.jpg') ?>" alt="">
+			              <img  style="border-radius: 0px" src="<?php echo img_url('organisation/default.png') ?>" alt="">
 			              <div class="media-body">
-			                <h4>Ronald DAASI</h4>
+			                <h4>Sylvanos TOKPE GUEZO</h4>
 			                <p>C.S.R Zou-Collines</p>
 			              </div>
 			            </div>

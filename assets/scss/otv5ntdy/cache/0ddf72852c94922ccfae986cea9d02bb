@@ -1,0 +1,366 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:22933:"Before use a LaCie Big and that failed after 5 yrs. It&#x27;s a critical SMART parameter that indicates problem with the disk surface (platter that stores the data), the actuator arm, and the read/write head. As I bought a second-hand like-new 10TB disk on Amazon for back-up purposes, I did a smart read which showed the disk had barely been used. ID# ATTRIBUTE_NAME FLAGS VALUE WORST THRESH FAIL RAW_VALUE 1 Raw_Read_Error_Rate POSR-- 100 100 006 - 33344 3 Spin_Up_Time PO---- 100 100 000 - 0 4 Start_Stop_Count -O--CK 100 100 020 - 1 5 Reallocated_Sector_Ct PO--CK 100 100 010 - 0 7 Seek_Error_Rate POSR-- 100 253 030 - 461610 9 . The raw value is 15,196,360 for the Raw_Read_Error_Rate 1 Raw_Read_Error_Rate 0x000f 108 100 006 Pre-fail Always - 15196360 Also, the Seek_Error_Rate is high: I changed the cable and replaced the drive with a known good spare (same SATA port) and the array is now rebuilt and functional. I would recommend disks specifically recommended for NAS usage like WD Red or Seagate Ironwolf. smartctl -x ID# ATTRIBUTE_NAME FLAGS VALUE WORST THRESH FAIL RAW_VALUE 1 Raw_Read_Error_Rate POSR-- 117 099 006 - 130223486 3 Spin_Up_Time PO---- 096 096 000 - 0 4 Start_Stop . Seek Error Rate is a converted Hex value where the first 16 bits are the ACTUAL number of errors, and the last 32 bits are the total number of Seeks. 7 Seek_Error_Rate 0x000f 100 253 045 Pre-fail Always - 155996 . I have a Seagate ST9750420AS HDD in my laptop, which I have been using for the last couple of years. Hello there. Seagate&#x27;s IronWolf Pro range of hard drives have been designed for use in commercial and enterprise NAS devices from 1-bay units all the way up to 16-bay systems. I&#x27;m worried, but should i be? Thread starter BloodyBonkers; Start . EDIT: I see online this is normal presentation of data for Seagate. At present, I have ~8Tb of music, films etc. SMART Attributes Data Structure revision number: 16 Vendor Specific SMART Attributes with Thresholds: ID# ATTRIBUTE_NAME FLAG VALUE WORST THRESH TYPE UPDATED WHEN_FAILED RAW_VALUE 1 Raw_Read_Error_Rate 0x002f 100 100 000 Pre-fail Always - 0 5 Reallocate_NAND_Blk_Cnt 0x0032 100 100 010 Old_age Always - 0 9 Power_On_Hours 0x0032 100 100 000 Old . I&#x27;ve a NAS running a bunch of Ironwolf Drives and one of my older HGST drives. Some values will by their nature will always increase and an obvious one is Powered on Time. Allerdings ist die Raw_Read_Error_Rate nach etwa 3 Monaten schon bei 43 Million angelangt. The answer is that behavior of attributes above their corresponding thresholds is implementation-dependent, and Seagate decided to put in little bit less averaging and make their . HOTLINE знає, де ДЕШЕВШЕ. EXOS 16TB) come with five-year warranties instead of three like this standard IronWolf model and all models come with free Data Recovery services for the first two years, and can be cheaply upgrade to cover the full warranty period. Model Family: Seagate IronWolf Pro Device Model: ST12000NE0007-2GT116 Serial Number: ZJV61FYL . 1 Raw_Read_Error_Rate 0x000f 083 064 044 Pre-fail Always - 219519791 . One person found this helpful . WD Red has a slower rotation speed than Seagate IronWolf so you can&#x27;t transfer files as quickly. You need to understand their output format, and then convert the raw values to determine the ACTUAL error rate. Hi @Via.Domitia &quot;pending sectors&quot; are sectors which are &quot;subject to be repaired&quot; by the drive itself as soon as the drive has some spare time to do internal cleanup. ID# ATTRIBUTE_NAME FLAGS VALUE WORST THRESH FAIL RAW_VALUE 1 Raw_Read_Error_Rate POSR-- 073 . Thanks for the assistance Geaves. I&#x27;ve just purchased a brand new Seagate ST31000524AS 1TB HDD. does it have any benefit to chose a &quot;NAS&quot; hard drive? After a few minutes of idle the drive will go offline, also is it normal for these drives to have a ticking sound? Conclusion: Bad SATA cable. does it have any benefit to chose a &quot;NAS&quot; hard drive? With docs and other bits and pieces I&#x27;m at around 9.5Tb, so thought I&#x27;d future proof as much as possible, hence the increase to, well, around 22Tb. is Western digital any good concedering the PMR/CMR stuff? Seagate includes a limited 2-year Data Recovery Service that helps you retrieve damaged data in the event of a mechanical error, accident, or natural disaster, and overall protection is provided . Performance wise, the IronWolf 10 TB drive isn&#x27;t without either. Some of the most common are: Raw Read Error Rate Raw_Read_Error_Rate Reallocated Sector Count Reallocated_Sector_Count Reallocation Count Reallocation_Count Seek Error Rate Seek_Error_Rate Spin Retry Count ID# ATTRIBUTE_NAME FLAG VALUE WORST THRESH TYPE UPDATED WHEN_FAILED RAW_VALUE 1 Raw_Read_Error_Rate 0x000f 077 064 044 Pre-fail Always - 53050496 3 Spin_Up_Time 0x0003 094 094 000 Pre-fail . WD Red becomes less hot, though, and uses less power. This has been going on for about a week, but I still . Everything is looking good on the WD hard drives, however, I&#x27;ve noticed that the Seagate drives have high Raw_Read_Error_Rate numbers. Odroid HC2 + Seagate IronWolf 10TB. The quoted maximum sustained data rate for the 10TB IronWolf is 210MB/s and Seagate back the drive with a three-year warranty. I got a brand new Seagate Ironwolf (not the pro version though) with 8TB, and from the moment I turned it on, this specific S.M.A.R.T. You could compare it to the other disk. Merged from 4TB Seagate 3.5&quot;, ST4000VN008, $143.10, 10% eBay Plus, @Computer Alliance Go to Deal Coupon Code: PIP10. For more info on this, see our Knowledge Base page: Hard disk: 16TB SEAGATE IRONWOLF PRO 3.5&quot;, 7200 RPM 256MB CACHE. RAW Read Error Rate is a SMART disk error that appears only in the traditional hard drives. For this type of application we recommend instead our Seagate IronWolf drive models. Everything else is fine, no issues whatsoever, even the current normalized . Hard drives: 2x Seagate Ironwolf 110 SSDs, 1.92T each; Hard disk controllers: Onboard first (causing troubles), then LSI-9211 (works) . Some third-party SMART software programs display a list of attributes that seem to announce or foreshadow a SATA hard drive failure. ID# ATTRIBUTE_NAME FLAGS VALUE WORST THRESH FAIL RAW_VALUE 1 Raw_Read_Error_Rate PO-R-- 100 100 050 - 0 9 Power_On_Hours -O--C- 100 100 000 - 2 12 Power_Cycle_Count -O--C .  The Raw_Error_Rate and Seek_Error_Rate will also increase with time. . The iron wolf test says its fine and the health test says it&#x27;s fine, but the number continues to skyrocket. Nov 17, 2020 2 Replies 136 Views 0 Likes. The Seagate IronWolf is therefore not the type of hard drive you&#x27;re likely to just throw haphazardly into a single desktop computer. If you google &quot;Backblaze hard drive stats&quot;, you will see stats showing failure rates for different models and brands of drives. Hello, I just want to share my story behind the crazy smart info back from the smartctl command for my SEAGATE drives. Читай відгуки на 4088 інтернет-магазинів. Disk temp not shown for Seagate Desktop HDD.15 ST4000DM000-1F2168 and as a matter of policy, Seagate doesn&#x27;t release drive attributes &amp; thresholds. As you can see, the drive is recognized as bad. . Seagate IronWolf 10TB (ST10000VN0004) vs LSI IT firmware controllers. The status of the new is OK !! what would be the best brand to go with? The raw value has different structure for different vendors and is often not meaningful as a decimal number. To be brief, I&#x27;ve been working on a YouTube series where I&#x27;m building a 100TB ZFS based server. SMART Attributes Data Structure revision number: 10 Vendor Specific SMART Attributes with Thresholds: ID# ATTRIBUTE_NAME FLAG VALUE WORST THRESH TYPE UPDATED WHEN_FAILED RAW_VALUE 1 Raw_Read_Error_Rate 0x000f 083 064 044 Pre-fail Always - 194339453 3 Spin_Up_Time 0x0003 091 091 000 Pre-fail Always - 0 4 Start_Stop_Count 0x0032 100 100 020 Old . Die Festplatte habe ich gegen eine defekte Seagate ST2000DL003 in einem NAS getauscht. I ran Seagate&#x27;s Long Generic Test on the drive (ST4000VN008-2DR166, Firmware SC60) and it passed. [Smartmontools-database] Seagate IronWolf NAS ST3000VN007. 1 Raw_Read_Error_Rate 0x000f 078 065 044 Pre-fail Always - 66094551 3 Spin_Up_Time 0x0003 098 098 000 Pre-fail Always - 0 4 Start_Stop_Count 0x0032 100 100 020 Old_age Always - 3 Dec 29th 2021. I don&#x27;t know how many bad sectors is too many but this looks like a disturbing trend. The latest 12TB model is the . People like this article author had to figure it out Ben Read_Raw_Error_Rate, Seek_Error_Rate, et Hardware_ECC_recovery, qui sont rigoureusement à zéro sur l&#x27;autre disque (un WD) du NAS, qui tourne depuis 2 ans. Help. In fact the normalised values of Seagate&#x27;s Seek Error Rate, Raw Read Error Rate, and Hardware ECC Recovered attributes are logarithmic, not linear, and the raw values are sector counts or seek counts, not error counts. I don&#x27;t see anything alarming.The Raw_Read_Error_Rate and Seek_Error_Rate seem a bit high, but the disk itself doesn&#x27;t seem to be alarmed, seeing the threshold. A. Alistair @tyrelever. I&#x27;ve been looking for the right place to post this and I believe this is it. (EDIT: tl;dr → stop worrying, it&#x27;s fine …see also the link in the 2nd reply) My 3 Seagate IronWolf ST2000VN004-2E4164 2TB NAS HDDs all produce an alarming SMART report. Further it shows the Reallocated_Sector_Cnt in the header, so maybe . Read more. Seagate aims for the IronWolf series to be used in 1 to 8 bay appliances . Stores data related to the rate of hardware read errors that occurred when reading data from a disk surface. and 750Gb of photos in my Lightroom catalog, most of which are large NEF files and I expect that to grow quite a bit. The specification does not address changes in values and rate of change. 3 Monate ohne Probleme. While cloning the disk.. i … . For example: Seek Error Rate is a converted Hex value where the first 16 bits are the ACTUAL number of errors, and the last 32 bits are the total number of Seeks. Here&#x27;s an example. The WD Red Pro also has a higher potential cache than the IronWolf Pro, which . As you can see it is a Seagate IronWolf PRO 10TB 3,5&quot; drive.I didn&#x27;t use 3,5&quot; disk in years, so I am concern about any noise it makes. output of an affected device.. PS: Telegraf developers might want to try smartctl --json (since 7.0) which could significantly ease parsing. SOLVED Help understanding critical alerts and SMART test output. SMART Attributes Data Structure revision number: 10 Vendor Specific SMART Attributes with Thresholds: ID# ATTRIBUTE_NAME FLAG VALUE WORST THRESH TYPE UPDATED WHEN_FAILED RAW_VALUE 1 Raw_Read_Error_Rate 0x000f 063 061 044 Pre-fail Always - 59411605 3 Spin_Up_Time 0x0003 095 095 000 Pre-fail Always - 0 4 Start_Stop_Count 0x0032 100 100 020 Old . Die gekaufte Platte läuft nun schon ca. The RAW value is a measurement of occurrences of incidents and they get normalised by some manufactures sums into a Value that as long as it is above the Threshold is fine. If possible, please also provide a smartctl -x -a . i have read that surveillance hard drive could also be a good alternative because designed for heavy duty and high . I have formatted it as BTRFS and the mounting options . Basically your getting a 24/7 rated drive with a better warranty (I have dealt with warranty issues several times over the years with Seagate and it has been a smooth process), extended lifespan, retaining comparable performance characteristics. ID# ATTRIBUTE_NAME FLAGS VALUE WORST THRESH FAIL RAW_VALUE 1 Raw_Read_Error_Rate POSR-K 100 100 090 - 0 5 Reallocated_Sector_Ct -O--CK 100 100 000 - 0 9 Power_On_Hours -O--CK 100 100 000 - 88 12 Power_Cycle . I have 3 IRONWOLF 6 TB version and I was scared about data loss. So the question actually is &quot;why do not all attributes jump all over the place all the time&quot;. So I just try to read the S.M.A.R.T behind my drives. comment:5 Changed 6 months ago by Christian Franke. Buy Seagate IronWolf 2TB 3.5-inch Internal Hard Drive (ST2000VN004) online at low price in India on Amazon.in. For a slightly higher price ($10CDN) I would go with a Seagate Ironwolf. SMART Attributes Data Structure revision number: 16 Vendor Specific SMART Attributes with Thresholds: ID# ATTRIBUTE_NAME FLAG VALUE WORST THRESH TYPE UPDATED WHEN_FAILED RAW_VALUE 1 Raw_Read_Error_Rate 0x002f 200 200 051 Pre-fail Always - 0 3 Spin_Up_Time 0x0027 175 173 021 Pre-fail Always - 4250 4 Start_Stop_Count 0x0032 100 100 000 Old_age . The usage of such drive in a non compatible/tested/designed environment can cause discrepancies on the SMART values as well as unexpected behaviors for the drive. See the following article comparing the Barracuda and Ironwolf. SOLVED Seagate Ironwolf smart test Raw_Read_Error_Rate &amp; Seek_Error_Rate. Seagate includes a limited 2-year Data Recovery Service that helps you retrieve damaged data in the event of a mechanical error, accident, or natural disaster, and overall protection is provided . value increased, now at 17 hours powered on it&#x27;s already pretty high: 191 G-Sense_Error_Rate 0x0032 100 100 000 Old_age Always - 977. Seagate use a 48bit hex output for their RAW data values. I bought a new hard disk because the old is &quot;abnormal&quot; status: the new is a Seagate Iron Wolf 4 TB model ST4000VN008-2DR166 in the compatibility list. Some third-party SMART software programs display a list of attributes that seem to announce or foreshadow a SATA hard drive failure. The IronWolf Health just returns normal. I use Seagate Ironwolf 10-12TB drives, had no problems for 2 years so far in two QNAP&#x27;s 8 bays. Read honest and unbiased product reviews from our users. With reference to my newly bought NAS326 with 2 x Seagate IronWolf 4TB. what would be the best brand to go with? The IronWolf Pro also has an MTBF rating of 1.2 million hours, a workload rate of up to 300TB per year, and an annualized failure rate (AFR) of 0.73%. Die Festplattentemperatur beträgt etwa 4 Grad weniger als zur anderen verbliebenen DL003. The other Seagate drive seems OK so far and also the 2 older Toshiba 8 TBs both fine. I&#x27;ve already summarized the differences between the Ironwolf and Ironwolf Pro series, not much different from WD Red and RED Pro. It made a loud grinding noise when I formatted to ext4 . Find helpful customer reviews and review ratings for Seagate IronWolf, 3 TB, NAS Internal Hard Drive HDD, 3.5 Inch SATA 6 Gb/s 64 MB Cache for RAID NAS, and Three-year Rescue Services (ST3000VN007) at Amazon.com. Sounds at --&gt; 00:02, 00:07 and 00:12 (phone was pretty close and handles the sound more loudly than it actually is - depending on your volume). Switching to the iSCSI block-level test, the 10TB Seagate IronWolf boasted the top write latency in standard deviation with 113.82ms; however, it fell to the lower part of the leaderboard in read activity with 116.56ms. Read honest and unbiased product reviews from our users. Built on a standard 3.5in format, the 10TB IronWolf has a spindle . Gidday, mates! ID# ATTRIBUTE_NAME FLAGS VALUE WORST THRESH FAIL RAW_VALUE 1 Raw_Read_Error_Rate POSR-- 100 100 006 - 33344 3 Spin_Up_Time PO---- 100 100 000 - 0 4 Start_Stop_Count -O--CK 100 100 020 - 1 5 Reallocated_Sector_Ct PO--CK 100 100 010 - 0 7 Seek_Error_Rate POSR-- 100 253 030 - 461610 9 . Supposedly with my NAS setup i have a 1 drive failure redundancy fwiw. I recently realized that the disk was noticeable slower than before, so I decided to check the S. are you also encountering problems with ironwolf / seagate hard drives? . Hello, I recently discovered that I have a drive with bad sectors, but not via OMV SMART monitoring email. WD Red Pro: The Pro version includes 2 years more warranty than the standard version and has a higher rotation speed. It is rated for a sustained data transfer rate of 210 MB/s which is thanks to the 7200 . Incluso si usted no tiene pretensiones a la función del disco SSD, su rendimiento disminuye gradualmente. If 10TB still feels like too much space, you can also get the . Whilst I deal with the hard drive issue, I&#x27;d like to know why I&#x27;m not receiving a daily notification for this drive. i have read that surveillance hard drive could also be a good alternative because designed for heavy duty and high . Original Coupon Deal. Disclosure: The Ironwolf 12TB NAS HDD is loaned by Seagate This is the Ironwolf 12TB NAS mechanical hard drive, the non-pro variant of the previously reviewed NAS HDD from Seagate. It doesn&#x27;t affect the modern flash storage drives. In terms of random performance, the company rates the SSD like an enterprise . You need to understand their output format, and then convert the raw values to determine the ACTUAL error rate. I&#x27;ve been having some issues with the HC2 and an IronWolf I just purchased. are you also encountering problems with ironwolf / seagate hard drives? At this stage, you can use your external Seagate hard drive or SSD normally. Obviously, Seagate feels fully confident in nine spinning platter design as certain models (e.g. The IronWolf Pro also has an MTBF rating of 1.2 million hours, a workload rate of up to 300TB per year, and an annualized failure rate (AFR) of 0.73%. In read activity, the new Seagate NAS HDD trailed both Enterprise drive capacities, though it posted a latency of 540.99ms. Family model: Seagate IronWolf Pro Device Model: ST4000NE001-2MA101 1 piece Model Family: Seagate IronWolf Device Model: ST4000VN008-2DR166 1 piece. . Лінійка Seagate IronWolf ПОРІВНЯЙ пропозиції усіх інтернет-магазинів та ОБЕРИ найвигідніше! Not all Enterprise grade hardware (it&#x27;s for at home) and not using FreeBSD/FreeNAS (I have some . ID# ATTRIBUTE_NAME FLAG VALUE WORST THRESH TYPE UPDATED WHEN_FAILED RAW_VALUE 1 Raw_Read_Error_Rate 0x000f 100 100 006 Pre-fail Always - 757576 3 Spin_Up_Time 0x0003 096 096 000 Pre-fail Always - 0 4 Start_Stop_Count 0x0032 100 100 . Seagate rates the IronWolf 110 NAS SSD to hit speeds upwards of 560/535 MBps read/write over it&#x27;s SATA III interface. Seagate IronWolf 3.5&quot; 1TB NAS merevlemez HDD 100%/100% 5900rpm 64MB SATA3 ST1000VN002-2EY102 -- Fizikai Lemez Információ - Lemez: #2: ST1000VN002-2EY102 -- Lemez Tulajdonságok Then turn off the PC and replace the affected hard drive with the new cloned hard drive. And it seems to work correctly. The IronWolf&#x27;s are offered in capacities starting from 1TB and in this review we put the mighty 10TB version through its paces in the lab in a high-performance NAS environment. FreeNAS-11.1-U4 45 Drives Q30 SuperMicro X10DRL 2x E52620 v3 CPU 2x 120GB SSD Boot Drive 256GB RAM 2x LSI 9201 HBA 30x WD Re 4TB drives 3x X540T2BLK Intel X540 DA2 Our 3 year old, 120TB/30-drive (RAID Z2), NAS recently started showing critical alerts for multiple drives. Seagate use a 48bit hex output for their RAW data values. Check out Seagate IronWolf 2TB 3.5-inch Internal Hard Drive (ST2000VN004) reviews, ratings, features, specifications and browse more Seagate products online at best prices on Amazon.in. Summary: Seagate IronWolf ST6000VN001-2BB186 is not in the smartctl/smartd database → Seagate IronWolf ST6000VN001-2BB186 attribute 1 raw value. Toggle Dropdown . raw_read_error_rate on a new drive over 82 million at 40 hours j. jrhessey . It is a good price for 4TB Seagate 3.5&quot; 5900rpm SATA IronWolf NAS HDD PN ST4000VN008 De causa de esto sirve el hecho de que las células de memoria del disco SSD tienen un número limitado de ciclos de regrabación. Brand new Syn DS1621+ with Brand new Seagate IronWolf Pro 125 SSD&#x27;s, all drives failed. The standard IronWolf is suitable for NAS appliances up to 8 bays while the new IronWolf Pro models offer even greater reliability and are suitable for 16-bay appliances. Find helpful customer reviews and review ratings for Seagate IronWolf, 2 TB, NAS Internal Hard Drive HDD, 3.5 Inch SATA 6 Gb/s 64 MB Cache for RAID NAS, and Three-year Rescue Services (ST2000VN004) at Amazon.com. 1 Raw_Read_Error_Rate 0x000f 072 065 044 Pre-fail Always - 14367176 3 Spin_Up_Time 0x0003 086 086 000 Pre-fail Always - 0 4 Start_Stop_Count 0x0032 100 100 020 Old_age Always - 56 Model Family: Seagate IronWolf Device Model: ST4000VN008-2DR166 Serial Number: ZM40TY11 LU WWN Device Id: 5 000c50 0c5154001 Firmware Version: SC60 . 1 Raw_Read_Error_Rate 0x000b 100 100 016 Pre-fail Always - 0 7 Seek_Error_Rate 0x000b 100 100 067 Pre-fail Always - 0 So actually, as a NAS drive the right name is not Iron Wolf, it is Clay Mongrel. On A synology It isn&#x27;t just large, it&#x27;s also fast. ID# ATTRIBUTE_NAME FLAG VALUE WORST THRESH TYPE UPDATED WHEN_FAILED RAW_VALUE 1 Raw_Read_Error_Rate 0x000b 100 100 016 Pre-fail Always - 0 7 Seek_Error_Rate 0x000b 100 100 067 Pre-fail Always - 0 So actually, as a NAS drive the right name is not Iron Wolf, it is Clay Mongrel. But in the SMART STATUS the are a lot of RAW Values unreadable for human and very high. Code: 1 Raw_Read_Error_Rate 0x002f 200 200 051 Pre-fail Always - 0 3 Spin_Up_Time 0x0027 175 174 021 Pre-fail Always - 6241 4 Start_Stop_Count 0x0032 100 100 000 Old_age Always - 11 5 Reallocated . I just got a new Seagate Barracuda Drive (3.5, 7200rpm, 2TB) to replace an old disk (same model, just 1 TB). is Western digital any good concedering the PMR/CMR stuff? High density drives utilize extensive ECC for normal read errors and it seems just Seagate drives report it a bit differently than others and hasn&#x27;t really bothered to explain it. Seagate calculates and applies these attribute values in a counterintuitive way. Manufacture date shows as January 2012 (yes that&#x27;s as new as new can get), so must be one of the new batches from the post-flood Thaila. A year later, Seagate is ready to unveil an even higher capacity, the 12TB IronWolf and we had a few sent over for review. Thank you Issue resolved. . First I did a smartctl --scan to scan all the drives from my controller (Dell H700) I started with the drive 4, which is my WD RED smartctl -ad megaraid,4 . #1. ID# ATTRIBUTE_NAME FLAG VALUE WORST THRESH TYPE UPDATED WHEN_FAILED RAW_VALUE 1 Raw_Read_Error_Rate 0x000f 082 064 044 Pre-fail Always - 165353740 3 Spin_Up_Time 0x0003 090 087 000 Pre-fail Always - 0 4 Start_Stop_Count . Some of the most common are: Raw Read Error Rate Raw_Read_Error_Rate Reallocated Sector Count Reallocated_Sector_Count Reallocation Count Reallocation_Count Seek Error Rate Seek_Error_Rate Spin Retry Count [Smartmontools-database] Seagate IronWolf NAS ST3000VN007. After a while, the drive clone process will finish. The smart info was very confusing though, as Western Digital Red&#x27;s have much easier to read smart disk info. ";s:7:"keyword";s:36:"seagate ironwolf raw_read_error_rate";s:5:"links";s:1692:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=transit-planning-firms">Transit Planning Firms</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=windows-server-2019-license-key">Windows Server 2019 License Key</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=cornell-covid-statler">Cornell Covid Statler</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=spleen-anatomy-slideshare">Spleen Anatomy Slideshare</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=chinese-pizza-toppings">Chinese Pizza Toppings</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=amber-enterprises-india">Amber Enterprises India</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=sheikh-hasina-university-admission-2021">Sheikh Hasina University Admission 2021</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=adams-county-school-bus-transportation">Adams County School Bus Transportation</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=introduction-to-system-identification">Introduction To System Identification</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=sample-letter-for-witnessing">Sample Letter For Witnessing</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=liquid-air-energy-storage-pros-and-cons">Liquid Air Energy Storage Pros And Cons</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=taurine-deficiency-cats">Taurine Deficiency Cats</a>,
+";s:7:"expired";i:-1;}

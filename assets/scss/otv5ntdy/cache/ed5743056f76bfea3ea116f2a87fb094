@@ -1,0 +1,362 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:17526:"Ships from and sold by Amazon.com. The MILWAUKEE M12 FUEL Right Angle Die Grinder The MILWAUKEE M12 FUEL Right Angle Die Grinder Kit is the first cordless right angle die grinder that delivers the performance and size professional service mechanics demand. M18 FUEL 4-1/2&quot; - 6&quot; Braking Grinder Kit, Paddle Switch No-Lock 4.6 (157) Write a review Our M18 FUEL 4-1/2&quot; - 6&quot; Braking Grinder, Paddle Switch, No-Lock two battery kit is our highest performing small angle grinder. condition: new. Due to increased volume and safety measures, we are experiencing delays in processing times and order fulfillment. Large Angle Grinder is the worlds first 18v LAG. The MILWAUKEE M18 FUEL 4-1/2&quot; / 5&quot; Grinder Paddle Switch, No-Lock Kit is the next advancement in power and performance, generating 11A corded power, fastest cutting, and delivering up to 135 cuts per charge. M18 FUEL 18-Volt Lithium-Ion Brushless Cordless 7/9 in. The Milwaukee M12 FUEL Cordless 1/4in. Milwaukee M18 FUEL 4-1/2&quot; / 5&quot; Grinder Paddle Switch, No-Lock Kit. The MILWAUKEE M18 FUEL 4-1/2 / 5 Grinder Slide Switch, Lock-On Kit is the next advancement in power and performance, generating 11A corded power, fastest cutting, and delivering up to 135 cuts per charge. The Milwaukee M18 FUEL 4 1/2in./5in. in Power Angle Grinders. This item: Milwaukee 2784-22 M18 Fuel 1/4&quot; Die Grinder Kit. Shop 23 milwaukee fuel grinder at Northern Tool + Equipment. / 5 In. The M18 FUEL 7 in. 2 of 48-11-1850 M18 REDLITHIUM XC5.0 Extended Capacity Battery Packs. Grinder supplies maximum sustained power to complete the toughest grinding, surface preparation and cutting applications. Cents. Milwaukee Fuel Grinder superstore. MILWAUKEE 18V FUEL 2 Piece 1 x 2.0Ah/2 x 5.0Ah Combo Kit M18FPP2S2-502C. It includes the tool, two 8.0Ah High Output batteries, and an M12/M18 multi-voltage rapid charger along with the lightweight 1/2, 3/4, 1, and 1 1/4-inch dies. - 5 in. An on-board fuel gauge lets you know how much power is left in the Milwaukee M18 Fuel grinder system, while the RAPIDSTOP feature will bring the machine to a halt in under two seconds. Buy in monthly payments with Affirm on orders over $50. Price: $389.99. Braking Grinder with One-Key Slide Switch, Lock-On Kit  2 Batteries, Model# 2883-22 These Milwaukee combination kits include cordless tools that run on 18V batteries. The M18 FUEL 4-1/2in./5in. At the heart of a Milwaukee angle grinder there is a POWERSTATE brushless motor, a Milwaukee trademark, providing remarkable speed, torque and durability. Compatible models include the 48-11-1860, 48-11-1828, 48-11-1840, 48-11-1850, and 48-11-1815, 48-11-1820. . Straight Die Grinder Kit is designed to replace pneumatic die grinders. Milwaukee M18 2680-21P 4-1/2&quot; Cordless Grinder Kit 2680-20 + 48-11-1850 + Charger Milwaukee 2485-22 M12 FUEL Lithium-Ion Right Angle Die Grinder Kit 2 Ah Milwaukee 2780-20 M18 FUEL 4-1/2&quot; / 5&quot; Grinder, Paddle Switch No-Lock Braking Angle Grinder supplies maximum sustained power to complete the toughest . Make sure this fits by entering your model number. M18 Fuel 1/4&quot; Die Grinder Kit, Includes: (1) M18 Fuel 1/4&quot; Die Grinder (Tool Only 2784-20), (2) M18 Redlithium Xc5.0 Extended Capacity Battery Pack (48-11-1850), (1) M18 &amp; M12 Multi-Voltage Charger (48-59-1812), (2) Wrench, (1) 1/4&quot; Collet Buy Milwaukee Fuel Electric Grinder Direct and save. 50. Milwaukee Fuel Grinder Kit. The Milwaukee M18 FUEL 4-1/2 in./5 in. Grinder . Previous Next. Shop for Milwaukee Grinders at CPO Milwaukee. FREE Shipping. It generates 11A corded power allowing you to complete the toughest grinding and cutting applications. The POWERSTATE brushless motor delivers maximum power and longer motor life. Buy in monthly payments with Affirm on orders over $50. An on-board fuel gauge lets you know how much power is left in the Milwaukee M18 Fuel grinder system, while the RAPIDSTOP feature will bring the machine to a halt in under two seconds. WIN A FRIDGE FREEZER! This grinder can only run Type 27 discs. The M18 FUEL 125mm (5&quot;) Angle Grinder with Deadman Paddle Switch is the next advancement in power and performance, fast cutting and a lighter and more compact design when compared to the current model. Milwaukee M18 2680-21P 4-1/2 Cordless Grinder Kit (2680-20 + 48-11-1850 + Charger) 2. 2784-22 M18 Fuel 1/4&quot; Die Grinder Kit. The MILWAUKEE M18 FUEL 4-1/2&quot; / 5&quot; Grinder Paddle Switch, No-Lock Kit is the next advancement in power and performance, generating 11A corded power, fastest cutting, and delivering up to 135 cuts per charge. 2 ratings. Out of Stock Online. $729. Condition: New. Purchase any Milwaukee M12 or M18 Power Tool, Kit or Power Pack &amp; a Milwaukee Power Tool Accessory in one transaction for a chance to WIN 1 of 40 ARB Elements Fridge Freezer. 5.0 out of 5 stars. The M18 FUEL 4-1/2&quot; / 5&quot; Grinder generates 11A corded power allowing completion of the toughest grinding and cutting applications, all on . The thin body design gives it optimized balance to rest easily in the hands. Learn more. ** Due to the backing flange on this tool. Which products in Milwaukee Die Grinders are exclusive to The Home Depot? Bare, Milwaukee 2783-20 M18 Fuel 4-1/2&quot; / 5&quot; Braking Grinder. Milwaukee M12 Fuel 1/4 Straight Die Grinder Kit-The Milwaukee Straight Die Grinder features a .3 HP motor output more powerful than pneumatic .25 HP generating 11A corded power, fastest cutting, and delivering up to 135 cuts per charge. Starting at $419.99 .  Available as a kit with 2x 5.0amp batteries Charger and Tool Bag 380. M18 fuel 4-1/2&quot; / 5&quot; braking Grinder - Bare. by Milwaukee. by Milwaukee. Create your FREE Amazon Business account to save up to 10% with Business-only prices and free shipping. The M18 FUEL 4-1/2 In.  Braking Grinder with One-Key Slide Switch, Lock-On Kit  2 Batteries, Model# 2883-22 Milwaukee Fuel M18 Angle Grinder Starter Kit Combo 5.0 Amp Hour Battery Charger. They have ample power for a range of applications, especially in construction and maintenance work. Tool-free accessory changes and guard adjustments mean less downtime during work. Use code: LABOR20. 2780-22 Milwaukee M18 FUEL 4-1/2&quot; / 5&quot; Grinder Kit MFG: Milwaukee Tool MFG Part Number: 2780-22. Milwaukee M18 FMS3050 18V M18 FUEL ONE-KEY 305mm Double Bevel Mitre Saw - Body Back in stock soon Normally 799.99 799.99. jYsD9DKLUVm61nYsite turnto.com. Milwaukee Tool M18 FUEL 18V Li-Ion Brushless Cordless 4-1/2 -inch/6 -inch Grinder Slide Switch Kit w/6.0 Ah Battery. This cordless grinder delivers the power of a corded grinder with up to 2X more run time and up to 10X longer motor life. Milwaukee M18 FUEL 4-1/2-6 Braking Grinder Paddle Switch, No-Lock Bare Tool . Milwaukee M18 Fuel Compact Pipe Threader Price. Power Tool Combo Kits; Drills; Saws; Impact Drivers; Impact Wrenches; Cordless Ratchets; Shop; My account; Contact Us; Products search. View Details. The POWERSTATE Brushless Motor delivers maximum sustained power and 8,500 RPM to remove material faster and increase productivity. / 9 in. Bosch, Dewalt, Milwaukee, and Metabo are a few of the top brands. www.ferguson.com. The Milwaukee 2880-20 M18 FUEL paddle switch angle grinders give you a safer system for shorter grinding and cutting tasks. Register today. Milwaukee 2485-22 M12 FUEL Lithium-Ion Right Angle Die Grinder Kit (2 Ah) Brand: Milwaukee 93 ratings Enhance your purchase Protection Plans From $33.99 These die grinders are powered by Milwaukee batteries of a compatible series and matching voltage The batteries can also power other Milwaukee tools. Milwaukee MXF371-2XC MX FUEL Li-Ion Cordless Backpack Concrete Vibrator Kit. grinder supplies maximum sustained power to complete the toughest grinding, surface preparation and cutting applications. 2880-20 M18 FUEL 4-1/2 / 5 Grinder Paddle Switch No-Lock. Rams + Ram Kits; Automotive Lifts; Four-Post Lifts; Lift Accessories; Motorcycle Lifts; Scissor Lifts; Single-Post Lifts; Two-Post Lifts; Automotive Work Lights; LED Automotive Work Lights; Back Up Cameras, Horns + Monitoring; Air Horns + Sirens; Back Up Cameras, Sensors + Alarms; Batteries, Chargers + Jump Starters; Battery Chargers; Jump . Milwaukee introduces the world&#x27;s first cordless braking grinder stops accessories in under 2 seconds, delivers the power of a corded grinder, and has up to 10X longer tool life. Kit Contents (1) M18 Fuel 4-1/2 Inch or 5 Inch Paddle Switch with No Lock Grinder, (1) M18 Red Lithium XC5.0 Extended Capacity Battery Pack, (1) M18 and M12 Multi-Voltage Charger The world&#x27;s first cordless grinder delivers the power of a corded grinder with up to 2X more run time and up to 10X longer motor life. Using this address could cause a delay in your shipment or your shipment being returned to the shipper. Shop for Milwaukee Grinders at CPO Milwaukee. Right Angle Die Grinder is the first cordless right angle die grinder that delivers the performance and size professional service mechanics demand. The Milwaukee M12 FUEL 12-Volt Lithium-Ion Brushless Cordless 1/4 in. Write a review. Offering the best selection of Milwaukee tools, both new and recondition. Milwaukee 2680-20 M18 18V Lithium Ion 4 1/2 Inch Cordless Grinder with Burst Resistant Guard and Paddle Switch Design. Orders are currently shipping 2-3 . The brushless motor delivers 11-amp power at 8,500 RPM. Debris Baffles - L-shape vents keep debris from entering the tool and damaging internal components to help increase tool life. $275. Only 2 left in stock - order soon. Milwaukee M18 FUEL 4-1/2in./5in. The Milwaukee M18 FUEL 4-1/2in./5in. 4.7 out of 5 stars. Write a review. grinding capacity. 48-59-1812 M18 &amp; M12 Multi-Voltage . model name / number: 2880-20. Slide fit lithium charger. Temporarily out of stock. Look for the compact threader to sell as a kit only when it launches in Spring 2022. The world&#x27;s first cordless grinder delivers the power of a corded grinder with up to 2X more run time and up to 10X longer motor life. 1. $449.00. The POWERSTATE brushless motor delivers maximum power and longer motor life. On Order This item is currently on order and expected to arrive soon, typically 2-6+ business days depending on when order was placed. The M18 FUEL 4-1/2 In. $2,799.00 + Free Shipping. / 5 In. $355.50 $ 355. Braking Angle Grinder Kit. Minimum purchase required. Work with maximum stability with the help of the plastic handle, included in this kit. - 5 in. #4 Milwaukee 2485-22 M12 FUEL Right Angle Die Grinder with 2 Battery and Charger Kit View Product #5 Milwaukee 2784-22 M18 Fuel 1/4 Die Grinder Kit View Product #6 Milwaukee 2680-20 M18 18V Lithium Ion 4 1/2 Inch Cordless Grinder with Burst Resistant Guard and Paddle Switch Design View Product #7 Milwaukee 2460-20 Bare-Tool M12 12V Rotary . New Milwaukee M18FSAGV115XPDB-0 M18 FUEL 115mm Braking Angle Grinder (Bare Unit) 180. Within Milwaukee Die Grinders, the options for battery platforms include Milwaukee M12 and Milwaukee M18. REDLINK PLUS Intelligence ensures unmatched levels of . Home / Power Tools / Grinders / New Milwaukee M18 FUEL Cordless 4-1/2 in. It includes the tool, two 8.0Ah High Output batteries, and an M12/M18 multi-voltage rapid charger along with the lightweight 1/2, 3/4, 1, and 1 1/4-inch dies. Delivering unrivaled performance in a compact structure, all M18 FUEL products feature three Milwaukee-exclusive innovationsThe POWERSTATE Brushless Motor, REDLITHIUM Battery Pack and REDLINK PLUS Intelligence Hardware and Softwarethat deliver unmatched power, run-time and durability on the jobsite. -. Brand: . The Milwaukee M18FSAGV115XPDB is a brushless 18 volt variable speed and braking angle grinder with a paddle switch. Huge selection of Milwaukee Fuel Power Grinders. / 5 in. $429 . 8 offers from $155.00. / 9 in. The Address validation service does not recognize this address. 00. Learn more. / Products / Power Tools / Milwaukee / M18 / Kits / 2780-22 Milwaukee M18 FUEL 4-1/2&quot; / 5&quot; Grinder Kit. The die grinder delivers 20% more power than pneumatic competition and features our POWERSTATE Brushless Motor Technology. The thin body design gives it optimized balance to rest easily in the hands. WIN A FRIDGE FREEZER! Milwaukee - The product is easy to use and easy to handle. Milwaukee M18 FUEL 5&quot; Grinder Slide Switch, Lock-On Kit. Milwaukee M18 Fuel Grinder Paddle Switch (Less Lock) Starting at $179.99. M18CAG115XPDB-502X Brushless POWERSTATE motor. It generates 15A corded power is up to 2 lbs lighter, and has 9 in. - Use code: ID4SALE. $429.00. Product ID: 2780-22. 5.0 out of 5 stars. grinder supplies maximum sustained power to complete the toughest grinding, surface preparation and cutting applications. MILWAUKEE 18V FUEL 2 Piece 1 x 2.0Ah/2 x 5.0Ah Combo Kit M18FPP2S2-502C. Free Delivery. SKU# ..172831. Milwaukee M18 2680-21P 4-1/2&quot; Cordless Grinder Kit (2680-20 + 48-11-1850 + Charger) 84 4 offers from $249.99 Milwaukee 2680-20 M18 18V Lithium Ion 4 1/2 Inch Cordless Grinder with Burst Resistant Guard and Paddle Switch Design 1,465 19 offers from $111.89 Register today. 45. Enhance your purchase . Milwaukee 2485-22 M12 FUEL Right Angle Die Grinder Kit-The M12 FUEL right angle die grinder is the first cordless right angle die grinder that deliver. Milwaukee 2680-22 18V M18 4-1/2 Cut-Off/Grinder Kit. Item Cordless Combination Kit; Cordless Tools Included Angle Grinder, Circular Saw, Hammer Drill, Impact Driver, Impact Wrench, Reciprocating Saw, Work Light; Voltage 18V DC; Power Source Cordless; Number of Tools 7; Battery Capacity (2) 5.0 Ah; Includes (1) Circular Saw Blade, (1) Grinding Disc, (1) Side Handle, (2) Bit Holder, (3) Belt Clip; Tool Brand Milwaukee; Series M18 FUEL Labor Day Sale - $20 off $200! / 5 in. Milwaukee M12 FUEL 1/4&quot; Right Angle Die Grinder Kit . (37) $499. Milwaukee 2880-22 M18 FUEL 18V 4-1/2&quot; / 5&quot; Grinder Paddle Switch No-Lock Kit. 3. 18V batteries and the tools they power are heavier but deliver more torque than tools powered by lower voltage batteries. Look for the compact threader to sell as a kit only when it launches in Spring 2022. 50. Milwaukee 2486-22 M12 FUEL 1/4&quot; Straight Die Grinder 2 Battery Kit Our M12 FUEL 1/4&quot; Straight Die Grinder Kit is designed to replace pneumatic die grinders. The Milwaukee M18 FUEL 4-1/2 Inch / 5 Inch Grinder Paddle Switch No Lock Kit features power and performance, generating 11A corded power, fastest cutting, and delivering up to 135 cuts per charge. Milwaukee M18 FUEL 1/4&quot; Die - Kit (2784-22)Fast shipping on Milwaukee Electric power tools from Weldfabulous.com Milwaukee. 0 My Cart $ 0.00. Shop 23 milwaukee fuel grinder at Northern Tool + Equipment. Milwaukee M18 2680-21P 4-1/2 Cordless Grinder Kit (2680-20 + 48-11-1850 + Charger) 2. Milwaukee 2680-22 18V M18 4-1/2 Cut-Off/Grinder Kit. lighter than other models and has . Details about Milwaukee Fuel M18 Angle Grinder Starter Kit Combo 5.0 Amp Hour Battery Charger. Tool-free accessory changes and guard adjustments mean less downtime during work. SKU# ..172831. Estimate Only, Carrier Delays May Occur. Have a question? Was: $351.10 Details. Purchase any Milwaukee M12 or M18 Power Tool, Kit or Power Pack &amp; a Milwaukee Power Tool Accessory in one transaction for a chance to WIN 1 of 40 ARB Elements Fridge Freezer. 2784-22 Milwaukee M18 FUEL 1/4&#x27;&#x27; Die Grinder Kit Voltage: 18V Height: 4.50&#x27;&#x27; Length: 18.00&#x27;&#x27; Tool Warranty: 5 Years Weight: 3.05 lbs Width: 3.25&#x27;&#x27; Power Source: Cordless Warranty: 5 Year Limited According to Milwaukee, you can make up to 135 cuts in 1/2-inch rebar using a single XC6.0 battery pack. $26 for 12 months with PayPal Creditopens a installment calculator layer* $26 for 12 months. Milwaukee M18 FUEL 7 in. Click Image to Expand. The world&#x27;s first brushless die grinder that delivers corded performance with over 20 minutes of grinding and up to 10X longer motor life.The M18 FUEL &quot; Die Grinder delivers maximum sustained power with 20,000 RPMs capable of running carbide burrs or up to 3&quot; flap wheels for grinding or surface preparation applications. (Pontiac)  image 1 of 1 . Grinder Kit W/ (1) 12.0Ah Battery, Bag &amp; Rapid Charger The Milwaukee M18 FUEL 7 / 9 in Large Angle The Milwaukee M18 FUEL 7 / 9 in Large Angle Grinder is the world&#x27;s first 18-Volt LAG capable of delivering the power of a 15Amp corded LAG. Offering the best selection of Milwaukee tools, both new and recondition. The M18 REDLITHIUM XC5.0 Battery Pack delivers up to 4X more run time and 20% more power. The Milwaukee M12 FUEL Cordless 1/4in. Price: $729. 1,426. Milwaukee M18 FUEL 4-1/2in./5in. IMPORTANT NOTICE REGARDING YOUR ORDER CLOSE. M18 FUEL 4-1/2&quot;/ 5&quot;Grinder Paddle Switch, No-Lock Kit. Brand: MilwaukeeTool. . The POWERSTATE Brushless Motor provides up to 10X longer motor life and lower cost of ownership. The die grinder delivers 20% more power than pneumatic competition and features the Milwaukee POWERSTATE Brushless Motor . SKU: 2881-22. And. It is up to 2 lb. Large Angle Grinder Kit Model Number: 2785-21HD. It generates the power of a 13A corded grinder, brakes all accessories under 3 seconds, and has 6&quot; grinding capacity. Free Shipping Over $99 - **Important Shipping Policy Notice . 15% off orders over $150! Milwaukee 2783-22 M18 FUEL Cordless 4-1/2 in. . Login/Register. Milwaukee M12 FUEL 1/4&quot; Right Angle Die Grinder Kit . Have a question? ";s:7:"keyword";s:26:"milwaukee fuel grinder kit";s:5:"links";s:1204:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=rogers-state-university-basketball-division">Rogers State University Basketball Division</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=casino-strip-tunica%2C-mississippi">Casino Strip Tunica, Mississippi</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=the-rock-musician-was-hit-with-a-rotten-egg">The Rock Musician Was Hit With A Rotten Egg</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=no-child-left-behind-piano-sheet-music">No Child Left Behind Piano Sheet Music</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=ul-lafayette-basketball-record">Ul Lafayette Basketball Record</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=sunray-energy-solutions">Sunray Energy Solutions</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=how-long-does-rapid-re-housing-take">How Long Does Rapid Re-housing Take</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=shelton-state-summer-2022">Shelton State Summer 2022</a>,
+";s:7:"expired";i:-1;}

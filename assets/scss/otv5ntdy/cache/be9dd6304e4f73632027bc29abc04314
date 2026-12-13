@@ -1,0 +1,366 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:18526:"Fight for the galaxy in multiplayer battles across all eras.Reveal trailer Star Wars Battlefront II is a first- and third-person 2017 action-shooter video game published by Electronic Arts and developed by EA DICE, Motive Studios, and Criterion Games that features content from the prequel, original, and sequel trilogy eras from the Star Wars universe. Farmboy. While the original Battlefront II released all the way back in 2005, there are still communities of modders supporting the game with free mod packs and expansions. He originally cost 35,000 credits .  For the hero ships game mode, see Hero Starfighters. Due to the way this mod is made, these issues are a necessary evil, otherwise you would have worse issues that would most likely make the mod near unplayable. Mod launch. . This mod makes Grievous unfold all four of his arms to wield four sabers at the same time. Thrust Surge: General Grievous lunges forward, stabbing his enemy as he pins them down. The mod creates an alternative / parallel reality Star Wars. ), but the core and the spirit of the game will . Epic mod created by Emperor Palpamemes!Check out his epic channel:https://www.youtube.com/channel/UCI52amHkJrbJCzOI5nCAfLQMod gives the General his 2003 Clon. But in GA Im thinking a good alternative could be to use Beating heart or cyborg rage with the 2 clawrush cards that give dmg reduction and extra dmg. About this mod. Units will be organized as MMO classes, trying to give each one a special role that fits a certain team play (like healer, tank, etc. Star Wars Battlefront 2offers us the possibility of playing with several of the best known heroes and villains in the universe created by George Lucas. General Grievous&#x27; Abilities. Star Wars Battlefront 2 Iso Mod 1.5.7. Unique DLs-- Total DLs-- Total views-- Version. I need HD mod (maps and characters). Become the fear of the night as General Grievous, replacing your lightsaber colours with something more seasonal. Oct 31, 2021; Finally Playing Online In Battlefront 2! Top 15 Best Star Wars Battlefront 2 Mods You Should Use If Ewoks can help defeat the Empire, then anything is possible to help you win Star Wars Battlefront II. Star Wars Battlefront 2offers us the possibility of playing with several of the best known heroes and villains in the universe created by George Lucas. The textures are around 2048 x 2048, so they are of very high quality. Playing As Kylo Ren In Battlefront 2! Caleb&#x27;s Ultimate Captain Rex. Watch the caped grievous mod showcase that shows this amazing mod off in star wars battlefront 2. . report. The mod creates an alternative / parallel reality Star Wars. So I gave Ewoks the abilities of General Grievous. Trending pages. 1. Battlefront Plus - PM IA Official Modpack. I will improve in future versions. Unrelenting Advance: Grievous ignites four lightsabers, deflecting attacks and inflicting damage on anyone foolish enough to challenge him. hide. The stock Battlefront II has a similar setup, but the special units in Battlefront Chronicles should have a bit more variety. New Star Wars Battlefront 2 Patch Fixes Vader Survivability, Grievous&#x27; Claw Rush. To my knowledge this may be the only mod out there publicly for the original xbox for battlefront II. 154 comments. Clone Wars era clones (maybe replacement). http://bit.ly/2vfVOpIMod Created By EldeBH and Priscylla the WitchMod Link At https://www.. As each one of them has unique abilities and characteristics , we are going to tell you how each one works in general terms and which are the best cards to use in Heroes and Villains, Supremacy . Optional file for a Crystal Crisis Portrait. 58332. 10.2k. . Contents 1 Overview 2 Levels 3 Health and Movement 4 Weapon 5 Abilities 5.1 Passive Ability Last updated 27 January 2022 2:18PM. Boba Fett: „Erzähl mir von dieser…Gang.&quot; Lortha Peel: „Sie sind halb humanoid, halb Maschine. Fullscreen. This page is about the playable characters. Star Wars: Battlefront II (2017) Mods ; Gameplay ; Correction and improved General Grievous; Correction and improved General Grievous. All articles pertaining to skins, otherwise referred to as Appearances, in DICE &#x27;s Star Wars Battlefront II . arms to wield four sabers at the same time. Star Wars: Battlefront II (2017) Mods ; Gameplay ; Correction and improved General Grievous; Correction and improved General Grievous. Games. Maybe it&#x27;s a hero or villain you want to play as, or modified weapons, or just a skin design that adds a little more oomph. This mod is a complete overhaul of General Grievous that converts him into his alternate universe Jedi counterpart, from my &#x27;What if&#x27; story that I first uploaded on my YouTube channel in the summer of 2019. All of the heroes possess unique abilities that give them a distinct edge on the battlefield. We are emulating the classic Battlefront engine in Unity (with mod support, more in comments) View Comments. news - Battlefront: The Clone Wars mod for Star Wars Battlefront II. Dec 4, 2021; Jar Jar Binks is Disguised As The Emperor In Battlefront 2! Endorsements. Discussion in &#x27;Gaming Archive&#x27; started by Atlas, Feb 3, 2014 with 85 replies and 30,038 views. Version v1.2. - Think over moves and looking weaknesses of the enemy. Grievous, born as Qymaen jai Sheelal, was a Kaleesh male warlord who served within the military forces of the Confederacy of Independent Systems as a commanding officer during the Clone Wars in the final years of the Galactic Republic.In addition to his position as a general within the Separatist Droid Army, the Kaleesh held the title of Supreme Martial Commander of the Separatist Droid Armies . Current plans call for 4-5 special units for each faction, with 2 available on each map. Maybe it&#x27;s a hero or villain you want to play as, or modified weapons, or just a skin design that adds a little more oomph. . Resilient. (No Mods) Battlefront II- LocoSoldier. File information. DISCORD LINK! - Completely reworked units and weapon. The battlefront 2 caped general grievous skin mod is here. Get the mod here He originally cost 35,000 credits to unlock but this cost was removed in the Capital Supremacy Update . This is a. share. 3.8k . Ranging from the cowardly General Grevious to the smooth-talking Lando Calrissian to pajama-wearing Count Dooku. 14: Screen Accurate General Grievous. We host over 3,000 mods created by passionate fans around the world, and thousands of threads of people showcasing their works in progress and asking for assistance. These are the best cards and tips to use with General Grievous in Star Wars Battlefront 2. -You may use this to make a mod for either Battlefront I or Battlefront II.-You may NOT use this to continue the Battlefront Main Play Mod. 1. Han packs a tremendous punch at close range. The Sith Wars II is a era mod for Star Wars Battlefront II and sequel to last year&#x27;s The Sith Wars. Localization Editor Started by GrievousHero , 16 Jan 2021 editor : 3 replies 163 views; GrievousHero 17 Mar 2021 Mod Request: Swap Rey . 1) More popular characters, like Ahsoka and Anakin EP2, instead of Ayla Secura and Ploo Koon. Star Wars Battlefront 3 General Grievous. Star Wars Battlefront II is an upcoming action shooter video game based on the Star Wars film franchise under development by EA DICE in collaboration with Criterion Games and Motive Studios, and published by Electronic Arts. Top 15 Best Star Wars Battlefront 2 Mods You Should Use If Ewoks can help defeat the Empire, then anything is possible to help you win Star Wars Battlefront II. A driving force behind the Rebellion, Princess Leia is one of the galaxy&#x27;s greatest commanders and a skilled soldier. Make General Grievous like the artwork created for the movie (organ enhancement). Credits:-Maveritchell and psych0Fred for helping me to figure out sound.-Pandemic for the Mod Tools, and LucasArts for the game.-Pandemic and LucasArts again for the assets from the BF1 and BF2 Mod Tools. 21507. Fan-made Mod. The young Jedi Knight is a guardian of peace and justice in a dark time, and protects the weak with his flashing blade and mastery of the light side. The one and only General Grievous from EA Battlefront 2. The aim of this project is to give Star Wars Battlefront II players the feeling of the TCW show but still experiencing the classic gameplay style they always loved. This mod will bring back the signature force and saber. Hunt for Jedi as General Grievous in Star Wars™ Battlefront™ II&#x27;s latest Clone Wars update, available now! A small update for Star Wars Battlefront 2 addresses some minor bugs in the game, particularly those affecting its . videogame_asset My games. This mod gives a more accurate look to General Grievous. Join the forums to learn more and share your knowledge about Star Wars: Battlefront. Credits to EA for making the model. He was added to the game on November 28, 2018, as part of the Battle of Geonosis Update. Appearances. Original upload 23 January 2022 7:12PM. Many of the best gameplay mods included in one download that automatically sets up your load order exactly how it&#x27;s intended to be. I hope you all enjoy! File information. New Grievous, new units, realistic fighting heroes, time travel, and more. Have found Clone Wars Extended. NOTE: The Lightsaber VFX may appear incorrectly in the collection menu. STAR WARS™ Battlefront™. It was an ambitious action shooter that gave players the opportunity to step into the shoes of their favorite Star Wars characters, pilot quintessential Star Wars vehicles, and relive classic Star Wars battles. Posted by 1 year ago. save. EA General Grievous has arrived in Battlefront 2, and he&#x27;s not bad. Besides some minor issues with his leg and head, he&#x27;s rigged fine as a . Original upload 23 January 2022 7:12PM. + Post article Articles. 235958. Combat with four lightsabers, drop to an unsettlin. Screen Accurate General Grievous at Star Wars: Battlefront II (2017) Nexus Mod - Star Wars Clones - Ideas of Star Wars Clones #starwars #clonetrooper - Screen Accurate General Grievous at Star Wars: Battlefront II (2017) Nexus Mods and community 0:00. Idea For Grievous Replacement Started by MajesticBroccoli , 18 Mar 2021 : 0 replies 72 views . General Grievous is an absolutely terrifying hero to run into, and with his bugs fixed, he&#x27;s truly a . New Grievous, new units, realistic fighting heroes, time travel, and more. . In 2004, the original Star Wars: Battlefront came onto the scene and took gamers - and Star Wars fans - by surprise. Luke and Han Heroes and Villains are special characters that appear in DICE&#x27;s Star Wars Battlefront and Star Wars Battlefront II based off of characters in the Star Wars universe. Donation Points system. Umbra Operative. WITH EXPLICIT PERMISSION FROM US MOD CREATORS TO UPLOAD, this is the official modpack for the Gameplay Rework &amp; Mods Galore servers! &quot;Main battle rifle of the Clone Army that can be modified for longer range engagements or offer devastating explosive damage.&quot; — In-game description The DC-15LE is a fully-automatic heavy blaster in DICE&#x27;s Star Wars Battlefront II that can be used by the Heavy class after eliminating 50 enemies with the Heavy. This mod is opted-in to receive Donation Points. Last updated 27 January 2022 2:18PM. https://www.moddb.com/mods/circadian-offset-part-1 https://www.moddb.com/mods/pm-ia-battlefront-2-legends-plus https://www.moddb.com/mods/northern-kingdoms-remastered . This mod has been in development since mid 2020 and has evolved in the development stage since then. Gain Health Steal Up for 2 turns, then deal Physical damage (based on Grievous&#x27; Max Health) to target enemy and Stun them for 1 turn. 9 7 14 12 9. . From mods to art to troubleshooting help, we probably have it. Ich bitte Sie, Lord Fett, befreien Sie Mos Espa von dieser Geißel und ich werde meine Tributzahlungen verdoppeln.&quot; — Lortha Peel zu Boba Fett (Quelle) Bei den Mods handelt es sich um eine . Giving him a new hero portrait as well as new details to his appearance. Many lament the transformation of General Grievous from subtle and terrifying hunter to cackling cartoonish villain between Clone Wars (2003) and Revenge of the Sith, so it&#x27;s no surprise that a . If the target was already debuffed they lose 10% of their Max Health (excludes raid bosses and Galactic Legends), which can&#x27;t be resisted, and Grievous gains 10% Max Health for the rest of the encounter. Fandom Apps Take your favorite fandoms with you and never miss a beat. 91st Recon Corps. Heroes are associated with the Light Side while villains are associated with the Dark Side, though both are often . Settings. These special units can combine attributes of the core classes or fulfill their own unique roles on the battlefield. Makes the Jedi Hunter appearance of Grievous look closer to his movie look with the addition of texture changes, subsurface scattering (Makes light shine through his armour like in ROTS), and modeled and textured organs. 0 of 0 . Use code AdiGames to get 3% DISCOUNT for all Star Wars games, DLC! Version v1.0. Star Wars Battlefront II mod | Released 2012. This mod will be based on the Subjagator-class cruiser that General Grievous infamously used against the Republic. 0 of 0 . - New skins for clones (the correct coloring 212th attack battalion) New battle tactic. Old Master. CLICK HERE! MP Safe. Top 3 General Grievous Mods in this Star Wars Battlefront 2 Mod Showcase video. If you know any better mod, then please tell me. Better hero units. The DC-15LE is an elongated heavy blaster baring resemblance to its less refined . 2) Better powers, if possible (without saber throws). About this mod. Nov 8, 2021; Happy Halloween From General Grievous! Grievous, born as Qymaen jai Sheelal, was a Kaleesh male warlord who served within the military forces of the Confederacy of Independent Systems as a commanding officer during the Clone Wars in the final years of the Galactic Republic.In addition to his position as a general within the Separatist Droid Army, the Kaleesh held the title of Supreme Martial Commander of the Separatist Droid Armies . &quot;Obi-Wan was a Jedi Master and General of the Galactic Republic during the Clone Wars, he commanded the 212th Attack Battalion and defeated General Grievous on Utapau.&quot; — In-game description Obi-Wan Kenobi is a Galactic Republic Hero in DICE&#x27;s Star Wars Battlefront II. The greatest jedi murderer, now in an intimidating and deep black color for its robotic parts and a frightening scarlet sabers iconic of the Sith. Endorsements. Play. Version v1.0. Multiplayer safe; Adds accurate details to Grievous&#x27;s body. He arrived on October 30, 2018 as part of the General Grievous Update. Download free maps and mods for Star Wars : Battlefront! So here are the 15 Mods for Star Wars Battlefront II that are highly useful. Includes an optional movie accurate cape addon for those who really want a cape on Grievous. However, I will leave the links to each specific mod where you&#x27;ll be able to download the mod files, and you&#x27;ll be able to see posts from other gamers for who can help you if any problems arise when you download the mod. Get Screen Accurate General Grievous, better hero portrait pictures and a Clo. Space Heroes and other good space stuff. Princess. About this mod. 0:00. General Grievous. Normal map fix. The 2003 General Grievous Audio Overhaul changes the dialogue lines of General Grievous in Battlefront II with those from Grievous in the 2003 Clone Wars series. Replaces Grievous&#x27;s base skin with his appearance from Star Wars: The Clone Wars and his battle damaged skin with a variant of such. 7445 Topics • 21507 Replies. If you&#x27;re looking to jump back into the nostalgic action, here are some of the best mods for Star Wars Battlefront II (2005) that are currently available to download and play. My thinking for this is that In GA there are alot of granades and explosives that might do dmg to you so the dmg reduction card will be more valuable. 5.5k. Mod launch. TOP 5 MODS OF THE WEEK of Star Wars Battlefront 2 Episode 48. WORKS IN MULTIPLAYER. (Sneak peak for next video) Battlefront II- LocoSoldier . 7445. - A more long battle (20-30 minutes) - A more units on a map. -General Grievous -Grievous&#x27;s Fighter (Stock CIS Bomber)-Asajj Ventress -Ventress&#x27;s Fanblade Fighter-Cad Bane -Cad Bane&#x27;s Modified Porax 38 -Magnaguard -Porax 38 . Star Wars Battlefront II mod | Released 2012. Mod is created by Claymaver2000Mod link at https://www.nexusmods.com/starwarsbattlefront22017/mods/2212MOD DESCRIPTIONSith GrievousMakes His Sabers RedMakes . Can any of you suggest a mod? This model was rigged from the port of General Grievous from the leaked files of Star Wars Battlefront 3, the cancelled sequel to Star Wars Battlefront II. Star Wars: Battlefront II (2017) close. This community is dedicated to the games Star Wars: Jedi Outcast (2002) and Jedi Academy (2003). - Simply destroy the everything, leads to defeat. This is a Mod Showcase featuring many epic mods like 2003 General Grievous, Kamino Frontend, Li. Credits: Dominate the battlefield with the help of our complete guide. Battlefront II- LocoSoldier. 15. It comes from modder IKnightTrooperI. Claw Rush: Dropping to a crawl, Grievous scrambles forward, damaging his enemies as he drives them back. To discuss this addon and meet most, if not all Star Wars focused Gmod Developers, join the discord below! General Star Wars: Battlefront II (2017) Discussion: General discussion about Star Wars: Battlefront II (2017) . Unique DLs-- Total DLs-- Total views-- Version. Details include, his throat and eyes looking more movie accurate. When logged in, you can choose up to 12 games that will be displayed as favourites in this menu. Star Wars: Battlefront 2 lets you play as the iconic heroes and villains from the three different eras. 1. The sequel to the 2015 video game Star . 1. This mod is a group collaboration between Dulana57, AlexPo21, and a handful of other Nexus Mod users that brings the notorious Mandalorian, Din Djarin, to Star Wars: Battlefront II. Sie modifizieren ihre Körper mit Droidenbauteilen, um mächtiger und tödlicher zu werden. General Grievous is a Separatist Hero in DICE &#x27;s Star Wars Battlefront II. [discord.gg] Leave a like if you enjoy this addon! Replaces Grievous&#x27;s Shattered skin with his appearance from Crystal Crisis. Close. it was terrifying. ";s:7:"keyword";s:35:"general grievous mods battlefront 2";s:5:"links";s:1906:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=norfolk-state-university-library-dean">Norfolk State University Library Dean</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=halloween-activities-for-kindergarten">Halloween Activities For Kindergarten</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=calls-from-strangers-claiming-i-called-them-2021-uk">Calls From Strangers Claiming I Called Them 2021 Uk</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=njs-040%3A-connection-request-timeout">Njs-040: Connection Request Timeout</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=does-aftershave-help-with-razor-burn">Does Aftershave Help With Razor Burn</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=railways-to-resume-services-near-bangkok">Railways To Resume Services Near Bangkok</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=glow-in-the-dark-contacts-without-blacklight">Glow In The Dark Contacts Without Blacklight</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=mount-vernon-elementary-school-va">Mount Vernon Elementary School Va</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=liquid-air-energy-storage-pros-and-cons">Liquid Air Energy Storage Pros And Cons</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=best-marine-grease-for-wheel-bearings">Best Marine Grease For Wheel Bearings</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=ecuador-travel-vaccine-requirements">Ecuador Travel Vaccine Requirements</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=a-bank-issues-credit-memos-for">A Bank Issues Credit Memos For</a>,
+";s:7:"expired";i:-1;}

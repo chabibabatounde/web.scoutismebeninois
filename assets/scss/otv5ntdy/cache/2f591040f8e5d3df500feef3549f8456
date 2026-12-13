@@ -1,0 +1,367 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:17479:"Results; Card; Card with guide; Podcasts; Champions; Additional events; Ratings; Comments; Name of the event: NJPW Wrestle Kingdom 11 In Tokyo Dome. Wrestle Kingdom 11 in Tokyo Dome was a professional wrestling event promoted by New Japan Pro-Wrestling (NJPW).The event took place on January 4, 2017, at the Tokyo Dome in Tokyo , Japan. ^ &quot;NEW King Of Bethany 2017 « Events Database « CAGEMATCH - The Internet Wrestling Database&quot;. Will Ospreay is scheduled to take the winner of night one&#x27;s Singo Takagi vs Kazuchka Okada match in the main event of night two of this year&#x27;s NJPW Wrestle Kingdom at the Tokyo Dome. Zuletzt stand er bei World Wrestling Entertainment unter Vertrag. NJPW King Of Pro-Wrestling Title Four Way Match (vakant) Toru Yano defeats Bad Luck Fale and BUSHI and Chase Owens (7:43) - TITLE CHANGE !!! Since we are based in Europe, we are forced to bother you with this information. Reply. WWEを経て、 NXTブランドとのNXT英国ブランドで舞台裏のプロデューサーとして働く。. 11 Events H2O 69 Events FREEDOMS 64 Events ACTION 53 Events Paradigm Pro Wrestling 65 Events . Report Save Follow. by KoalaKing Plays Quiz not verified by Sporcle . G1 Climax 26 Day 18 (2016) - Kenny Omega vs. Tetsuya Naito - 9.84 (309) Wrestle Kingdom 11 in Tokyo Dome (2017) - Kazuchika Okada vs. Kenny Omega - 9.80 (486) Wrestle Kingdom 10 in Tokyo Dome (2016) - Hiroshi Tanahashi vs. Kazuchika Okada. The IWGP Heavyweight Championship (IWGPヘビー級王座, IWGP hebī-kyū ōza) was a professional wrestling world heavyweight championship owned by the New Japan Pro-Wrestling (NJPW) promotion. One of their best matches occurred at NXT UK TakeOver: Cardiff, where they went head to head for the WWE . All Matches 9.0 and Up on Cagematch for the year 2021. À l&#x27;instar de WrestleMania pour la WWE, Wrestle Kingdom est le . I think WK14 or WK11 was the best. - Yoshiaki Fujiwara eliminates Captain New Japan (10:26) - Yoshiaki Fujiwara is eliminated (10:32) Daneben tritt er in verschiedenen Independent-Ligen Europa und den Vereinigten Staaten an. I think it was the strongest since 11. Tyler Bate (ur.7 marca 1997 w Dudley w Anglii) - brytyjski wrestler, obecnie występujący w federacji WWE w rozwojowym brandzie NXT.Bate jest zwycięzcą turnieju WWE United Kingdom Championship Tournament, a także inauguracyjnym posiadaczem WWE United Kingdom Championship.Jest najmłodszym inauguracyjnym i singlowym wrestlerem w historii federacji. This website uses cookies. Can you name the Top 100 Greatest Pro Wrestling Matches Ever According to Cagematch.net? Numbers in parentheses indicate the length of the match. L&#x27;11 febbraio a The New Beginning in Osaka, perser i titoli contro gli Young Bucks in un three-way tag team match che includeva anche i Time Splitters. Internet Wrestling Database. :::: Matchguide Rating: 5.97 based on 180 votes. Even though Y2J was already 47 years old, this was one of the best performances of his career, which is admirable. Internet Wrestling Database. Sein bislang größter Erfolg ist der einmalige Gewinn der United Kingdom Championship die er für . Pro wrestling news from WrestlingHeadlines.com. This is a list chronicling the history of professional wrestling at the Tokyo Dome.The Tokyo Dome stadium in Bunkyo, Tokyo, Japan has hosted a number of professional wrestling supercard events over the years. This is a list chronicling the history of professional wrestling at the Tokyo Dome.The Tokyo Dome stadium in Bunkyo, Tokyo, Japan has hosted a number of professional wrestling supercard events over the years. These events often air on pay-per-view (PPV) or are recorded for a future television broadcast. Wrestle Kingdom 9 in Tokyo Dome was a professional wrestling pay-per-view event produced by the New Japan Pro-Wrestling promotion, which took place at the Tokyo Dome in Tokyo, Japan on January 4, 2015. Since we are based in Europe, we are forced to bother you with this information. На 11 ноември 2013, New Japan Pro Wrestling обяви участващите отбори в Световната отборна лига за 2013. Cardona Explains His Issues w/ Murdoch. Dark match: Milano . 11m. (c) refers to the champion(s) heading into the match. It also featured Tetsuya Naito vs. Hiroshi Tanahashi and more. Tana/Okada rivalry is iconic (9 and 10), 11&#x27;s Okada/Omega is possibly the best WK . The latest Tweets from ROH Wrestling (@ringofhonor). Wrestle Kingdom II was a professional wrestling pay-per-view (PPV) produced by New Japan Pro Wrestling (NJPW), which took place on January 4, 2008 from the Tokyo Dome in Tokyo, Japan. NEW JAPAN SHOWDOWN IN SAN JOSE. . It was the second annual event under the NJPW Wrestle Kingdom chronology. Honor Is Real #WatchROH https://t.co/4cdpzthmH9 @rohmerch. International Pro Wrestling: United Kingdom (IPW:UK) was a British promotion based in the South East of England. The latest wrestling news and rumors, WWE wrestling news and results, plus more, since 1998. สร้างบัญชีเข้าสู่ระบบ Pages for logged out editors learn more คุยส่วนร่วม การนำทาง หน้าหลักถามคำถามเหตุการณ์ปัจจุบันสุ่มบทความเกี่ยวกับวิกิพีเดียติดต่อเราบริจาค . Inside Wrestle Kingdom 14 looks at the featured matches from both days of New Japan Pro Wrestling&#x27;s (NJPW) upcoming Wrestle Kingdom events on January 4th and January 5th. However, Reigns was . With the . Zuletzt stand er bei World Wrestling Entertainment unter Vertrag. Le Wrestle Kingdom in Tokyo Dome (souvent écourté en Wrestle Kingdom) est une représentation de catch annuelle japonaise produite par l&#x27;organisation New Japan Pro Wrestling (NJPW). Kazuchika Okada vs. Will Ospreay. Posted by 11 months ago Archived According to CageMatch Ratings, Walter vs. Ilja Dragunov from NXT UK is the 2nd highest rated match of 2020, just slightly behind Okada vs. Naito, the Wrestle Kingdom 14 main event for first place On December 15, 2016, at The O2 Arena, Triple H announced that the . OVW was initially a member promotion of the National Wrestling Alliance (NWA) from its inception in 1993 until 2000 . Since we are based in Europe, we are forced to bother you with this information. Internet Wrestling Database. 4 mois et 11 jours: Tokyo Il est en même temps champion du monde poids lourd junior de la National Wrestling Alliance (NWA) et met en jeu ces deux titres lors de chaque match de championnat. NJPW Wrestle Kingdom 14 in Tokyo Dome Night 2 (1/5/2020): IWGP Heavyweight Championship &amp; IWGP . Wrestling Dontaku: Fukuoka, Japón: 1 161 3 [66] 55 Satoshi Kojima: 11 de octubre de 2010 Destruction &#x27;10: Tokio, Japón: 2 85 1 [67] 56 Hiroshi Tanahashi: 4 de enero de 2011 Wrestle Kingdom V: Tokio, Japón: 5 404 11 [68] 57 Kazuchika Okada: 12 de febrero de 2012 The New Beginning: Osaka, Japón: 1 125 2 [69] 58 Hiroshi Tanahashi: 16 de junio . It was the third annual event under the NJPW Wrestle Kingdom chronology. 11. NEW JAPAN SHOWDOWN IN SAN JOSE. The 10th best PPV of all time according to Cagematch is WWE&#x27;s 15th annual SummerSlam which took place August 25, 2002, in Uniondale, New York. - Zack Sabre Jr. bringt Raymond Rowe zur Aufgabe (6:05) - Toru Yano pins Taichi (6:46) - Toru Yano pins Ryusuke Taguchi (10:15) - Beretta pins Tama Tonga (17:03) 元WWE英国チャンピオンであり、マット・リドルと並んで元NXT . Baltimore, MD This website uses cookies. Top 25 NJPW Matches according to Cagematch user ratings. Omega fell just short of winning the gold, but his performance was remembered more than most wins. Numbers in parentheses indicate the length of the match. Difesero con successo i titoli il 4 gennaio 2015, a Wrestle Kingdom 9, in un fatal 4-way match contro i Forever Hooligans, Time Splitters e gli Young Bucks. Shingo Takagi vs. Andre Cariosca, Atsushi Ishii, Bullet Yoshida, Gaku Inano, Hidenobu Koike, Hidetada Irie, Katsuomi Inagaki, Kazuhiro Ota, Masakazu . Osaka/ OSAKA PREFECTURAL GYM (EDION ARENA OSAKA) MOVIE: NJPW WORLD. www.cagematch.net. The event was held at Epic Studios in Norwich, Norfolk, England and featured the participation of the competitors from 205 Live. Wrestling-Titles.com. NJPW Wrestle Kingdom 16 Day 1 has scored the lowest rating in Cagematch.net among all Wrestle Kingdom events. MOVIE: NJPW WORLD. Wrestle Kingdom 14 in Tokyo Dome was a two-day professional wrestling event promoted by New Japan Pro-Wrestling (NJPW). The two shows took place on January 4 and 5, 2020, at the Tokyo Dome in Tokyo, Japan. [54] 49 Tiger Msk 3 19 février 2006: 2 mois et 14 jours: Tokyo Il remporte aussi le titre de champion du monde poids lourd junior de la NWA. The company is currently run by Al Snow and Matt Jones, who took over from founder and former owner Nightmare Danny Davis . NOV.3.2019. NOV.9.2019. New Japan Pro-Wrestling (NJPW) is the promotion which has held the most shows at the Tokyo . ピート・ダン（Pete Dunne、本名:ピーター・トーマス・イングランド（Peter Thomas England）、1993年 11月9日 - ）は、英国のプロレスラー兼プロモーター。. Osaka/ OSAKA PREFECTURAL GYM (EDION ARENA OSAKA) MOVIE: NJPW WORLD. The career of Kenny Omega changed forever at Wrestle Kingdom 11 when challenging Kazuchika Okada for the IWGP Heavyweight Championship. San Jose, California/ San Jose Civic. IPW:UK Championship Unified British Tag Team Championship All-England Championship BWU U23 Championship IPW:UK Women&#x27;s Championship History Alumni Event history Profile According to Cagematch, including TV, PPV, and live events, he went 87-11 with an 87 win percentage in 2019 then in 2020, he went 29-2 and 2021, he had a record of 33-27. NOV.9.2019. Peter Thomas England (* 9.November 1993 in Birmingham), besser bekannt unter seinen Ringnamen Pete Dunne, ist ein britischer Wrestler.Er steht derzeit bei WWE unter Vertrag und tritt bei NXT und NXT UK auf. In the Main Event we have 4 &quot;Puroresu&quot; legends competing in a tag team match with an emotional ending. NJPW Wrestle Kingdom 16 Day 1 has scored the lowest rating in Cagematch.net among all Wrestle Kingdom events. Wrestle Kingdom 11 in Tokyo Dome (2017) - Kazuchika Okada vs. Kenny Omega - 9.80 (486) Wrestle Kingdom 10 in Tokyo Dome (2016) - Hiroshi Tanahashi vs. Kazuchika Okada - 9.80 (251) Wrestle Kingdom 9 in Tokyo Dome (2015) - Kota Ibushi vs. Shinsuke Nakamura - 9.79 (283) Posted by 2 days ago. Wrestle Kingdom 11 (2017) - 9.74 NJPW Wrestle Kingdom 11 in Tokyo Dome (1/4/2017): IWGP Heavyweight Championship (Rating: 9.82) . Wrestle Kingdom is NJPW&#x27;s version of WrestleMania and this match proved that in grand fashion. The card featured the incredible match between Kazuchika Okada and Kenny Omega. Wrestle Kingdom 11: 6 [114] 11.02.2017 Michael Elgin vs. Tetsuya Naito NJPW The New Beginning: 5 [115] 09.04.2017 Katsuyori Shibata vs. Kazuchika Okada NJPW Sakura Genesis: 5 [116] 03.06.2017 KUSHIDA vs. Will Ospreay NJPW Best of the Super Jr. XXIV: Day 14 5 [117] 11.06.2017 Kazuchika Okada vs. Kenny Omega NJPW Dominion 6.11: 6.25 [118] IPW:UK announced that their December 15th 2019 event would be their last. Christian Cage, AJ Styles . Here are the match ratings for the show according to Dave Meltzer. ^ Kreikenbohm, Philip (November 1, 2014). &quot;IWGP&quot; is the acronym of NJPW&#x27;s governing body, the International Wrestling Grand Prix (インターナショナル・レスリング・グラン・プリ, intānashonaru resuringu guran puri). Wrestle Kingdom III was a professional wrestling pay-per-view (PPV) produced by New Japan Pro Wrestling (NJPW), which took place on January 4, 2009 from the Tokyo Dome in Tokyo, Japan. New Japan Pro-Wrestling (NJPW) is the promotion which has held the most shows at the Tokyo . Wrestle Kingdom 11 took place on January 4th, 2017. 6,014 Events From 285 Promotions on IWTV.live More than 12,158 hours of Wrestling Hundreds of Hours Added Each Month. WWF Wrestling Challenge (1.11.1987) Review Adam Nedeff (December 15, 2021) Memphis Wrestling (1.26.1980) Review Adam Nedeff (December 12, 2021) wrestling. CAGEMATCH » Events Database » NJPW Wrestle Kingdom 11 In Tokyo Dome. This website uses cookies. This article highlights the first of two retirement matches for Jyushin Thunder Liger and the relationship those . On January 4, 2018 at NJPW Wrestle Kingdom 12, Chris Jericho and Kenny Omega collided in a No Disqualification match for the IWGP United States Heavyweight Title. Ratings are from his Wrestling Observer Newsletter (subscribe here). POWER STRUGGLE~ SUPER Jr. TAG LEAGUE 2019~. 6 WALTER vs. Tyler Bate - NXT UK TakeOver: Cardiff (9.52) WALTER and Tyler Bate are two of the most talented breakout competitors in the wrestling business today, and they have gone head to head in some of the best matches in recent memory. POWER STRUGGLE~ SUPER Jr. TAG LEAGUE 2019~. Gran Metalik born August 24 1988 is a Mexican luchador enmascarado masked professional wrestler currently signed to Lucha Libre AAA Worldwide where he Kurt Angle subdued Rey Mysterio with the Ankle Lock in the night&#x27;s exciting opener.. Ric Flair submitted Chris Jericho, Edge defeated Eddie Guerrero, Shawn Michaels defeated Triple H in a non-sanctioned match in Shawn&#x27;s first match with the company in 4 .  Top 25 NJPW Matches according to Cagematch user ratings. 15 is up there as well. This was the twenty-ninth January 4 Tokyo Dome Show and the fourteenth promoted under the Wrestle Kingdom name, which is NJPW&#x27;s biggest annual event and has been called &quot;the largest . Great encounter in which Tanahashi shined in the beginning of his long carrear as the Ace of the company. Беше обявен и отбор, представящ групата Клуб Куршум, включващ Карл Андерсън и дебютиращия Док Галоус. Independent Wrestling. Ohio Valley Wrestling (OVW) is an American professional wrestling promotion based in Louisville, Kentucky. Share. [55] 50 Koji . Internet Wrestling Database. Kyle Greenwood (* 1.März 1987 in Delta, British Columbia, Kanada) besser bekannt unter seinen Ringnamen Kyle O&#x27;Reilly, ist ein kanadischer Wrestler.Bekannt wurde er vor allem mit seinen Auftritten bei der Wrestlingliga Ring of Honor, wo er bis zum 11.Januar 2017 unter Vertrag stand. The United Kingdom Championship Special was a professional wrestling event produced by WWE, that aired exclusively on the WWE Network. . Retrieved January 7, 2022. . . Elle est disponible uniquement en paiement à la séance via Ustream et se déroule tous les ans le 4 janvier au Tokyo Dome à Tokyo, depuis 2007. In fact we have Chono and Muto against Tenzan and Kojima. The event featured ten professional wrestling matches and one pre-show match, six of which were for . MOVIE: NJPW WORLD. All information about cookies and data security can be found in our impressum [German only]. San Jose, California/ San Jose Civic. NJPW Wrestle Kingdom 11 In Tokyo Dome TV-Show. Kenny Omega - NJPW Wrestle Kingdom 11 In Tokyo Dome (9.80) As mentioned above, Kenny Omega and Kazuchika Okada had arguably the best rivalry of all time , and as proof of that, they delivered two of the top 10 matches according to Cagematch.net. 21. Every Wrestle Kingdom ranked by CageMatch rating Since people are beginning to get excited for Wrestle Kingdom 13 this January 4th, let&#x27;s look at the past shows and see how people feel about them. RELATED: Kenny Omega&#x27;s 10 Best Matches, According To Cagematch.net. NOV.3.2019. KING OF PRO-WRESTLING. Close. (c) refers to the champion(s) heading into the match. It was the 26th January 4 Tokyo Dome Show , which is NJPW&#x27;s biggest annual event and has been called &quot;the largest wrestling show in the world outside of the United States&quot; and the &quot;Japanese equivalent to the . The event was filmed on May 7, 2017 and aired on May 19, 2017. KING OF PRO-WRESTLING. Wrestle Kingdom 14 Match Graphic For The First Of Two Jyushin Thunder Liger Retirement Matches via NJPW. Date: 04.01.2017. Cagematch - The Internet Wrestling Database. &quot;NEW Army Of One - Event @ Bethany Town Hall in Bethany, Connecticut, USA&quot;. Since Meltzer ratings are always a hot button issue, here&#x27;s all the matches from cagematch with an overall rating of 9.0 and up so far, in chronological order so you can go through the year. Kyle Greenwood (* 1.März 1987 in Delta, British Columbia, Kanada) besser bekannt unter seinen Ringnamen Kyle O&#x27;Reilly, ist ein kanadischer Wrestler.Bekannt wurde er vor allem mit seinen Auftritten bei der Wrestlingliga Ring of Honor, wo er bis zum 11.Januar 2017 unter Vertrag stand. Peter England (ur.9 listopada 1993 w Birmingham w Anglii) - brytyjski profesjonalny wrestler, obecnie występujący w federacji WWE, gdzie jest obecnym posiadaczem WWE United Kingdom Championship.W WWE oraz federacjach niezależnych występuje pod pseudonimem ringowym Pete Dunne.. Dunne zaczął treningi w 2005 w wieku 12 lat, po czym zadebiutował jako profesjonalny wrestler dwa lata później. These events often air on pay-per-view (PPV) or are recorded for a future television broadcast. It was the 24th January 4 Tokyo Dome Show and the first event on the 2015 NJPW schedule. ";s:7:"keyword";s:28:"wrestle kingdom 11 cagematch";s:5:"links";s:1817:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=alphabet-hearts-printable">Alphabet Hearts Printable</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=what-is-waterproof-grease">What Is Waterproof Grease</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=list-of-texas-state-symbols">List Of Texas State Symbols</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=flourless-chocolate-flan">Flourless Chocolate Flan</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=does-charli-d%27amelio-go-to-school-2020">Does Charli D'amelio Go To School 2020</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=valentines-dinner-2022-near-me">Valentines Dinner 2022 Near Me</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=bogs-whiteout-adjustable">Bogs Whiteout Adjustable</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=concerts-at-winstar-2021">Concerts At Winstar 2021</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=is-lindenwood-queens-safe">Is Lindenwood Queens Safe</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=what-is-a-simulacrum-titanfall">What Is A Simulacrum Titanfall</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=things-to-paint-for-your-mom-on-a-canvas">Things To Paint For Your Mom On A Canvas</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=train-from-manassas-to-florida">Train From Manassas To Florida</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=spaghetti-and-beans-recipe">Spaghetti And Beans Recipe</a>,
+";s:7:"expired";i:-1;}

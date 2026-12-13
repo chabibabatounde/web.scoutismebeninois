@@ -1,0 +1,366 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:20875:"See restaurant menus, reviews, ratings, phone number, address, hours, photos and maps. I&#x27;ve updated the pin location. Click on the Google Map above to get an interactive version and see the area around the Cambria Pines Lodge . Save big with Reservations.com exclusive deals and discounts. Cambria Pines Lodge, in Cambria California, offers hotel rooms,. Cambria Pines Lodge - Tesla. San Simeon Pines Seaside Resort in Cambria, CA is in the California Beaches hotels, resorts, and inns category. Yelp. In the evening, guests can enjoy a drink in the cosy lounge bar. 4 Days and Nights of Musical Discovery. The phone number for Cambria Pines Lodge is: (805) 927-4200. Share. 2905 Burton Dr. Cambria, CA 93428 United States + Google Map. 2905 Burton Drive, Cambria, CA 93428 Thomas No. 2905 Burton Dr. Cambria, CA 93428. Justin Winery - 12 miles NE. Cambria Pines Lodge. 24 Hours. Get Directions. More than a dozen types of accommodations assure a good match with almost any taste and budget. View deals for Cambria Pines Lodge, including fully refundable rates with free cancellation. Accommodations range from rustic cabins to cottages to elegant suites. Cambria Pines Lodge offers 152 accommodations with coffee/tea makers and hair dryers. 53,959 were here. Cambria, 93428. Perfect for couples and families alike, almost every table in the four indoor rooms has a beautiful garden view. Visit us on the web. Home/ United States/ California (CA)/ MapQuest Driving Directions to Cambria, CA. Beds feature down comforters. The restaurant features handpicked produce from its organic kitchen garden. Cambria Pines Lodge Cambria provides parking for guests, and has a therapeutic day spa, sparkling outdoor heated pool, and a relaxing hot tub. Get food delivery from Cambria Pines Lodge in Cambria - ⏰ hours, ☎️ phone number,  address and map. Pet guests love our private on-property dog park! Lightning in a Bottle - 22 miles north. Legal. 2905 Burton Dr , Cambria , California , United States , 93428. Encompassing a breathtaking 25 acres of stunning gardens and Monterey pine forest, our boutique hotel features spacious, pet-friendly . Click here for map &amp; directions . Check Availability for The Lodge at Torrey Pines. Cambria Pines Lodge 2905 Burton Dr. Cambria, CA 93428 North Coast SLO County 805-927-4200 cambriapineslodge.com. We also provide a therapeutic day spa, sparkling outdoor heated pool, soothing hot tub, and . Site by TravelClick, an Amadeus Company . Directions to Cambria Pines Lodge, Cambria. This Cambria hotel provides complimentary wireless Internet access. Below is a list of the nearest beaches to San Simeon Pines Seaside Resort. View map. - See 8,094 traveler reviews, 1,064 candid photos, and great deals for Cambria Pines Lodge at Tripadvisor. cambria pines lodge; After having indicated the starting point, an itinerary will be shown with directions to get to cambria pines lodge with distance and travel time, it will be possible to modify the route by dragging: the route drawn on the map, arrival and departure.You will be able to change the settings such as means of transport, units of measure, tolls and highways. Cambria Pines Lodge. Book your Central California experience at our rustic hotel and enjoy close proximity to the best of Cambria. Be social in the Fireside Lounge with a full bar, cozy fireplace . WiFi and parking are free, and this hotel also features a spa. Book a room. Complete information about Cambria Pines Lodge in Cambria, CA. The business center is an ideal location for meetings and conferences in an environment certain to inspire creative thinking. &lt;style type=&quot;text/css&quot;&gt; @font-face { font . Nestled among 25 acres of lush pines and manicured gardens, this charming resort venue is a picturesque setting to share your vows. Hotel Photos. with Mike Dawes, Calum Graham, Trevor Gordon Hall, Christie Lenee. At Cambria . The Cambria Pines Lodge Restaurant features indoor and outdoor seating. Nestled amid the magical landscape of Cambria, California, Cambria Pines Lodge provides a tranquil coastal getaway in a picturesque setting only minutes from Moonstone Beach and the Fiscalini Ranch Preserve. Our Inn is meant for couples to get away and does not accommodate children younger than 14 or pets. Cambria Pines Lodge. San Simeon Pines Seaside Resort is one of California&#x27;s Coastal Secrets. 55,831 were here. Cambria Pines Lodge Restaurant is a casual, vintage lodge environment that offers indoor and outdoor seating. Moonstone Beach - 1.9 miles NW. Cambria, California, Cambria Pines Lodge Linen Postcard Publisher/Printer: E.B. Take Advantage of the Sauna. Cambria Pines Lodge. Cambria Pines Lodge is a unique property with 152 rooms and suites located on 25 acres of beautiful gardens and Monterey pines halfway between Los Angeles and San Francisco. Concert Venue, American, Hotels &amp; Resorts. Larger map; Nearby Favorite. Contact Info (805) 927-4200 QUESTIONS &amp; ANSWERS What is the phone number for Cambria Pines Lodge? Search for other Hotels in Cambria on The Real Yellow Pages®. Cambria Pines Lodge is less than a 45-minute drive from Paso Robles Municipal Airport. Place an order by calling 805-927-4200. Paso Robles and Morro Bay are also a short drive away. The Lodge offers 152 guest rooms and suites, many with fireplaces, private balconies, and breathtaking forest views. 3.0 Star Property. Cambria Pines Lodge provides a wide variety of accommodations in a picturesque setting. Reviews/comments Subscribe to this thread: By Email. Beachfront in San Simeon - 5 miles NW. Hotel Info. Website. Report. Best Menus of San Luis Obispo. (866) 927-4648. Get Cambria Pines Lodge reviews, ratings, business hours, phone numbers, and directions. Encompassing a breathtaking 25 acres of world-class gardens and Monterey pine forest, our hotel features spacious rooms and suites, beautifully appointed with a thoughtful assortment of contemporary amenities. Encompassing a breathtaking 25 acres of world-class gardens and Monterey pine forest, our Cambria, CA hotel features spacious rooms and suites, beautifully appointed with a thoughtful assortment of contemporary amenities. Driving directions from Sacramento, CA to Cambria, CA.  Cambria Pines Lodge is located at 2905 Burton Dr in Cambria, California 93428. This spa hotel is 2.5 mi (4 km) from Moonstone Beach Park and 13.3 mi (21.3 km) from Cayucos State Beach. 2905 Burton Drive, Cambria, CA. Cambria Pines Lodge is a versatile location that can suit a wide range of wedding events. Get directions, hours, specials, phone number and more for Cambria Pines Lodge. Service-minded staff will welcome and guide you at Cambria Pines Lodge. (805) 927-4200. Specialties: Cambria Pines Lodge is a unique property with 152 rooms and suites located on 25 acres of beautiful gardens and Monterey pines halfway between Los Angeles and San Francisco. CAMBRIA PINES LODGE in Cambria located at Burton Drive 2905. Specialties: Cambria Pines Lodge is a unique property with 152 rooms and suites located on 25 acres of beautiful gardens and Monterey pines halfway between Los Angeles and San Francisco. (800) 966-6490. Nestled on 25 wooded acres, Cambria Pines Lodge offers something for everyone. 2905 Burton Dr Cambria, CA 93428. Phone: (805) 927-4200. Splurge at the Sojourn Day Spa, or relax in the outdoor heated pool. Latest reviews, menu and ratings for Cambria Pines Lodge in Cambria - ⏰ hours, ☎️ phone number,  address and map. 7200 Moonstone Beach Drive. Both business travelers and tourists can enjoy the property&#x27;s facilities and services. There are a number of uncovered outdoor venues and several indoor areas available for couples to choose from. Don&#x27;t stay cooped up on a beautiful summer day! with Special Guest Billy McLaughlin. Thank you for another great season! Follow directions above from Santa Rosa Ave. Mineta San Jose International Airport - 188 miles (Served by many airlines) Take CA-87 South toward Downtown/I-280 Cambria Pines Lodge, Cambria, CA. Encompassing a breathtaking 25 acres of world-class gardens and Monterey pine forest, our hotel features spacious rooms and suites, beautifully appointed with a thoughtful assortment of contemporary amenities. This price is based on the lowest nightly price found in the last 24 hours for stays in the next 30 days. Guests can take a self-guided tour of Cambria or visit Piedras Blancas Elephant Seal Rookery, 20 miles away. Cambria Pines Lodge is great for big groups, and guests favor its private room for important events. View Venue Website. View Venue Website. Guests praise the pleasant rooms. Overview. Located only a mile from downtown, a five-minute drive to the beach, and 9 miles from Hearst Castle, we are a great home base for your stay. More than a dozen types of accommodations assure a good match with almost any taste and budget. Cambria Pines Lodge Restaurant 2905 Burton Dr, Cambria, CA, 93428 (805) 927-4200 (Phone) Get Directions. Phone: (805) 927-4200. Cambria Pines Lodge, in Cambria California, offers hotel rooms,. About Cambria Pines Lodge. Get reviews, hours, directions, coupons and more for Cambria Pines Lodge at 2905 Burton Dr, Cambria, CA 93428. Driving Directions. Estimated driving time is , with an average speed of about 48 miles per hour.If you want more accurate directions from your actual position or to a certain place or street, you may search street or place names directly. Cambria Pines Lodge. San Simeon Pines Resort. This spa hotel is 2.5 mi (4 km) from Moonstone Beach Park and 1.2 mi (2 km) from Cambria Center for the Arts. Address. Nestled on 25 acres of spectacular Monterey Pines and world-class gardens, Cambria Pines Lodge is the ideal Central Coast get-away. Visit Website. 2905 Burton Drive. Arrive at Cambria Pines Lodge; Note: San Luis Obispo Amtrak station is located 3 miles from the airport on the way to Cambria Pines Lodge for those who would prefer to take Amtrak. Book online or call now. Cambria Pines Lodge provides a wide variety of accommodations in a picturesque setting. Prices are subject to change. With RSS. Cambria Pines Lodge can be contacted via phone at (805) 927-4200 for pricing, hours and directions. LCD televisions come with premium satellite channels. The Herb Garden, Succulent Garden, Flower Bed, Green Garden, Gazebo Garden, White Garden, Rose Garden, and Organic Kitchen Garden mingle with lawn areas, secluded pathways, ancient pine trees, and outdoor dining areas to make a garden paradise. cambria pines lodge; After having indicated the starting point, an itinerary will be shown with directions to get to cambria pines lodge with distance and travel time, it will be possible to modify the route by dragging: the route drawn on the map, arrival and departure.You will be able to change the settings such as means of transport, units of measure, tolls and highways. Other features include a heated outdoor pool and spa, Sojourn Healing Arts Spa, and a Nature Trail leading down . Overlooking the garden, Cambria Pines Lodge&#x27;s relaxed restaurant serves local cuisines and is open for breakfast, lunch and dinner. 2905 Burton Drive, Cambria, CA 93428, United States of America - Excellent location - show map. The drink list at Cambria Pines Lodge has everything you need to complete your meal (and your night out). Amenities include an outdoor pool and spa, day spa, free parking and free Wi-Fi. 895 Monterey St. San Luis Obispo, CA 93401 Phone: (805) 781-2670 Fax: (805) 543-1255 slochamber@slochamber.org cambriapineslodge.com +1 805-927-4200 Map Photo Map Satellite Directions Notable Places in the Area Old Santa Rosa Catholic Church Church Nestled amid a magical landscape, Cambria Pines Lodge provides a wide variety of accommodations in a picturesque setting. Downtown Paso Robles - 22 miles east. Address. Charge your electric car at Cambria Pines Lodge - Tesla. 2905 Burton Dr, Cambria, CA, US, 93428 Website Directions Located inside the Main Lodge building at the 25-acre, 152-room Cambria Pines Lodge, this restaurant has a casually elegant ambiance with several pet-friendly outdoor garden patio tables for the hotel&#x27;s pet guests as well as folks staying at other properties in Cambria. Cambria Pines Lodge Restaurant features some herbs and produce freshly picked from our own organic kitchen garden. Other facilities at this Cambria villa include meals and a special menu for kids. Cambria Pines Lodge offers extensive grounds and gardens. Surrounded by the peaceful luxury of more than two-dozen acres of forestry and gardens, the Cambria Pines Lodge presents around 150 traditionally appointed guestrooms and suites, some of which include fireplaces and a relaxing spa tub. More than a dozen types of accommodations assure a good match with almost any taste and budget. Artwork by Seb Solignac. Edit. Driving Directions to Cambria, CA including road conditions, live traffic updates, and reviews of local businesses along the way. Encompassing a breathtaking 25 acres of world-class gardens and Monterey pine forest, our Cambria, CA hotel features spacious rooms and suites. The Restaurant serves breakfast, lunch, and dinner . Description. Cambria Pines Lodge: Refreshing Retreat! Guests at Cambria Pines Lodge can also enjoy a daily hot breakfast buffet. Cambria Pines Lodge. View the menu for Cambria Pines Lodge Restaurant and restaurants in Cambria, CA. Back to list Cambria Pines Lodge. A few miles from HEARST CASTLE and the ONLY motel on Moonstone Drive with private beach access. As of Jan 10, 2022, prices found for a 1-night stay for 2 adults at Cambria Pines Lodge on Jan 11, 2022 start from $127, excluding taxes and fees. Our Sister Properties. Nestled amid a magical landscape, Cambria Pines Lodge provides a wide variety of accommodations in a picturesque setting. Cambria Pines Lodge provides a wide variety of accommodations in a picturesque setting. Stay in one of 152 guestrooms featuring LCD televisions. Firestone Brewery - 22 miles east. Book a Room. Cambria Pines Lodge. The Main Lodge offers conference rooms with full-service catering, an excellent restaurant featuring local wines, and the Fireside Lounge with nightly live entertainment, all . The property also includes access to on-site dining, a lounge and . Andy McKee&#x27;s Musicarium 2022 | 4 days and nights of musical discovery. Located in Cambria, Cambria Pines Lodge is in a rural location, within a 15-minute walk of Fiscalini Ranch Preserve and Cambria&#x27;s Historical Museum. Dinner: 5-8:45pm Room Service: 5-8:30pm, beer and wine are available. Get directions on the ChargeHub Map. Cambria Pines Lodge is an all inclusive venue offering on-site catering, full bar service, table settings and experienced staff to help make your event memorable. Located in Cambria, Cambria Pines Lodge is in a rural location, within a 15-minute walk of Fiscalini Ranch Preserve and Cambria&#x27;s Historical Museum. Accommodations range from rustic cabins to elegant suites. Rating . Cambria Pines Lodge. Stay Up-To-Date. 805-927-4200. (score from 958 reviews) Real guests • Real stays • Real opinions. 2905 Burton Dr., Cambria, CA 93428 United States (USA) View Map Reservations: 1-800-760-7718 Group Sales: 1-800-906-2871. The Fireside Lounge has cocktails and nightly live entertainment. (805) 927-4648. Attractions near Cambria Pines Lodgewith estimated distances. To locate the San Simeon Pines Seaside Resort just select the map tab above. Morro Bay State Park - 20 miles SE. Cambria&#x27;s historic Main Street with its eclectic medley of shops, art galleries, wine bars, and restaurants is within 1 mile and beautiful Moonstone Beach is only 3 miles away. On 25 acres of Monterey pines and gorgeous landscaped gardens, Cambria Pines Lodge offers 152 rooms and suites for every taste and occasion. Fiscalini Ranch Preserve is minutes away. 2905 Burton Dr. Cambria, CA 93428 United States + Google Map. Cambria Pines Lodge is situated nearby to Cambria Fire Department, and close to The Burton Inn. A warm welcome to Cambria. Stay Up-To-Date. Think of the Golden Gate Bridge as a portal to the Bay Area&#x27;s cultural gold mine, whether it&#x27;s wandering San Francisco&#x27;s famous wharf, strolling misty beaches, perusing museums or fine dining that you consider the mother lode. It offers 152 homey rooms housed in several cottage-style wooden buildings amid lovely, relaxing grounds and hiking trails. The Main Lodge offers an excellent restaurant featuring local wines, the Fireside Lounge with nightly live entertainment . General Information. 2905 Burton Dr. Cambria, California 93428 Tel: 805-927-4200 Toll Free: 1-800-966-6490 Email: concierge@cambriapineslodge.com. Accommodations range from rustic cabins to elegant suites. Cambria Pines Lodge in Cambria, California. Browse We also provide a therapeutic day spa, sparkling outdoor heated pool, soothing hot tub, and . Standard Rooms are a little basic and have outdated technologies such as tube TVs, but upper-level rooms and suites have gas . Add a description to . Cambria, 93428. Map &amp; Directions - Cambria Pines Lodge Restaurant View Menu View Menu Back. The Cambria Pines Lodge in Cambria is located at 2905 BURTON DRIVE , Cambria , CA, US . E-12194 Image: Nice and clean Postmark: None Corner Condition: light wear . Value. Name: Cambria Pines Lodge &amp; Restaurant, Category: Hotels &amp; Motels, Phone: 805-927-4200, Address: 2905 Burton Dr Cambria, CA 93428. Cambria Pines Lodge will bring your getaway or event a mix of outdoor adventure and lodging with a rustic ambiance. July 18-22, 2022. Couldn&#x27;t find it as the dinner rush was arriving. Nestled on 25 wooded acres, Cambria Pines Lodge offers something for every taste. Looked afterwards and found it behind the restaurant/reception building. Other features include a heated outdoor pool and spa, Sojourn Healing Arts Spa, and a Nature . Hearst Castle - 10 miles NW. Sign Up. Cambria Pines Lodge can be contacted at (805) 927-4200. The restaurant features some organic herbs and produce hand picked from the Lodge&#x27;s own Organic Kitchen Garden. Book The Lodge at Torrey Pines - Restaurant Onsite. Excellent location - rated 9.0/10! 2905 Burton Dr., Cambria, CA 93428 United States (USA) View Map Reservations: 1-800-760-7718 Group Sales: 1-800-906-2871. Map of Cambria Pines Lodge, Cambria: Locate Cambria hotels for Cambria Pines Lodge based on popularity, price, or availability, and see Tripadvisor reviews, photos, and deals. The lodge accommodates events with banquet facilities for up to 250 people. J. Patrick House &amp; Inn is nestled in a quiet neighborhood amongst the pines. Other Guests Love the Restaurant and Breakfast. Learn About Our Hotel Price Guarantee. Help. Map. Cambria Pines Lodge, Cambria: See 8,080 traveller reviews, 2,142 user photos and best deals for Cambria Pines Lodge, ranked #8 of 15 Cambria hotels, rated 4.5 of 5 at Tripadvisor. Cambria Pines Lodge is a pet-friendly hotel located in the heart of Cambria. Just 5 minutes&#x27; walk from Cambria Historical Museum, the unique Cambria Pines Lodge is just off The Vault Gallery. Welcome to Cambria Pines Lodge Nestled on 25 wooded acres, Cambria Pines Lodge offers something for everyone. For reservations, directions, or questions you can call them at (805) 927-4648. With so many diverse function spaces available, both intimate and large weddings can easily be held at this venue. 8.5. Categories: Hotels Motels and Inns , Restaurants. Get Directions. Driving directions between Sacramento, CA and Cambria, CA. Sign Up. Best Restaurants Nearby. Cambria Pines Lodge - 2905 Burton Drive, Cambria, CA 93428, USA. CAMBRIA PINES LODGE RESTAURANT OPEN FOR TO-GO ORDERS AND ROOM SERVICE. Comment Add a review. Encompassing a breathtaking 25 acres of world-class gardens and Monterey pine forest, our hotel features spacious rooms and suites, beautifully appointed with a thoughtful assortment of contemporary amenities. This is an ideal location for private functions and memorable weddings. Back to Map. Business-friendly amenities include desks along with free local calls (restrictions may apply). Cambria Pines Lodge is located at 2905 Burton Dr, Cambria, CA 93428. Station Information None, Tesla +1 805-927-4200, +1 877-798-3752. http://www.cambriapineslodge.com/ Phone (805) 927-4200 Roadside Assistance . Other features include a h…… COVID-19 updates This beloved, annual event will feature 2 million twinkling Christmas lights, complete with themed vignettes, visits from Santa, cozy fire pits, delicious food and drink and an authentic German Christmas Market. Cambria Pines Lodge Book / Directions The 3-star Cambria Pines Lodge offers comfort and convenience whether you&#x27;re on business or holiday in Cambria (CA). Best Menus of Cambria. 2905 Burton Drive Cambria, CA 93428. ";s:7:"keyword";s:33:"directions to cambria pines lodge";s:5:"links";s:1700:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=british-airways-rdu-to-london">British Airways Rdu To London</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=draftkings-casino-colorado">Draftkings Casino Colorado</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=bosch-cordless-grinder">Bosch Cordless Grinder</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=water-polo-risk-assessment">Water Polo Risk Assessment</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=ugsa-league-rules-2021">Ugsa League Rules 2021</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=are-bear-tracks-in-eyes-common">Are Bear Tracks In Eyes Common</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=how-to-increase-corneal-thickness-naturally">How To Increase Corneal Thickness Naturally</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=top-hvac-distributors-2021">Top Hvac Distributors 2021</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=suffero-latin-conjugation">Suffero Latin Conjugation</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=woodstock-ny-christmas-eve-2021">Woodstock Ny Christmas Eve 2021</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=yum-asia-sakura-rice-cooker-recipes">Yum Asia Sakura Rice Cooker Recipes</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=south-carolina-insurance-commissioner">South Carolina Insurance Commissioner</a>,
+";s:7:"expired";i:-1;}

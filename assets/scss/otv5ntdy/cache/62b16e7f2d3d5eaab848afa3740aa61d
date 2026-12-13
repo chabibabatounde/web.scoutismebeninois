@@ -1,0 +1,368 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:14100:"(n.divMassTransit.hide(),u.add("massTransitCollapse",new p.ChildController({type:"controllers/Property/MassTransitCollapse",namespace:d.get(),register:{bubble:r}}),!0),m.updateController("massTransitCollapse",{$dom:n.divMassTransit,data:{propertyAddressId:o.id}})):n.divMassTransit.remove(),-1===t.exclusions.indexOf("commute")? Dog walking services are offered Monday through Sunday, 8 am to 7 pm.                             Best). If you have any questions or suggestions regarding this matter, you are welcome to contact our customer support team. //# sourceMappingURL=https://assets.homesnap.com/app/js_min/controllers/ActionBar.js.map?hash=8f5964b20d7a7bf8cfc432ee7e36c9fb                             Best), Uptown Dog is a care facility and behavior center that serves pet owners in the Fort Collins metro. The brand names, logos, images and texts are the property of these third parties and their respective owners. The business also offers doggie daycare and grooming services, supervised and manned by a professionally trained staff. //# sourceMappingURL=https://assets.homesnap.com/app/js_min/modules/Collapse.js.map?hash=2196cdc0093dad53a3376befe34005fb :\=([^&]+))?/g;t=a.exec(e);)r=r||{},"string"==typeof t[2]?r[decodeURIComponent(t[1].toLowerCase())]=decodeURIComponent(t[2]):"="!==e.charAt(e.indexOf(t[1])+t[1].length)&&(r[decodeURIComponent(t[1].toLowerCase())]=!0);return r},parseUrl:function(e){if(!e||"string"!=typeof e)return null;var t=/^(http:|https:)?(?:\/\/)?(([^\/\:]+)?(?:(?:\:)([\d]+))?)?(\/[^\s\?]*)(\?[^\#\s]+)? 			function ownKeys(e,t){var o=Object.keys(e);if(Object.getOwnPropertySymbols){var a=Object.getOwnPropertySymbols(e);t&&(a=a.filter(function(t){return Object.getOwnPropertyDescriptor(e,t).enumerable})),o.push.apply(o,a)}return o}function _objectSpread(e){for(var t=1;t=16&&Ge.heatMaps&&Ge.heatMaps.sectionKey&&(We.heatMaps.sectionKey=Ge.heatMaps.sectionKey,We.heatMaps.sectionValues=Ge.heatMaps.sectionValues,Ge.heatMaps.sectionKey=null,Ge.heatMaps.sectionValues=null)))}var a=ce.getBounds();if(a&&(!We.bounds||d(We.bounds,a))){Ge.bounds=We.bounds,We.bounds=a;var n=c(We.bounds),s=We.bounds.getNorthEast(),l=We.bounds.getSouthWest(),p=!1;if(We.polygon.polygon&&We.polygon.bounds&&"HSPropertyAddressItem"!==We.polygon.type){new google.maps.LatLng({lat:s.lat(),lng:l.lng()}),new google.maps.LatLng({lat:l.lat(),lng:s.lng()});We.bounds.intersects(We.polygon.bounds)||(p=!0)}p&&b();var u=new ve.Bounds(s.lat(),l.lat(),s.lng(),l.lng());u&&e&&n&&Le.call("change",{bounds:{bounds:u,zoom:e,pixels:n},clearPolygon:p}),1==We.isSavedSearch?We.isSavedSearch=!1:We.ui.saveSearch.$dom&&We.ui.saveSearch.$dom.find(".polygon-btn").html("Save Search"),We.ui.heatMaps.status&&e<18&&We.heatMaps.polygon&&le(!0),We.localContext.mapShown&&pe&&!We.localContext.contextBubbleVisible&&(pe.locationRestriction=null,pe.isTransitioningMapBounds=!1,pe.isTransitioningMapBounds&&Ge.bounds!==We.bounds||pe.search())}}function i(e){var t="homesnap",o=Pe.get("type");if(o&&o.homesnap&&1===o.homesnap.min&o.homesnap.max>=20&&We.type)return We.type;if(o&&e)for(var a in o)if(o.hasOwnProperty(a)&&o[a].min&&o[a].max&&e>=o[a].min&&e<=o[a].max){t=a;break}return t}function r(e){ce.setMapTypeId(e),"hybrid"===e?ce.setOptions({styles:Fe.hide}):ce.setOptions({styles:Fe.default})}function d(e,t){var o={topRight:ce.getProjection().fromLatLngToPoint(e.getNorthEast()),bottomLeft:ce.getProjection().fromLatLngToPoint(e.getSouthWest())};o.diagonal=Math.sqrt(Math.pow(o.topRight.x-o.bottomLeft.x,2)+Math.pow(o.topRight.y-o.bottomLeft.y,2));var a={topRight:ce.getProjection().fromLatLngToPoint(t.getNorthEast()),bottomLeft:ce.getProjection().fromLatLngToPoint(t.getSouthWest())},n={topRight:Math.sqrt(Math.pow(o.topRight.x-a.topRight.x,2)+Math.pow(o.topRight.y-a.topRight.y,2)),bottomLeft:Math.sqrt(Math.pow(o.bottomLeft.x-a.bottomLeft.x,2)+Math.pow(o.bottomLeft.y-a.bottomLeft.y,2))};return n.topRight>.05*o.diagonal||n.bottomLeft>.05*o.diagonal}function c(e){var t=u(e.getNorthEast()),o=u(e.getSouthWest());return(o.y-t.y)*(t.x-o.x)}function p(e){var t={top:0,bottom:0,left:0,right:0},o=u(e),a=u(We.bounds.getNorthEast()),n=u(We.bounds.getSouthWest());return t.top=Math.round(Math.abs(a.y-o.y)),t.bottom=Math.round(Math.abs(n.y-o.y)),t.right=Math.round(Math.abs(a.x-o.x)),t.left=Math.round(Math.abs(n.x-o.x)),t}function u(e){var t=ce.getProjection().fromLatLngToPoint(ce.getBounds().getNorthEast()),o=ce.getProjection().fromLatLngToPoint(ce.getBounds().getSouthWest()),a=Math.pow(2,ce.getZoom()),n=ce.getProjection().fromLatLngToPoint(e);return new google.maps.Point((n.x-o.x)*a,(n.y-t.y)*a)}function g(){Le.call("changing",{bounds:!0})}function m(e,t){if("object"!=typeof e)switch(e.toLowerCase()){case"zoom":"number"==typeof t&&(g(),ce.setZoom(t));break;case"center":"object"==typeof t&&t.lat&&t.lng&&(g(),ce.setCenter({lat:t.lat,lng:t.lng}));break;case"tilt":if("number"==typeof t){var o=45===t?45:0;ce.setTilt(o)}break;case"type":"string"==typeof t&&r(t);break;case"customboundingbox":if("object"==typeof t&&t.north&&t.east&&t.south&&t.west){We.ui.saveSearch.$dom&&We.ui.saveSearch.$dom.find(".polygon-btn").html(' Saved Search'),We.isSavedSearch=!0;var a=new google.maps.LatLngBounds;a.extend({lat:t.south,lng:t.west}),a.extend({lat:t.north,lng:t.east}),ce.fitBounds(H(a,-.3)),m("zoom",ce.getZoom())}}else for(var n in e)e.hasOwnProperty(n)&&m(n,e[n])}function h(e,t){var o;if("object"!=typeof e)switch(e){case"polygon":case"area":case"school":if("MultiAreaItem"==(null===(o=We.polygon)||void 0===o?void 0:o.type)&&S(),We.polygon.polygon&&"HSPropertyAddressItem"!==We.polygon.type){b();break}case"streetArea":if("HSPropertyAddressItem"!==We.polygon.type){b();break}case"propertyTiles":break;case"drivingDirections":L()}else for(var a in e)e.hasOwnProperty(a)&&h(a,e[a])}function y(t,a){if("object"!=typeof t){switch(t){case"HSStreetArea":if(a&&a.data&&!Array.isArray(a.data)){var n="HSStreetArea"===a.data.type_?a.data:a.data.item,s=a.data.fit||void 0;if(b(),s&&g(),n.segments&&n.segments.length){var l=n.segments.map(function(e){return google.maps.geometry.encoding.decodePath(e)});We.polygon.polygon=P({paths:l})}else I("Remove Street");n.north&&n.south&&n.east&&n.west&&(We.polygon.bounds=new google.maps.LatLngBounds,We.polygon.bounds.extend({lat:n.south,lng:n.west}),We.polygon.bounds.extend({lat:n.north,lng:n.east}),s&&ce.fitBounds(H(We.polygon.bounds,s.percent))),We.polygon.type=t,We.polygon.data=n}break;case"HSAreaItem":if(a&&a.data&&!Array.isArray(a.data)){var i="HSAreaItem"===a.data.type_?a.data:a.data.item;if(We.polygon&&We.polygon.type===t&&We.polygon.data.areaID===i.areaID)break;var r=a.data.fit||void 0;b(),r&&g();var d=E(i.polygon);We.polygon.polygon=x({paths:d,fit:r}),i.north&&i.south&&i.east&&i.west? //# sourceMappingURL=https://assets.homesnap.com/app/js_min/controllers/SearchDropdown.js.map?hash=b00d37ee48933dfc2d1b62851b1f3d6e 		Homesnap.templates["controllers/Property/PropertyFollow.html"]  = '{{#with data}}<button id="{{@root/dom/btnFollow}}" class="btn btn-primary btn-notify paint-first-background paint-first-dark-background-before paint-base-font paint-item-selectable {{#unless status.isFollowed}} btn-notify-off{{/unless}}">	{{#if status.isFollowed}}	Turn off notifications	{{else}}	Notify Me of Price Changes	{{/if}}</button>{{/with}}'; //# sourceMappingURL=https://assets.homesnap.com/app/js_min/controllers/Property/PropertyFavorite.js.map?hash=11046695ea038a147fcdc72202f52765 	 (t.length&&e.push({header:"Recent Searches",items:t}),z.get("commuteTimeBanner",!1)&&e.unshift({items:[{type_:"CommuteTimeBanner"}]}),N.template.get({$dom:z.$dom.ul,data:e})):i()}function s(){var e=[];K&&e.push({items:[{latitude:null,longitude:null,type_:"HSIPLocation"}],divider:!0}),N.savedSearchesList.get({data:{skip:0,take:6},success:function(t){t.data&&t.data.length>0&&(6===t.data.length? We live in Thornton and drive to Berthoud because they are just that great and worth the drive. 		                             5 (  (g=T.get("currentUser"),a()):S.getCurrentUser(function(e){g=e.user,a()},!0)}function a(){k.template.get({$dom:T.$dom,data:{}})}function o(t){v=t.$dom,v.inputMessage.focus(function(e){return d(),!1}),v.inputMessage.change(function(e){v.inputMessage.val()!==w&&(h=!0)}),v.inputNumber.on("blur",function(){$(this).val($(this).val().trim())}),v.form.submit(function(t){if(T.get("viewAsPublic",!1))return alert("This is a preview for demonstration purposes only"),!1;if(d()){v.fieldset.attr("disabled",!0);var n=T.get("propertyAddressItem");q=v.inputName.val()||(g.name?g.name.full:void 0),A=v.inputEmail.val()||g.email,E=v.inputNumber.val()||(g.phone?g.phone.withDashes:void 0),y?k.conversationsCreate.get({data:{entities:[{entityType:C.entity.entityType,entityID:C.entity.entityID}],propertyAddressID:n?n.id:void 0,propertyID:n?n.propertyID:void 0,listingID:n&&n.listing?n.listing.id:void 0,text:v.inputMessage.val(),source:10}}):k.leadGenRequest.get({data:{entityType:C.entity.entityType,entityID:C.entity.entityID,text:v.inputMessage.val(),name:q,email:A,phone:E,propertyAddressID:n?n.id:void 0,propertyID:n?n.propertyID:void 0,listingID:n&&n.listing?n.listing.id:void 0,url:location.href,source:T.get("source",0)}}),e(["modules/FBDare"],function(e){void 0!==e&&e.fbDareEvent("Purchase",n&&n.listing?  //# sourceMappingURL=https://assets.homesnap.com/app/js_min/controllers/Map.js.map?hash=d654968cf26111597dac6635c5c31669 		Homesnap.templates["controllers/ListingDisclaimer.html"]  = '{{#with data}}<div class="bs4--row">	<div class="bs4--col-12">		<div id="divListingInformation">			<div class="bs4--card-header text-black">				<h3 class="headline-4 bs4--my-3">					<span class="headers theme-main-font">Listing Information for {{coStarBrand.listingService}}# {{sourceNumber}}</span>				</h3>			</div>			{{#with listingCourtesyOf}}			<div class="bs4--card-body bs4--pt-5">				<p class="mb-5">					{{#if status.showListingOffice}}					<strong>Listing Broker:</strong>					&nbsp;						{{~#if listingOffice.name~}}						<strong>{{listingOffice.name}}</strong>						{{~else if listingAgent.agentDetails.office.name~}}						<strong>{{ listingAgent.agentDetails.office.name}}</strong>						{{~else if listingAgent.agentDetails.brokerage~}}						<strong>{{listingAgent.agentDetails.brokerage}}</strong>						{{~/if}}					{{/if}}					<br />					{{~#if listingOffice~}}						{{#if status.showListingOfficeStreetAddress}}{{listingOffice.address.fullStreetAddress}}{{/if}}						{{~#and status.showListingOfficeStreetAddress status.showListingOfficeCityStateZip listingOffice.address.fullStreetAddress listingOffice.address.cityStateZip }}, {{/and~}}						{{~#if status.showListingOfficeCityStateZip}}{{listingOffice.address.cityStateZip}}{{/if}}						{{#and status.showListingOfficePhone listingOffice.phone}}							{{~#or status.showListingOfficeCityStateZip status.showListingOfficeStreetAddress }}							<br />							{{~/or~}}							{{listingOffice.phone.withParentheses}}						{{/and}}					{{~else if listingAgent.agentDetails.office~}}						{{#if status.showListingOfficeStreetAddress}}{{listingAgent.agentDetails.office.address.fullStreetAddress}}{{/if}}						{{~#and status.showListingOfficeStreetAddress status.showListingOfficeCityStateZip listingAgent.address.fullStreetAddress listingAgent.address.cityStateZip }}, {{/and~}}						{{~#if status.showListingOfficeCityStateZip}}{{listingAgent.agentDetails.office.address.cityStateZip}}{{/if}}						{{#and status.showListingOfficePhone listingAgent.agentDetails.office.phone}}							{{~#or status.showListingOfficeCityStateZip status.showListingOfficeStreetAddress }}							<br />							{{~/or~}}							{{listingAgent.agentDetails.office.phone.withParentheses}}						{{/and}}					{{/if}}				</p>				{{#if status.showListingAgent}}				<p class="mb-5">					<strong>Listing Agent:</strong>					&nbsp;{{listingAgent.name.full~}} {{~#and status.showListingAgentLicense listingAgent.agentDetails.license}}	{{listingAgent.agentDetails.license}}{{/and~}}				</p>				{{/if}}				{{#and status.showLastChanged @root/data/modificationTimestamp}}				<p class="mb-5">					<strong>Last Changed:</strong>					&nbsp;{{@root/data/modificationTimestamp}}				</p>				{{/and}}				{{/with}}			</div>			{{#if listingCourtesyOf.status.showDisclaimer}}			<div class="listing-disclaimers">				<p id="divDisclaimer" class="small">{{{listingCourtesyOf.disclaimer}}}</p>			</div>			{{/if}}		</div>	</div></div>{{/with}}'; The main boarding suites of Uptown Dog are manufactured by Horst Company and feature the Sani-Track system that prevents cross-contamination, 1120 Delaware Avenue, Longmont, CO 80501Longmont, CO 80501, FacebookWebsite(720) 684-4959Leave Feedback. 		Homesnap.templates["controllers/Property/PropertyAddressMaster.html"]  = '{{#with data}}<div id="{{@root/dom/divSchema}}"></div>{{#if actionBar}}<nav class="navbar navbar-default navbar-fixed-top action-bar-container">    <div id="{{@root/dom/divActionBar}}" class="container"><!--Action Bar--></div></nav><div class="container-fluid" style="margin-top: 40px;"></div>{{/if}}<div id="{{@root/dom/divHeader}}" class="ps-r"></div><div class="pb-15">	<div class="container">		{{#with propertyAddressItem}}		<div class="bs4--row flex-row-container bs4--flex-wrap bs4--wrap-md-nowrap">			<div class="col-lg-8 col-md-7 col-xs-12 flex-column-container">				<div id="{{@root/dom/divBreadCrumbs}}" class="search-breadcrumbs-container"></div>				<div id="{{@root/dom/listingMediaCircles}}"></div>				{{#if @root/data/badges}}				<div id="{{@root/dom/divBadges}}"></div>				{{/if}}				<div class="row bs4--py-2">                    {{#if propertyCount}}                        <div class="bs4--d-none bs4--d-sm-block col-xs-12 col-sm-4 col-sm-push-8 col-md-5 col-md-push-7 col-lg-4 col-lg-push-8 property-header-units text-right headline-3 bs4--font-weight-bold theme-main-font"> {{propertyCount.commas}} Units</div>					{{else if price}}					<div class="col-xs-12 col-sm-4 col-sm-push-8 col-md-5 col-md-push-7 col-lg-4 col-lg-push-8 text-right pt-20">						{{#and listing transactionType.forSale}}						<div class="property-header-est-mortgage text-light small">Est. ";s:7:"keyword";s:43:"pathfinder: wrath of the righteous tiefling";s:5:"links";s:2082:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=best-vietnamese-restaurant-in-san-diego">Best Vietnamese Restaurant In San Diego</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=how-to-unlock-general-grievous-in-battlefront-2">How To Unlock General Grievous In Battlefront 2</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=riverbank-roller-skating-hours">Riverbank Roller Skating Hours</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=vodafone-mobile-number-series">Vodafone Mobile Number Series</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=how-much-natural-sugar-per-day-for-weight-loss">How Much Natural Sugar Per Day For Weight Loss</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=cia-cyber-security-salary-near-ho-chi-minh-city">Cia Cyber Security Salary Near Ho Chi Minh City</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=ncsu-study-abroad-scholarships">Ncsu Study Abroad Scholarships</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=ice-cream-trucks-for-sale-by-owner">Ice Cream Trucks For Sale By Owner</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=aldersgate-village-sale">Aldersgate Village Sale</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=commissioner-of-police-telangana">Commissioner Of Police Telangana</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=sunray-energy-solutions">Sunray Energy Solutions</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=consensus-guidelines-definition">Consensus Guidelines Definition</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=simply-coaching-login">Simply Coaching Login</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=sprinter-van-auction-near-me">Sprinter Van Auction Near Me</a>,
+";s:7:"expired";i:-1;}

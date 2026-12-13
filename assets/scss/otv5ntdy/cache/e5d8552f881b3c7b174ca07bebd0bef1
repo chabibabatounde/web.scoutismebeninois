@@ -1,0 +1,367 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:12410:"11. premium quality and free UK delivery on all orders over 60. You just feel low and stressed. In their natural habitat, these plants grow on trees, so they need a potting material that simulates a host like redwood bark chips, ground fir tree bark, or Monterey pine bark chips.  They come in a variety of shapes sizes and colors which make them perfect for any room. Trees are popular houseplants due to the structural element they add to living spaces as well as the air-cleaning qualities they possess. Professional academic writers.  Bright colors and low prices distinguish our potting pots from others. Featuring high on many popular indoor plant lists is the Rubber plant  Banana trees are the ultimate plant for an indoor tropical paradise. Among all the palm trees, parlor palms are a great place to start for the beginner. Basically, weve worked hard to ensure your tree thrives at our nursery and beyond, so youll get the same great-tasting fruit, season after season.  the dappled amber effect will catch the light and brighten up even the darkest room.  Need some help?  You can pot it, hang it, or even grow it along a trellis or pole. From window flower boxes to decorative tubs for trees or round styles, our range of extra-large coloured planters are ideal for styling this years garden. If you want these six trees to be happy and healthy indoors, give them as much light as possible. 5. This ceiling fan comes with a 4-1/2 in. The best air purifying plants include the spider plant, snake plant, devils ivy, Chinese evergreen, peace lily, bamboo palm, dracaena, Barberton daisy, and weeping fig.  Lightweight with a monochromatic finish, this is the perfect alternative to a heavy ceramic pot. Find applications for indoor, outdoor, underwater and temperature - controlled storage monitoring.  Light: Low light or indirect light Water: When the soil is dry to the touch Size: Up to 12 inches tall 5.   Evergreen trees deliver year-round color, provide much-needed shade, and can act as a windbreak against strong winds. Young trees require weekly watering whereas watering needs recede as the tree matures. A houseplant, sometimes known as a pot plant or an indoor plant, is an ornamental plant that is grown indoors.  stressful day.  get in touch with us today for free expert advice. It comes in three different color options, including beige, blue, and a funky leopard print, so cat owners will find a style that fits their decor and style. Browse Onset's HOBO and InTemp data loggers including temperature data loggers. The parlor palm is one of the most popular indoor palms grown in most temperate countries, favored because it adapts to relatively low light and handles lower temperatures.  low cost, and colorful. Good light is required for Orchids to grow healthy and happy, but they can also do well in low-light conditions or under artificial light. Palms & trees 9 Hanging & climbing 15 Plant Height. Depending on the variety these plants can grow from 2 feet tall and 2 feet wide to a 5 feet tall and 5 feet wide. In their natural habitat, these plants grow on trees, so they need a potting material that simulates a host like redwood bark chips, ground fir tree bark, or Monterey pine bark chips.  It is the 6th largest and the 14th most populous of the 50 states. The angle and color of shadows are inconsistent. Your children are tired from school. With its large, deep green, variegated or glossy leaves and a vertical growing nature, rubber plant not only brings a sense of sophistication to casual spaces, but also softens modern rooms. Heres a list of the best tall and large indoor trees for low light: 1. Arizona (/  r   z o n  / ARR-ih-ZOH-n; Navajo: Hoozdo Hahoodzo Navajo pronunciation: [hozto hahotso]; O'odham: Al onak) is a state in the Western United States, grouped in the Southwestern and occasionally Mountain subregions. These trees are typically needled and broad-leafed, and come in a wide range of colors - hunter green, silvery blue, yellow, copper, gray-green, blue-green, chartreuse, and variegated mixtures.  A basic rule is to look at the leaves. Botanical Name: Strelitzia reginae Sun Exposure: Bright, indirect light Soil Type: Well-draining potting mix Soil pH: 5.5 to 7.5 With the right amount of light and a little TLC, this stunning flowering tropical can grow as tall as five feet indoors, with long, blade-like leaves that can reach three or four feet in length. <a href="http://recorder.butlercountyohio.org/search_records/subdivision_indexes.php">Your Link  Banana Trees, Pruning and More. Starting our list of cat trees for large cats is this tree tower from Go Pet Club. 6 Low Light Indoor Trees 1. You cant go wrong with monochrome shades of grey, white and black. Whats not to love about evergreens?  When you choose an indoor tree, you must consider light and moisture requirements and its mature size.   Rubber plant (Ficus elastica) For large indoor trees for low light rooms, a rubber tree is a great choice because of large glossy leaves that capture the little light available for photosynthesis. Some of these houseplants are safe for cats and dogs and can grow indoors in low light settings such as bedrooms and bathrooms. LED Indoor Flemish Brass Ceiling Fan with Light Kit For indoor room cooling and air circulation, For indoor room cooling and air circulation, install the Hampton Bay Glendale 52 in. These trees are typically needled and broad-leafed, and come in a wide range of colors - hunter green, silvery blue, yellow, copper, gray-green, blue-green, chartreuse, and variegated mixtures. In general, they are keen on water but can, like every plant, be over-watered. Call 01825 841194   Air quality; Find a playground or recreation center; Events in Philadelphia parks; Get organic materials; Dispose of organic materials; Get a trail permit; Report an environmental justice concern; Request a dog run; Tree related services. List (surname) Organizations. List College, an undergraduate division of the Jewish Theological Seminary of America; SC Germania List, German rugby union club; Other uses.    How to Prune Banana Trees and Long-Term Care get in touch with us today for free expert advice. Tracey Hairston. Can tolerate temperatures as low as 12 F (-11 C). As such, they are found in places like residences and offices, mainly for decorative purposes.Common houseplants are usually tropical or semi-tropical, and are often epiphytes, succulents or cacti.  Call 01825 841194 Angle of list, the leaning to either port or starboard of a ship; List (abstract data type) List on Sylt, previously called List, the northernmost village in Germany, on the island of Sylt 6. Whats not to love about evergreens?  premium quality and free UK delivery on all orders over 60.  Triangle Ficus (Ficus triangularis)"From the same genus as the classic 'Rubber Tree' and the ever-trendy but hard-to-keep-alive 'Fiddle leaf  An indoor tree serves the same function in a room as a piece of furniture: it acts as an anchor and sets a mood in a room. Parlor Palm Care . The eye-catching tropical Monstera adansoniis common name, swiss cheese vine, refers to its uniquely perforated leaves.Scientists believe these holes allow Monstera to withstand strong winds and allow light to reach down to the lowest parts of the plant in its natural environment.. Care tips: Monstera likes low to bright     Solar energy is radiant light and heat from the Sun that is harnessed using a range of technologies such as solar power to generate electricity, solar thermal energy (including solar water heating), and solar architecture.. Swiss cheese vine. Rounding out our list of the best low-light indoor plants is the arrowhead plant (also known as the American evergreen).   Flemish Brass Ceiling Fan.   Need some help? Adjunct membership is for researchers employed by other institutions who collaborate with IDM Members to the extent that some of their own staff and/or postgraduate students may work within the IDM; for 3-year terms, which are renewable. Having large, light green leaves with slender, waxy, and dark foliage, it creates quite a bold statement and pairs well with the surroundings. If you want an indoor bonsai tree to stay green then youll need one that loves indirect sunlight or artificial light. People. Living room Low light Indoor Plants; Plants for Low Light Corridor; Small Living Room Plants; Small Study Plants; Plants for a Kitchen with Low light ; Here we will divide the 10 must-have low-light indoor plants that you'll love into two broad categories - indoor plants on a budget (under Rs.300) and  Bonus: They're pet-friendly, the ASPCA confirms. Dispose of Christmas trees; Recycle fall leaves; Trees, parks & the environment. Also Read: How to Grow Feijoa.  Indoor Plants Large & Small. Here you will find all types of modern designs for inexpensive indoor or outdoor flower containers. Marantha leuconeura is a good choice if you want something with a low light indoor plant with bright foliage to add a pop of color to a drab area of the house because its leaves have variegation in rich green, purple, yellow, and red.. Good light is required for Orchids to grow healthy and happy, but they can also do well in low-light conditions or under artificial light. This lets us find the most appropriate writer for  Also known as the Kris plant, these large low light houseplants prefer moist soil and high humidity for the best growth. This large low light houseplant can really make a statement in your home if you let it grow to its full potential. The Best Ferns to Grow Indoors; 22 Easy-to-Grow Annual Flowers That Thrive in the 20 Best Plants for Cleaning Indoor Air $12 at Etsy All the latest news, views, sport and pictures from Dumfries and Galloway.  Our global writing staff includes experienced ENL & ESL academic writers in a variety of disciplines. Shadows on the Moon are complicated by reflected light, uneven ground, wide-angle lens distortion, and lunar dust.There are several light sources: the Sun, sunlight reflected from the Earth, sunlight reflected from the Moon's surface, and sunlight reflected from the astronauts and  Monochrome Extra Large Indoor Planter for Trees. Source: (Meraki Market)2.  Hydrangeas can grow in full to partial sunlight, depending on the variety of plant. Evergreen trees deliver year-round color, provide much-needed shade, and can act as a windbreak against strong winds. Rubber plants are easy to grow hence with well aerated and good draining potting soil, the plant will not disappoint.  During the winter, mist the plants frequently to help prevent the leaf tips from turning brown. Its capital and largest city is Phoenix.  They can grow as trees or climbing vines, but most are grown as a shrub. Rubber Plant.  The best indoor bonsai trees for beginners are meaning that plants which can withstand low light, neglect, and temperature changes. Glendale 52 in.  Trees give a special quality to shade because the light passing through the green leaves has all the harsh red light filtered out of it, meaning the light is restful to the eyes and calming to the soul. Tried-and-true parlor palms can withstand sporadic watering and low-light conditions, including near north-facing windows. This suggests that artificial lights were used. Maranta leuconeura (Prayer Plant).  Botanical Name: Ficus lyrata Size: 5-6 feet Fiddle Leaf Fig is a great indoor plant for rooms and offices alike. Because weve provided a head start on growth, you can expect consistency and ease for the life of your Banana Tree. Available in dark green and variegated forms, spider plant, Chlorophytum comosum, makes a great tabletop or basket plant in low-light conditions.   This houseplant needs to be kept out of direct sunlight in order for the variegated pattern on the   Hortensia is a popular plant because of its large and colourful flowers.  Take a look at our premium range of large and tall indoor plants, We also have a range of plant care products to help keep them looking great.  Guava Indoor Plants Large & Small. This is definitely a plant that you wouldnt want to miss in your living room.   Copy and paste this code into your website. Take a look at our premium range of large and tall indoor plants, We also have a range of plant care products to help keep them looking great. Fertilize once in every two months with a light and well-balanced 8-8-8 fertilizer.  ";s:7:"keyword";s:25:"hospital utilization rate";s:5:"links";s:1911:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=paypal-echeck-friends-and-family">Paypal Echeck Friends And Family</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=cattail-lane-fond-du-lac%2C-wi">Cattail Lane Fond Du Lac, Wi</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=washburn-volleyball-schedule-2021">Washburn Volleyball Schedule 2021</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=land-for-sale-in-cherry-creek%2C-ny">Land For Sale In Cherry Creek, Ny</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=lawrenceville-school-average-gpa">Lawrenceville School Average Gpa</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=assessment-of-learning-disability-ppt">Assessment Of Learning Disability Ppt</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=royal-green-label-template">Royal Green Label Template</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=oregon-garden-resort-breakfast">Oregon Garden Resort Breakfast</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=pontiac-trans-sport-van-for-sale-near-london">Pontiac Trans Sport Van For Sale Near London</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=farmhouse-tv-stand%2C-grey-wash">Farmhouse Tv Stand, Grey Wash</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=fryeburg-fair-food-vendors-2021">Fryeburg Fair Food Vendors 2021</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=disney-dooney-and-bourke-2017">Disney Dooney And Bourke 2017</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=heidelberg-university-ranking">Heidelberg University Ranking</a>,
+";s:7:"expired";i:-1;}

@@ -25,7 +25,7 @@
           <span>
             Selon les informations saisies, nous calculons votre cotisation annuelle.
             <br>
-            Un taux supplémenataire de 4% de votre montant final, sera appliqué pour les frais de transation.
+            Un taux supplémenataire de 3% de votre montant final (sans les frais de paiement), sera appliqué pour les frais de service.
             <br>
             Besoin d'aide? <a target="_blank" href="https://wa.me/22940168496?text=Bonjour, j'ai besoin d'aide pour payer ma cotisation annuelle sur le site web du Scoutisme Béninois.">Cliquez ici pour</a> envoyez un message whatsapp à l'administrateur du site. 
           </span>
@@ -137,7 +137,7 @@
   <script type="text/javascript">
     var donnees = {};
     var montant = 0;
-    var taux = 0.04;
+    var taux = 0.03;
     var tableDesPrix = [0,5000,4000,3000,2500,2000,1000];
     var time = 1;
     var intervalID =  0;
@@ -161,7 +161,7 @@
       if (isNaN(montant)){
         donnees.montant = $("#montant").val();
         let resume = "<strong>Montat de la cotisation : </strong>0 F CFA <br>";
-        resume += "<strong>Frais de transation ("+taux*100+"%) : </strong>0 F CFA <br>";
+        resume += "<strong>Frais de transation ("+(taux*100).toFixed(2)+"%) : </strong>0 F CFA <br>";
         resume += "<strong>Net à payer : 0 F CFA </strong>";
         $("#resume").html(resume);
         $("#vvaleur").html("0");
@@ -169,7 +169,7 @@
       }else{
         donnees.montant = $("#montant").val();
         let resume = "<strong>Montat de la cotisation : </strong>"+montant+" F CFA <br>";
-        resume += "<strong>Frais de transation ("+taux*100+"%) : </strong>"+(montant * taux)+" F CFA <br>";
+        resume += "<strong>Frais de transation ("+(taux*100).toFixed(2)+"%) : </strong>"+(montant * taux)+" F CFA <br>";
         resume += "<strong>Net à payer : "+((montant * taux)+montant)+" F CFA </strong>";
         $("#resume").html(resume);
         $("#vvaleur").html(montant);

@@ -7,7 +7,8 @@ class Collecte extends CI_Controller {
 		if (isset($_POST['montant'])) {
 			$this->load->model('Cotisation_model', 'Cotisation');
 			$data = [
-				"amount" => $_POST['montant']+($_POST['montant'] * 0.04),
+				//"amount" => $_POST['montant']+($_POST['montant'] * (0.04125)),
+				"amount" => $_POST['montant']+($_POST['montant'] * (0.035)),
 				"apiKey" => '530ca9f72e3383c356808973cba8cfc1',
 				"mode" => 'prod',
 				"email" => $_POST['email'],

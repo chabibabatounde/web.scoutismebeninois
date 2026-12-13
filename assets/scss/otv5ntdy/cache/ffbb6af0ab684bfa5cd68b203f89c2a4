@@ -1,0 +1,366 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:11154:"All patients undergoing vitrectomy for visually disabling floaters between July 2003 and June 2016 were included in this . A single bothersome opacity was found in 25 eyes, while multiple opacities were seen in 17 . When dense, asteroid bodies may preclude ophthalmoscopy of the retina although they rarely impair the patient&#x27;s vision. Asteroid hyalosis (AH) is a degenerative eye condition marked by a buildup of calcium and fats, or lipids in the vitreous humor - the gel-like fluid between your eye&#x27;s retina and lens and makes up most of the volume of the eye. 3 PVD is a separation of the cortical vitreous from the . The clinical significance is limited, as for vitreous floaters. This is due to reduced contrast sensitivity and multiple focal planes in the eye, which allow multiple floaters to be visualised. Interestingly in these patients the signs are completely disproportionate to the symptoms which can . Ocular Amyloidosis has been reported in almost every part of the eye as well as adnexal and orbital tissues. The clinical significance is limited, as for vitreous floaters. The clinical appearance can be very dramatic, and sometimes the fundus can be completely obscured. The PHF status was assessed using OCT (100 with V. 4.0 software; Optovue RTVue, Freemont, California ) and slit lamp biomicroscopy; this was confirmed intraoperativley using BIOM viewing system . Asteroid hyalosis. in your vision, it&#x27;s not usually a sign of anything serious, especially if: you&#x27;ve had them for a long time. Abstract. This condition predisposes to retinal detachment. In most cases, no eye floater treatment is required. Asteroid hyalosis (AH) is a degenerative eye condition marked by a buildup of calcium and fats, or lipids in the vitreous humor - the gel-like fluid between your eye&#x27;s retina and lens and makes up most of the volume of the eye. sudden onset of floaters, photopsia, blurred vision, visual field loss, veil or curtain over vision. Asteroid bodies are chemically . These are generally very annoying especially when they first begin but are usually harmles. Answer (1 of 3): Floaters represent what is call vitreous syneresis when the gel amd matrix in the center of the eye breaks down and one is able to see the fibers because a shadow is cast onto there retina. Floaters may be from blood, cells from underneath the retina, inflammation, asteroid hyalosis, from a PVD or from condensation . Asteroid hyalosis is a degenerative condition of the vitreous with a prevalence of 1.2% in adults. A search of PubMed, EMBASE, and the Cochrane Library was undertaken between November 10 and November 13, 2019, for English language articles published after 1990 using the keywords &quot;vitreous opacity,&quot; &quot;vitreous opacities,&quot; &quot;vitreous floater,&quot; &quot;vitreous floaters,&quot; and &quot;asteroid hyalosis.&quot; Extremely low complication rate of .10% (vs. 6.5% for vitrectomy in the first year) Floaters are vaporized, not removed like with a vitrectomy; No blood is supplied to floaters, so no vitreous hemorrhage or bleed potential . Vitreous hemorrhage vs. Asteroid Hyalosis. Read. By Dr.Ahmed Omara Hope it is helpful. It is named for the calcium-lipid particles that float around in the vitreous collagen. In the vast majority of cases, eye floaters are nothing more than bothersome, and people can usually ignore them more easily as time passes. Asteroid hyalosis is a degenerative condition of middle-aged and older dogs in which small foci of calcium-lipid complex (0.03 to 0.1 mm) become diffusely suspended within the vitreous body (Figure 5-18). Fig 2. Although floaters can be due to vitreous hemorrhage, asteroid hyalosis, uveitis, amyloid or syneresis, the majority of symptomatic patients show separation of the posterior vitreous (PVD), classically with a Weiss ring where the vitreous has avulsed from the optic disc. Asteroid hyalosis is an accumulation of calcium pyrophosphate spheres within the vitreous that typically causes minimal visual disturbance (figure 3). Floater only vitrectomy, shown here, is the basic operation a retina specialist uses to treat patients with floaters. Asteroid hyalosis (AH) is a degenerative eye condition marked by a buildup of calcium and lipids, or fats, in the fluid between your eye&#x27;s retina and lens, called the vitreous humor.It&#x27;s . Patients with long axial length (&gt;27.0mm) or high myopia (spherical equivalent &gt; 6.0D), previous ocular surgery or trauma, and other ocular conditions which would be expected to be associated with an increased number of floaters, such as retinal tear, rhegmatogenous retinal detachment, diabetic retinopathy or asteroid hyalosis were excluded too. Eye floaters (myodesopsias) emerge as a consequence of opacities developed in the vitreous fluid of the eye. Pesakit lain yang menuntut pekerjaan atau hobi, seperti pemandu trak profesional atau atlet luaran, mungkin mempunyai lebih banyak aduan dan kehadiran floaters mungkin mempunyai kesan yang lebih mendalam terhadap kehidupan harian mereka. Methods: Consecutive, comparative single-surgeon case series. A very good, if very clinical paper on asteroid hyalosis in galactose fed dogs Molvis.org. Floaters are also a possibility following YAG capsulotomy to treat posterior capsule opacification, which is commonly encountered after cataract removal. Thirty-eight percent found Nd:YAG vitreolysis moderately improved their symptoms while 61.5% found no improvement. Indications for surgery were Fuchs heterochromic cyclitis (9 patients), asteroid hyalosis (12 patients), and vitreous syneresis (76 patients). Purpose: To ascertain whether posterior hyaloid face (PHF) status (attached vs detached) affects the risk of intraoperative retinal breaks and number of operations in patients undergoing vitrectomy for floaters. Thirty-nine of 42 eyes received Nd:YAG vitreolysis. Contact our office today for an appointment. Data were collected from 97 patients (55 males and 42 females). Look for These Signs. The Content on this Site is presented in a summary fashion, and is intended to be used for educational and entertainment purposes only. 6 Choroidal nevus vs. malignant melanoma Corneal Foreign Body Vitreous Hemorrhage endophthalmitis old retinal detachment repair asteroid hyalosis, vitrectomy consideration ruptured limbal sutures ectopic pupil secondary to peripheral anterior synchiae Chalazion Orbital Pain Thygeson&#x27;s Keratitis Blepharochalasis Iris melanoma Herpes Simplex . Similar to asteroid hyalosis, synchysis scintillans is an ocular condition where there is accumulation of cholesterol crystals in the vitreous humor of the eye. Symptomatic vitreous floaters can arise from a number of different etiologies, including PVD, vitreous syneresis, myopic vitreopathy, asteroid hyalosis, vitreoretinal lymphoma, and uveitis. Twenty-one patients were pseudophakic on presentation, while 76 underwent combined phacovitrectomy. your vision is not affected. Clinically, these opacities are quite refractile, giving the appearance of stars (or asteroids) shining in the night sky—except that ocular asteroids are often quite mobile. Benson, in 1894, was the first to describe accurately and to differentiate AH from synchysis scintillans. ASTEROID HYALOSIS. After a thorough investigation of the vitreous humor and the retina excluded retina defects and other eye diseases the patients always get the same information. Secondary vitreous floaters can also present following inflammatory conditions that lead to increased cellular content in the vitreous and visual symptoms. Asteroid hyalosis (AH) is a degenerative eye condition characterized by the presence of asteroid bodies or calcium-fat globules in the vitreous region of the eye. A 52-year-old man complained of pain and cramping in his right calf caused by walking two. Asteroid hyalosis (AH), originally named asteroid hyalitis, is one of the most common causes of vitreous opacification. Bilateral vs. Vitreous floaters. Talk to us about how we can help you maintain healthy vision. Asteroid hyalosis, or other untreated retinal conditions such as tears, holes or hemorrhages . Asteroid hyalosis is a specific form of gel degeneration in which globules of calcium soaps aggregate on vitreous fibrils and move with the gel on eye movement. Asteroid hyalosis (AH) is a common (1 in 200 person) clinical entity in which calcium-lipid complexes are suspended throughout the collagen fibrils of the vitreous. floater duet…113, Bean-shaped floater 114, Floaters from retinal cryopexy and the argon laser…114, Floaters in high myopia…115, Laser floater treatment following vitrectomy…115, Asteroid hyalosis non-treatment…115 CHAPTER 17: TECHNICAL DIFFICULTIES Aiming difficulties…116, Difficulty seeing the floater…116, Other than genetics the most common cause of AH is diabetes. Synchysis scintillans appears as small white floaters that freely move in the posterior part of the eye, giving a snow globe-like effect. Asteroid Hyalosis Asteroid hyalosis -&gt; many discrete mineralized deposits throughout the vitreous. Synchysis scintillans Vs Asteroid Hyalosis. These bodies are different than the typical floater, and usually don&#x27;t cause visual disturbances. Floaters most commonly occur in the middle age due to age-related changes in vitreous structure and light scattering by the posterior vitreous cortex after collapse of the vitreous body during posterior vitreous detachment (PVD). An overview of the condition with a great reference list for further reading Complaints of floaters are a rarity. Two asteroid bodies are seen as round, well-defined, dense opacities in the posterior vitreous. Usually the asteroid bodies are not seen by the patient, but on occasion may need to be removed. This condition predisposes to retinal detachment. In youth, floaters are most often due to myopic vitreopathy. Asteroid bodies form in the vitreous, which are round 10-100nm . Finally, eye floaters can be symptoms of specific illnesses like metabolic disorders - floaters are perceived as milky or yellowish mobile particles (asteroid hyalosis). floaters - such as small dark dots, squiggly lines, rings or cobwebs. Asteroid Hyalosis, Amyloidosis, Cholesterol Crystals- Synchysis scintillans Click to Return To Links. Viral Pink Eye Without Redness Astaxanthin Oily Skin Asteroid hyalosis is an anomaly of the vitreous humour and is caused by calcium clumps attaching themselves to the collagen I dont know what exacrtly it is I see but it looks to be cells or . they&#x27;re not getting worse. It is not intended to be and should not be interpreted as medical advice or a diagnosis of any health or fitness problem, condition or disease; or a recommendation for a specific test, doctor, care provider, procedure, treatment plan, product, or course of action. Asteroid hyalosis is a degenerative eye disease characterized by the appearance of asteroid bodies in the vitreous humor of the eye. ASTEROID HYALOSIS Asteroid hyalosis is a During ophthalmoscopy, these deposits reflect light backwards through the pupil &amp; obscure the fundus. ";s:7:"keyword";s:29:"asteroid hyalosis vs floaters";s:5:"links";s:1724:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=jeongin-baby-parents-sentence">Jeongin Baby Parents Sentence</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=sport-courses-near-berlin">Sport Courses Near Berlin</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=highest-temperature-in-kolkata-2020">Highest Temperature In Kolkata 2020</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=where-to-eat-dinner-near-london">Where To Eat Dinner Near London</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=savannah-riverboat-cruise-parking">Savannah Riverboat Cruise Parking</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=what-does-estrogen-metabolism-mean">What Does Estrogen Metabolism Mean</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=rajbari-national-park">Rajbari National Park</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=samara-star-wars-high-republic">Samara Star Wars High Republic</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=pizza-l-oven-menu-hanover%2C-pa">Pizza L Oven Menu Hanover, Pa</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=myspace-graphics-and-animations">Myspace Graphics And Animations</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=one-way-van-rental-germany">One-way Van Rental Germany</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=houses-for-rent-by-owner-in-mentor-ohio">Houses For Rent By Owner In Mentor Ohio</a>,
+";s:7:"expired";i:-1;}

@@ -69,15 +69,23 @@ defined('BASEPATH') OR exit('No direct script access allowed');
 |
 | The $query_builder variables lets you determine whether or not to load
 | the query builder class.
+CREATE USER 'scoutismebeninois'@'%' IDENTIFIED BY 'aobpl?vhsdc1jrtz'; 
+CREATE DATABASE scoutismebeninois_db;
+GRANT ALL PRIVILEGES ON scoutismebeninois_db.* TO 'scoutismebeninois'@'%';
+ALTER USER 'scoutismebeninois'@'%' IDENTIFIED WITH mysql_native_password BY 'aobpl?vhsdc1jrtz'; 
+FLUSH PRIVILEGES;
 */
 $active_group = 'default';
 $query_builder = TRUE;
-
 $db['default'] = array(
 	'dsn'	=> '',
 	'hostname' => 'localhost',
 	'username' => 'scoutismebeninois',
 	'password' => 'aobpl?vhsdc1jrtz',
+	/*
+	'username' => 'root',
+	'password' => '',
+	*/
 	'database' => 'scoutismebeninois_db',
 	'dbdriver' => 'mysqli',
 	'dbprefix' => '',

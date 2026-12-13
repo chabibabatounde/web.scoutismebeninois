@@ -1,0 +1,362 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:9254:"Michael Kors Women Lady Leather Black Crossbody Bag Handbag Messenger Purse MK. FREE Shipping on orders over $25 shipped by Amazon. 40. Eleanor Card Case. 1. Free shipping. MICHAEL Michael Kors. Michael Kors Teagen Small Crossbody Satchel - Green. Buy MICHAEL Michael Kors Women&#x27;s Brown Fulton Sport Cross Body Bag. $158.00. $198.00. 4.6 out of 5 stars. Award-winning American designer Michael Kors creates timelessly chic clothing, shoes, accessories and fragrances with an innate sense of glamour. $234.35. $158.00. Details. Show. Online shopping from a great selection at Clothing, Shoes &amp; Jewelry Store. Now $58.80. Delivery Fast. MICHAEL Michael Kors. $158.00. (4) more like this. 7 colors. Free shipping. $248. $89.99. Michael Kors Jet Set Travel Double Zip Saffiano Leather Wristlet Wallet - Racing Green. $79.99. Signature Jet Set Charm Large Trifold Wallet. Michael Kors logo. 00. MICHAEL Michael Kors. $109.99. (1) more like this. Similar products also available. Orig. Delivery Fast. MICHAEL Michael Kors Rhea Zip Medium Slim Backpack Black One Size. Large Logo and Leather Tri-Fold Wallet. $98.00. Michael Kors Signature Jet Set Charm Medium Envelope Tri-Fold Wallet. 19,910. 40 sold. $119.95. Now $94.80. MICHAEL Michael Kors Jet Set Medium Travel Zip-Around Wallet Sky Blue. New Arrival. Michael Kors Jet Set Travel Small TZ Coin Pouch ID 35f7stvu1l Green. michael michael kors. Buy MICHAEL Michael Kors Women&#x27;s Greenwich Medium Conv Shoulder Bag. Leather, snakeskin and more in a variety of colours. The perfect wallet holds just the right number of cards and cash and, if you&#x27;re someone who always has spare change . New Arrival. Large Logo and Leather Tri-Fold Wallet. Free shipping on many items | Browse your favorite brands | affordable prices. MICHAEL Michael Kors. Michael Kors Adele Double-Zip Pebble Leather Phone Wristlet. Add to Cart. Signature Jet Set Double Zip Wristlet. MICHAEL Michael Kors Jet Set Travel Large Chain Shoulder Tote bundled with Large Flat MF Phone Case Wallet Wristlet (Signature MK Black) 4.7 out of 5 stars. Online shopping from a great selection at Clothing, Shoes &amp; Jewelry Store. Signature Jet Set Charm Large Trifold Wallet. Michael Kors Saffiano Coffee Leather Jet Set Travel Flat Multifunctional Wallet. $158.00. $148.00. $248.00. Made to hold all of your essentials, our leather women&#x27;s wristlet wallets come in a variety of colors and patterns—all ideal to carry on their own or keep in your everyday handbag. Was: $198.00. Shop the perfect add-on to your favorite handbag and discover Michael Kors wallets at Dillard&#x27;s. Shop the latest collection of smooth leather wallets in the latest colors of the season. Even at a discount, style and quality are never compromised with our selection of women&#x27;s wallets on sale. Add to Cart. Michael Kors Teagen Small Crossbody Satchel - Green. $198.00. 1. Find your new go to Wallet from for favorite Brands such as Kate Spade, BRAHMIN, COACH, MICHAEL Michael Kors, and more. Shop authentic Michael Kors Collection Evening Bags at up to 90% off. $158.00. Wallets are our most-used accessory, so it&#x27;s imperative that they&#x27;re both functional and fashionable. Add to Wishlist. (5) Total Ratings 5, $74.88 New. Details. 7 colors. 5 out of 5 stars. Some of our favorite designers make beautiful card holders and wallets for women: Gucci, COACH and kate spade new york, just to name a few. Large Pebbled Leather Tri-Fold Wallet. Michael Kors wallets on sale prove that a new wallet doesn&#x27;t have to break the bank. $73.94 to $84.94. Receive free delivery &amp; returns on your order. Even match your favorite new handbag. $109.99. Shop designer wallets, purses, chain wallets, card cases, and more from Michael Kors. MICHAEL Michael Kors. Michael Kors wallets on sale prove that a new wallet doesn&#x27;t have to break the bank. Was: $128.00. MICHAEL Michael Kors Mercer Large Flat Multifunction Phone Wallet. Now $118.80. Free Shipping. Permanently Reduced. 5 out of 5 stars. (8) 8 product ratings - Michael Kors Jet Set Travel Large Travel Continental Wristlet Wallet Clutch. Founded in 1981, his eponymous company produces a range of products under the Michael Kors and MICHAEL Michael Kors labels, as well as luxury accessories and . $158.00. SALE now on! Wallets are our most-used accessory, so it&#x27;s imperative that they&#x27;re both functional and fashionable. Now $118.80. Free Shipping. 99. Womens Rfid Blocking Small Compact Bifold Luxury Genuine Leather Pocket Wallet Ladies Mini Purse with ID Window. 40. Shop the Michael Kors USA wallet sale. ( 3) Free Delivery. $11. MICHAEL Michael Kors. 5 out of 5 stars. MICHAEL KORS NWOT large Nickel ENVELOPE CLUTCH Jet Set Wristlet. Delivery Fast. MICHAEL Michael Kors Mercer Pocket Continental Wallet purple 32S7GM9E9L-DAMSON.  Free Shipping. Similar products also available. 5 out of 5 stars. Similar products also available. All items are authenticated through a rigorous process overseen by experts. Buy Michael Kors Women&#x27;s Medium Jet Set Charm Pouchette Crossbody Bag. Michael Kors Adele Double-Zip Pebble Leather Phone Wristlet. $187.49. $158.00. $87.98 New. Details. Free Shipping. MICHAEL Michael Kors Mercer Large Flat Multifunction Phone Wallet. Award-winning American designer Michael Kors creates timelessly chic clothing, shoes, accessories and fragrances with an innate sense of glamour. Buy MICHAEL Michael Kors Women&#x27;s Blue Leather Phoebe Bag. . $158.00. Designer Wallets At A Great Price. Michael Kors Large Jet Set Multifunction Monogram Leather Phone Wallet - L. Chevron Down. MICHAEL Michael Kors. michael michael kors. Discover our selection of must-have women&#x27;s designer purses and wallets on the official Michael Kors site. MICHAEL Michael Kors. Michael Kors Jet Set Travel Medium Zip Around Card Case Wallet MK Signature. Buy MICHAEL Michael Kors Women&#x27;s Blue Leather Phoebe Bag. Signature Jet Set Charm Large Trifold Wallet. Details. $187.49. $158.00. MICHAEL Michael Kors. Free shipping. Designer Wallets At A Great Price. Michael Kors Jet Set Travel Small TZ Coin Pouch ID 35f7stvu1l Green. $234.35. Free shipping on many items | Browse your favorite brands | affordable prices. The RealReal is the world&#x27;s #1 luxury consignment online store. Shop the official Michael Kors USA online shop for jet set luxury: designer handbags, watches, shoes, clothing &amp; more. Get the best deals on Michael Kors Women&#x27;s Leather Mini Wallets when you shop the largest online selection at eBay.com. Add to Wish List Add to Compare Quickview. MICHAEL Michael Kors Jet Set Saffiano Leather Continental Wallet Green. Founded in 1981, his eponymous company produces a range of products under the Michael Kors and MICHAEL Michael Kors labels, as well as luxury accessories and . FREE Shipping by Amazon. $47.00 to $56.00. Both practical and chic, a Michael Kors women&#x27;s wallet is the must-have accessory to keep you organized and on-trend. $59.99 New. SALE now on! Similar products also available. $198.00. 5 out of 5 stars. (4) more like this. Chevron Down. Add to Wishlist. $198.00. Now $94.80. $59.99 New. Receive free shipping and returns on your purchase. Chevron Down. . Michael Kors Jet Set Travel Large Travel Continental Wristlet Wallet Clutch. MICHAEL Michael Kors Mercer Pocket Continental Wallet purple 32S7GM9E9L-DAMSON. Add to Wishlist. 167 sold. Rated 4.92 out of 5 stars Rated 4.92 out of 5 stars Rated 4.92 out of 5 stars Rated 4.92 out of 5 stars Rated 4.92 out of 5 stars. Michael Kors logo. Michael Kors Saffiano Coffee Leather Jet Set Travel Flat Multifunctional Wallet. Availible at Dillard&#x27;s. Get the best deals on Michael Kors Women&#x27;s Leather Mini Wallets when you shop the largest online selection at eBay.com. 4.7 out of 5 stars. Sale $128.24. $87.98 New. SALE now on! Similar products also available. MICHAEL Michael Kors Jet Set Travel Large Chain Shoulder Tote bundled with Large Flat MF Phone Case Wallet Wristlet (Signature MK Black) 4.7 out of 5 stars. Signature Jet Set Double Zip Wristlet. Delivery Fast. 179. Designer Wallets At A Great Price. Sale $128.24. About Women&#x27;s Wallets &amp; Card Cases. MICHAEL Michael Kors. +1. $11.99. Michael Kors Jet Set Travel Double Zip Saffiano Leather Wristlet Wallet - Racing Green. (2) 2 product ratings - Michael Kors Women&#x27;s Wallet Adele Color-Block Logo, Navy Blue 32S0G0KD1V407. Signature Jet Set Charm Large Trifold Wallet. Add to Wishlist. SALE now on! Large Pebbled Leather Tri-Fold Wallet. michael michael kors. Michael Kors wallets on sale prove that a new wallet doesn&#x27;t have to break the bank. Only 2 left. (1) more like this. Michael Kors Large Jet Set Multifunction Monogram Leather Phone Wallet - L. Chevron Down. SALE now on! $158.00. Michael Kors Women&#x27;s Wallet Adele Color-Block Logo, Navy Blue 32S0G0KD1V407. Only 7 left in stock - order soon. $96.00. (5) Total Ratings 5, $74.88 New. michael michael kors. (20) 20 product ratings - Michael Kors Women Lady Leather Black Crossbody Bag Handbag Messenger Purse MK. Add to Wish List Add to Compare Quickview. Wallets for Women. Wallets are our most-used accessory, so it&#x27;s imperative that they&#x27;re both functional and fashionable. ";s:7:"keyword";s:32:"michael kors womens wallets sale";s:5:"links";s:1104:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=autonation-ford-littleton-service">Autonation Ford Littleton Service</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=jollyville-elementary-registrar">Jollyville Elementary Registrar</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=wow-hair-products-sally%27s">Wow Hair Products Sally's</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=2003-gibson-guitar-catalog">2003 Gibson Guitar Catalog</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=fiat-ducato-safety-rating">Fiat Ducato Safety Rating</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=help-with-flooded-basement">Help With Flooded Basement</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=1975-technology-inventions">1975 Technology Inventions</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=cut-lawquane-inhibitor-chip">Cut Lawquane Inhibitor Chip</a>,
+";s:7:"expired";i:-1;}

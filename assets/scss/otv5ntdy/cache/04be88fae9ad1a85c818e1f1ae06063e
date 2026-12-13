@@ -1,0 +1,366 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:12260:"Happy Birthday Yard Signs are shaped like multi-colored jumbo letters of &quot;Happy Birthday&quot; with fun balloon shapes, all with polka dots and stripes. Free Returns High Quality Printing Fast Shipping These larger than life yard cards are visible from both directions and come in many forms, ranging from cartoon characters, athletes, and celebrities, to simpler objects like cakes . Critter Yard Cards® is a company that offers vibrant eight-foot rental &quot;greeting cards&quot; for customers to display in the yard of their home, school, or business. To Order Now - Call 631 875 6898 or 888 808 SIGN. News10NBC spoke with some parents who live in the Riverton Community. FiGoal Happy Birthday Yard Signs with Cute Letter Corrugated Yard Stake Signs. ! Call us today to get your FREE QUOTE and let us design a package for YOU! Announcing a new baby is a special event StorkDelivery.com is the Nations largest Stork Sign network , with locations in 38 States, Storkdelivery reps can usually have a lawn stork delivered in 24 hrs or less. Free Returns High Quality Printing Fast Shipping We specialize in custom yard signs for newborns, birthdays, graduations, anniversaries, and more. The moment he walked in the door the children ran to him and he captivated the room immediately! Something Borrowed is a wedding and special event rental company featuring unique rental décor. We look forward to serving you. New Jersey Yard Signs | Lowest Price on Yard Signs. Area Code … Ann Sheppard Signs P.O. Our services include the delivery, setup and pick-up of your sign rental. The perfect way to spread good news. 5500 Main Street, Suite 311 Williamsville, NY 14221 1810 Maple Road VARIANCE a) car wash rear yard b Restaurants of Rochester, Inc. Gregory Barkstrom 20 North Quinn Street Rochester, NY 14607 … Read Document Same-Day Printing Service. to Nassau County and Suffolk County New York, seven days a week. Whatever the size or style, FASTSIGNS will take care of it for you. 22, 2009 In the event of a fire or other emergency, please follow the exit signs Sorgi, PLLC Sean W. Hopkins, Esq. ﻿. Address Is Clifton Springs, NY 14432 Unless Noted. Shop Rochester Yard Signs from CafePress. Custom Metal Signs. Click To View Flower City Balloons FAQ&#x27;s Yard Card Signs yard signs and directional signs in the greater Rochester New York Area and beyond. The fun begins here! Use site signs to draw potential customers to your properties and let area residents know who owns the site. Big Dot of Happiness Adult 50th Birthday - Gold - Yard Sign and Outdoor Lawn Decorations - Happy Birthday Party Yard Signs - Set of 8 Tees &amp; Tails Honk It&#x27;s My Birthday Lawn/Yard Sign Set of 3 Double Sided Quarantine Birthday Signs (3 Stakes Included) We offer a very flexible delivery schedule for your convenience. CALL (585) 755-6200. New Gates Democratic Committee Seeks Candidate Slate For 2009 York 14624 [585] 247-0142 home; [585] 455-4450 cell sswanton@rochester.rr.com www.gatesdemocrats.org October 3, 2008 New signs for this year&#x27;s election, contact Bill Kiley at 247-9687 or email him at WKiley2392@cs.com . ince 1991, proud families have been celebrating their new arrival or birthday with our unique lawn signs.New additions include Big brother and Sister Signs, Birthday Bears, Little Princess, Dog &quot;Sibling&quot; Signs, Graduation Signs and our &quot;Fabulous Lady . Shop Rochester New York Greetings Yard Sign designed by ShirtsJunkie. Flamingo Greetings Covington, LA (985) 275-0998 (504) 670-9633. FiGoal Happy Birthday Yard Signs with Cute Letter Corrugated Yard Stake Signs. FEATURED PRODUCTS Beer Mugs Theme $ 519.00 Coffee Theme $ 519.00 Owls Theme $ 509.00 At our discretion and for an extra charge, we may go beyond these boundaries. Order online or visit near you. Your local Sign Dreamer will take down the sign afterwards. Our yard greeting service includes personalization, setup and removal as requested by the customer. We are a full-service yard greeting sign rental company based in Fort Bend County. Stake your Sign West Monroe, LA (318) 884-5771 Address signs, Name signs, Street . Browse our large selection and find the perfect one for your yard. Fill out our simple booking request form with the details of your yard sign. Carefully insert the included wood stakes into the center of each piece, and stick them in your yard for the big . These card cards can also be used for retirement signs. And you can see it in his throws. Put up a yard sign to announce a town fair, honor recent graduates, congratulate newlyweds, celebrate a milestone birthday, or anything you&#x27;d like people to know about. . Celebrate with your community. Families can have yard signs displayed outside their homes announcing they have a child graduating. Call us at 585-208-5794 today! Storks, Moons, Clowns, Old People and more! Rent a sign to welcome home mom and baby. We serve all of Wayne, Oakland and Macomb counties, as well as portions of Monroe, Livingston and Washtenaw counties in the Metro Detroit area. Email Us Email Us. Albeit overpriced, it&#x27;s still fun to come check out. Toll Free: 800-594-7733. ! +1 (631) 875-6898. Celebrate a birthday, graduation, wedding, milestone or anniversary? Quick Links: Yard Card Signs Personalized Corporate Events Wedding Receptions Showers Graduations Birthdays Whimsical Sports Yard Card Signs Personalized Corporate Events Wedding Receptions $26.99. Welcome to Lawn Announcements by Stork News. &quot;We have been very disturbed by all the . The couple says that sheriff&#x27;s deputies told them it was a matter of free speech. METAIRIE, La. Free Returns High Quality Printing Fast Shipping Party City Rainbow Happy Birthday Yard Sign Set, Includes Plastic Stake Sign, Happy Birthday Lawn Sign. By phone: Call us! Birthday Yard Signs in East Rochester on YP.com. 3+ day shipping. &#x27;Overwhelming&#x27; Community Support For Little Boy With Cancer Christmas will be coming early for radio listeners Friday night in honor of a terminally ill 4-year-old boy battling leukemia. Your local Sign Dreamer will contact you and set up your yard sign. Our Services -birthdays -new babies -anniversaries -graduations -weddings -homecomings -retirements -farewells READ MORE Our Signs Contact Us get a quote click here! From small identification signs to large signs showing the finished project, site signs attract attention and generate interest in your services and properties. neon signs, painted &quot;ghost signs&quot;, and other signage from days gone …. Yard Signs. We offer both Union Made Corrugated Yard Signs as well as Union Made Polybag Yard Signs with an optional union bug at no additional cost with shipping to New York. Give them the WOW factor. Free Events Today; . By Kelly Zaryk, Publisher Macaroni Kid Pittsford-SE Rochester, NY August 11, 2021. Premier Signs Systems Signs Awnings &amp; Canopies 17 YEARS IN BUSINESS Website (585) 235-0390 10 Excel Dr Rochester, NY 14621 SKU: 1397868. Please call (734) 524-9380 or 1-800-Lawn-Fun for a quote to the city of your choice. Yard signs can be displayed with optional wire stakes added during the order process, installed in frames (available for 24&quot;x18&quot; yard signs common to real estate uses) or hung or propped in a . Call us today for YOUR Yard Signs, or for ANY Sign Need you may have, we would LOVE to help: 585-755-6200. Fast Shipping. We deliver to most of Western New York!! Lots of different size and color combinations to choose from. Penfield , NY, 14526. Our 4mm corrugated plastic yard signs with vertical fluting (fluting is vertical up to 48&quot;) offer a durable and versatile outdoor signage solution. Send a Birthday Yard Sign as a Surprise on their special day! yard signs and directional signs in the greater Rochester New York Area and beyond. They can include a picture, and the year of graduation. . Looking for that &quot;wow factor&quot; for your wedding, shower, graduation, birthday party, corporate event, or photo shoot? FiGoal Happy Birthday Yard Signs with Cute Letter Corrugated Yard Stake Signs. $26.99. We want to help YOU stay organized and celebrate our wonderful Graduates of 2016! A Penfield couple says they received a threatening note to remove their BLM sign from their yard. Price is dependant upon delivery area. The 37-year-old f …. If desired you may rent your sign for additional days. . Make yard signs for political campaigns, service promotions and to increase brand recognition. The Happy Birthday greeting includes stars, individual balloons and a graphic. $29.99. Over 30 Years in Business! According to Fast Company&#x27;s article, The Science Of Why You Should Spend Your Money On Experiences, Not Things &quot;You can really like your material stuff. . Flamingos by the Yard. 2 - RESERVE YOUR SIGN. We want to help YOU stay organized and celebrate our wonderful Graduates of 2016! CUSTOM BANNERS, SIGNS, GRAPHICS Rochester - Henrietta, NY -Decals, Labels, &amp; Stickers -Electrical Signs -ADA &amp; Regulatory Signage -Vehicle Graphics -Wayfinding &amp; Directional Signage -Yard &amp; Site Signs Exhibits &amp; Displays Rochester - Henrietta, NY -Banner Stands -Custom Displays -Event &amp; Display Counter Graphics -Pop-Up Displays -Trade Show Displays Your sign rental is for a 24 hour period. . Prices include delivery, greeting set up and pick up. This package includes the message &quot;HAPPY BIRTHDAY&quot; along with customized name and age for the recipient. That was easy! Testimonials. These yard signs with h-stakes come in a pack of 10 with the signs measuring 18 by 24 inches. Rochester Signs and Graphics services the Greater Rochester NY, Central and Western New York areas with complete Sign and Large Format Digital Graphics Services of all types and sizes.Our sign shop offers Indoor and Outdoor Signs and Banners of all types and sizes, Vehicle, Window, Wall and Floor Vinyl Graphics and Lettering for most any application, LED and Neon signs, and so much more . Families can have yard signs displayed outside their homes announcing they have a child graduating. Wright Brothers Sales SignsAdvertising Specialties 34 YEARS IN BUSINESS (585) 377-5240 18 Wheatstone Cir Fairport, NY 14450 12. I can&#x27;t believe how excited I was as a parent seeing this yard sign set up for my sons 8th birthday!! We strive to be the most complete and up-to-date directory for the lawn greeting industry, which is why we do not charge for being listed or require a link back. Check out our Start a Business Page for details on starting a Yard Greeting ® Business!  Lynn Acquafondata says she and her husband found a small plastic bag in their driveway containing a note along with rocks. and within 24 hours of your order. 3+ day shipping. Just outstanding work. — Drew Brees is feeling it right now. Menu. This means that you keep all of income you make off of your rentals, there are no license fees, and you can work in any territory you choose. For waver signs to last, we suggest to make them out of 10 mil coroplast, not the 4 mil thickness you see in yard signs. IHOP® is the home of all things breakfast and everything delicious. … Read News 585-208-5794 Click to Call Now! We also provide Nationwide Lawn stork sign rentals for Special Occasions. Sort By: Quick view. FREE. RESERVE YOUR SIGN. They say the homeowners association has denied their request to put out lawn signs for their graduating seniors, those denials . FiGoal Happy Birthday Yard Signs with Cute Letter Corrugated Yard Stake Signs. You can see it in his numbers — which are the best the New Orleans Saints quarterback has posted since his record-breaking 2011 season. Phone: 585-313-8166. $24.95. Yard sign . 4.7 out of 5 stars. Party Signs. … View Document Summit Printing Place Order Now. Choose from one of many templates, or upload your own design, images and logos. Create custom marketing materials. Browse our large selection and find the perfect one for your yard. You&#x27;ve likely seen them stuck into a yard already today or lining the block of a local shopping district — lawn signs. KBE Yard Designs are your Michigan lawn sign rental people. Our Yard Signs are printed on both sides &amp; made for sturdy easy ground mounting. ";s:7:"keyword";s:32:"birthday yard signs rochester ny";s:5:"links";s:1784:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=hampton-city-jail-intake-phone-number">Hampton City Jail Intake Phone Number</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=denatured-alcohol-fuel-home-depot">Denatured Alcohol Fuel Home Depot</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=analogue-cheese-recipe">Analogue Cheese Recipe</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=lattice-crypto-wallet">Lattice Crypto Wallet</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=xenoblade-chronicles-definitive-edition-best-gems-for-shulk">Xenoblade Chronicles Definitive Edition Best Gems For Shulk</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=hitting-different-golf-shots">Hitting Different Golf Shots</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=64-oldsmobile-starfire-for-sale">64 Oldsmobile Starfire For Sale</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=medial-patellar-luxation-dog-client-handout">Medial Patellar Luxation Dog Client Handout</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=vintage-pendleton-yellowstone-blanket">Vintage Pendleton Yellowstone Blanket</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=district-196-covid-policy">District 196 Covid Policy</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=starvation-related-malnutrition">Starvation-related Malnutrition</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=ashley-chair-side-end-table">Ashley Chair Side End Table</a>,
+";s:7:"expired";i:-1;}

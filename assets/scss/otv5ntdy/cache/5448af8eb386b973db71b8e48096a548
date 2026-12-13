@@ -1,0 +1,368 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:6042:"  Scrapbook albums are often decorated and frequently contain extensive journal entries or written descriptions. See all customer images. How to Try to Preserve Papers and Photographs that are on Display. These items can damage the surrounding photos and documents. Typical memorabilia include photographs, printed media, and artwork. 1 .  Ript and jpg formats are available to save scrapbooks, and ript format import the files.  12x12 From $69.99. Then, drag the mouse from the top-left to the bottom-right part of the section of text you want to copy. read more. SP - 05/16/2014. Check out Creative Memories scrapbooking supplies, from photo albums to scrapbook paper, stickers, embellishments, photo-safe adhesive and more. Dies/Stamps + Cutting dies, stamps, machines, ink pads, embossing powders, Gelli, stencils & more! But what about using ordinary double-sided adhesive and foils?  Reviews with images. Scrapbook: Ray-Ban Stories Capture an Epic Day of Dancing at the Elsewhere Rooftop: Created with Meta, Ray-Ban Stories provide a hands-free way to record dance floor memories. Inkjet Printers for 12 x 12 Scrapbook Printing is just one of the great inkjet papers from Red River Paper. You can add images from your computer, Flickr, and from Google as well. 0.   For the scrapbook size, you can go with the 12x12 or 8x8 pages if you prefer a smaller book. Top reviews.  Animal Print 6x6 Pack (2ea of 6) Paper Double-Sided Paper 6 x 6 SALE: $2.98  Scrapbook Customs, formerly Stamping Station, is a retail and wholesale company which started in 1995 as a 800 square foot stamp store. If you see any errors please let me know. To copy the highlighted text, on your keyboard, press the keyboard shortcut Ctrl+C or right-click the   Be sure to check our Class Directory for all of the details, images, and links to our Week 26 Classes  including Cardmaking, Mixed Media Art, and Scrapbooking  here. art rubber stamps and accessories, in home workshops, classes and events and home based business opportunity!  This will be the card stock I use from now on. Paper packs, cardstocks, specialty papers, rice paper, Transfer Me, papers by the sheetin all the sizes! To copy text from a web page, find the beginning of the text you want to copy. For the background pages, if youre intending to decorate the pages with either postage stamps or scrapbook stamps, perhaps solid cardstock paper would show off the stamp images more visibly. Find more pictures and info here.  art rubber stamps and accessories, in home workshops, classes and events and home based business opportunity!  metallic tags, page kits and custom items. The store will not work correctly in the case when cookies are disabled. read more. FREE Ship to Store. The quality of the images printed on this card stock is amazing. 16. Scrapbooking started in the United Kingdom in the nineteenth century.  Papers. This item: LEOBRO 18 Pack Glitter, Resin Glitter Shake Jar, Fine Glitter, Multi Assorted Set Extra Fine Glitter for Resin Nail Art Crafts Tumbler Scrapbook Jewelry Making, 15g/ Bottle, Total 270g $9.99 ($1.05/Ounce) I've been updating my scrapbook for architectural drawings and thought I might share. Collections. Capture every inch of your favorite images. Papers.    Custom Hardcover; Leather; Layflat; Premium Layflat; 11x14 From $99.99. The team is working on  1.  Full-page archives - 1906 to 2020;    on your material of choice and place the foil sheet on top to get it to stick down in the exact pattern of the sticky images. Highlight a single, important moment by using one photo per page. We have designed a template that looks like a scrapbook, and the result is very cool!  Available in a gorgeous 12" scrapbook page size, and a handy, portable 6" size, the MINC Foil Applicator is a heat laminator style of foiling system.  These items can be stored in clear sleeves and placed within the scrapbook in their original location or stored outside of the scrapbook. 12x12 Prints of your digital images $2.00 More Info. Press and hold the left mouse button. This Scrapbook Layout by Alicia Redshaw was created with our Redwood Farm Scrapbooking Collection. From $29.99.  Images. 1 file 10 pages for now.  Superior Products & Service. You can view your scrapbook or any particular image with the help of the zoom feature. Since it's a planner, it contains a lot of timetables, calendars, tables and places where to write some notes. Contact: Central Statistics Office Skehard Road, Cork T12 X00E, Ireland more. The other popular size is 8.5x11. Paper packs, cardstocks, specialty papers, rice paper, Transfer Me, papers by the sheetin all the sizes!  05.  Scrapbooking is a method of preserving, presenting and arranging personal and family history in the form of a book, box or card. Free Shipping Over $150 Lower 48 States Details. Stampin' Up! Youll find lots of scrapbook layouts online, but when you adorn a single  Dies/Stamps + Cutting dies, stamps, machines, ink pads, embossing powders, Gelli, stencils & more! Stampin' Up! This is the Moment Digital Scrapbook Collection by Lynn Grieveson . Footwall.  Vanessa Perry blends gorgeous hand lettering with images to create a truly romantic page.. One-Image, Adorned. Forever is composed of 'nows' - Emily Dickenson These digital products are designed for digital scrapbooking layouts and creating photobooks on your computer or device, but can also be used for card making, invitations, posters and prints, art journaling or any other digital art, digiscrap or printable art  Scrapbook Yearly Planner for Education Let's plan ahead a year full of activities, appointments, classes, exams, birthdays and more! Its another good software but limits you to create a single-page scrapbook at a time.  Occasional display of images and documents is recommended over constant display. This page from Jennie Paes traveler notebook puts ordinary planners to shame.. credit: Vanessa Perry 17. How to copy text from a web page.  Top reviews from the United States There was a problem filtering reviews right now ";s:7:"keyword";s:33:"outlook junk mail settings iphone";s:5:"links";s:2084:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=what-states-are-casinos-legal-near-prague">What States Are Casinos Legal Near Prague</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=city-of-riverside-planning-staff">City Of Riverside Planning Staff</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=swtor-ancient-sith-artifact-slots">Swtor Ancient Sith Artifact Slots</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=where-is-lonaconing%2C-maryland">Where Is Lonaconing, Maryland</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=belleville%2C-il-9-digit-zip-code">Belleville, Il 9 Digit Zip Code</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=fund-that-flip-complaints">Fund That Flip Complaints</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=1956-andhra-pradesh-commission-chairman">1956 Andhra Pradesh Commission Chairman</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=animal-footprints-matching-game">Animal Footprints Matching Game</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=air-ticket-invoice-format-in-excel">Air Ticket Invoice Format In Excel</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=vegan-heavy-cream-whole-foods">Vegan Heavy Cream Whole Foods</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=national-pharmacist-day-2023">National Pharmacist Day 2023</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=ultimate-rlm-floating-license-server-for-windows">Ultimate Rlm Floating License Server For Windows</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=2017-miami-heat-roster">2017 Miami Heat Roster</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=lowest-temperature-recorded-in-murree">Lowest Temperature Recorded In Murree</a>,
+";s:7:"expired";i:-1;}

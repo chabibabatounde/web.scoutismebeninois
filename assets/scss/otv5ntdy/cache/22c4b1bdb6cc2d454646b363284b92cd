@@ -1,0 +1,366 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:20768:"                      Office Hours: Mon-Fri 9 am - 5 pm, Sat 10 am - 4 pm  Amenities:   Full Kitchen with Energy Efficient Appliances  Washer and Dryer Hook-ups  Hardwood-style Flooring  Business Center  Furnished Community Room  Fitness Center  Community Garden  Professionally Managed and Maintained  Pool   Given the demand for low income housing, there may be a waiting list. Fill out the form below to obtain more details.                                                         Clubhouse Or sign in if you already have an account. Protect yourself from fraud.                                                         Refrigerator                                               I currently rent here Learn How It Works     1325 Rock Quarry Road, Suite 200  If youve got the right support and guidance, you can succeed at losing weight, reduce your risks for developing serious medical issues, and slow the aging effects caused by excess pounds. Affordable Housing Online is not affiliated with any housing authority or apartment community, and does not manage any affordable housing programs. Red Oak Village is near Hartsfield-Jackson Atlanta International, located 19.7 miles or 35 minutes away. Prices and availability for this property were last updated on 29 Jul 2022. Ages, 43y & 22y The Retreat at Eagle's Landing Apartments, Stockbridge Utilities-Included Apartments, Stockbridge Wheelchair Accessible Apartments, Agape Christian School Of The Performing Arts. It is located in Stockbridge.                                                         Pool                                                I called and asked     Thursday 8:30 am - 5:00 pm  Thanks to  Dr. Sylvains and Dr. Barrera's extensive phlebology training and advanced vein removal treatments such as endovenous ablation, venaseal, and ultrasound-guided sclerotherapy, your unsightly, unhealthy veins can become a thing of the past. Coll., Decatur and Atlanta Metropolitan State. 3386 Mount Zion Rd, Stockbridge, GA 30281, 290 Martin Luther King Jr Dr SE, Atlanta, GA 30312, 699 Ponce De Leon Ave NE, Atlanta, GA 30308, 369 Centennial Olympic Park Dr NW, Atlanta, GA 30313.    <img src="https://images1.showcase.com/i2/TIqNkuRScmwHiWxFRCQ2QRrXPWQJJL2JqmvD7QufvSc/115/image.jpg", alt="showcase highlighted correct field please"></img>                                                         In Unit Washer & Dryer Do you know any waiting list details? When you change your address to ours, time spent inside becomes a time for relaxation.                                                         Disposal update to your home value.                                                         Dishwasher At Crossings at Eagles Landing Apartments, you will find the key to luxury, opening up a world of life-enhancing amenities, Ceiling Fans in All Living Rooms and Select Bedrooms*, Stainless Steel Appliances with Built In Microwave, Luxury Apartments In Stockbridge, GA                                       30329, 1-3 Br Median apartment rental rate in this zip code, Median age of those living in this zip code, Average household income of those living in this zip code. In a convenient location on Rock Quarry Rd in Stockbridge's 30281 area, local residents can easily connect with a number of nearby highlights. 1219 Heartwood Ave is a 3 bedroom, 3 bathroom apartment. Stockbridge Apartments Always double check with the school district for most current boundaries. Application fee: $75.  This is poor reflection on Aspen Square Management seeing as I have leased with the company on another property.         measures the bikeability of any address. Yardi Matrix also provides you with the most comprehensive data on Red Oak Village multifamily property, including details on amenities, functional and site characteristics, utilities, and more. They'll devise a care plan that combines healthy lifestyle changes and medication or other therapy when necessary.                        Walk Score Community has its issues similar to others in the area. This rating combines renter reviews and property features into one simplified score to help you evaluate this property. Are these apartments low income, sliding scale income based?                                                         In Unit Washer & Dryer Red Oak Village has 1 shopping centers within 8.8 miles. Subject to change without notice.                                                         Fitness Center                                                         Clubhouse, Dog & Cat Friendly Amenities Site Amenities will include: Community room, equipped computer center, laundry facility, and fitness center.    Let your worries float away as soon as you enter our community and come visit our apartments in Stockbridge, This site is protected by reCAPTCHA. What neighborhoods are near Red Oak Village in Stockbridge, GA? 3400 Baylor Cir is a 4 bedroom, 3 bathroom apartment.                 Stockbridge, Georgia                                                         Walk-In Closets 340 Barr Cir is a 3 bedroom, 2 bathroom apartment. The most popular nearby apartments are: Crossings At Eagles Landing, Crossings At McDonough, Waterford Place At Mt. 135 Biscayne Ter is a 4 bedroom, 2 bathroom apartment. <img src="https://s3.amazonaws.com/homesnap.listings/900454301-listing.jpg", alt=""></img>         Let us know.. Are these apartments safe? I have had packages stolen and management has done nothing. Please let us know any details. Life-focused amenities with deluxe fixtures are the default in our luxury apartments in Stockbridge, GA, where convenience. Rent goes up so much here each year. Act now and your $ purchase will include 9 additional FREE application submissions to participating properties.                                                         Dishwasher What is your opinion of it?  Cons: Not worth the price!                                                         Kitchen                                     GA             Media age of those living in this zip code: 35.7 Are you familiar with this location?                                                         Fitness Center Safely obtain official TransUnion credit, criminal, and consumer reports. It is located in Hampton. It is located in Jonesboro. <img src="https://rentpath-res.cloudinary.com/w_277,h_191,t_rp,cs_tinysrgb,fl_force_strip,c_fill/e_unsharp_mask:50,q_auto/bb9eb884cf74aedef372b045aadd3ccf", alt="stockbridge"></img> There are few or no other bars within walking distance. Be the first to add a review on this property. All rights reserved. The healthcare professionals at Eagles Landing Longevity Center test your hormone levels and create a custom formula designed to reset your hormonal balance and restore your sense of health and wellbeing. Make your way into our thriving community through the gated entrance and see how reality can beat the most daring dreams at Crossings at Eagles Landing Apartments. Commercial real estate professionals and other industry experts rely heavily on market intelligence to boost their businesses  property ownership and management information is a crucial part of that. See office for details! Type: One Bedroom Available         measures the walkability of any address. Delve into more granular data by benchmarking property performance to similar assets in the local submarket or by selecting a 'custom geography'.                                                         Kitchen $1,620 to $2,932, our property offers 1 Bedroom Apt, 2 Bedroom Apt or 3 Bedroom Apt apartments perfect for singles, couples, roommates or families. Call for complete details. Note: Based on community-supplied data and independent market research. Parking in Front of Entrance Yes  I even went as far as selecting the option for maintenance and they didnt even answer the phone.  362 Kentwood Springs Dr is a 4 bedroom, 2 bathroom apartment. Zion Road, Stockbridge, GA 302815.86 miles away from Red Oak Village - Stockbridge, 1262 Government Circle, Jonesboro, GA 6.82 miles away from Red Oak Village - Stockbridge, 180 Bridges Road, McDonough, GA 302536.97 miles away from Red Oak Village - Stockbridge, 6001 Trammell Rd, Morrow, GA 302607.03 miles away from Red Oak Village - Stockbridge, 145 South Mcdonough St., Jonesboro, GA 302367.04 miles away from Red Oak Village - Stockbridge, PO Box 2347, Gulfport, GA 305057.11 miles away from Red Oak Village - Stockbridge, 124 Main Street, Jonesboro, GA 302367.25 miles away from Red Oak Village - Stockbridge, 681-19 Flint River Rd, Jonesboro, GA 302368.05 miles away from Red Oak Village - Stockbridge, Looking for an apt low income or housing choice voucher.                                                       Type: Two Bedroom Available. It's a pretty quiet community and the location is convenient to shopping centers, parks, and I75/I675. What Are Walk Score,                                                          Kitchen Treatment and services that provide solutions for a wide range of feminine indications such as stress urinary incontinence, vaginal dryness, laxity, and recurrent infections.  <img src="https://rentpath-res.cloudinary.com/w_277,h_191,t_rp,cs_tinysrgb,fl_force_strip,c_fill/e_unsharp_mask:50,q_auto/2059d71755a3df99b04a3eea0f6a5ea6", alt="stockbridge eagles"></img> Are you familiar with Red Oak Village? Subject to change without notice. Hormonal imbalances can cause fatigue, moodiness, difficulty concentrating, and other concerning symptoms that often greatly interfere with daily activities. One-time monthly non-fefundable fee and monthly pet rent apply, per pet. is the warranty sealing the deal for us. No, Red Oak Village is not a pet friendly apartment building.  Family Friendly?             Population in zip code: 68,456 The GreatSchools Rating helps parents compare schools within a state based on a variety of school quality indicators and provides a helpful picture of how effectively each school serves all of its students. Located at 770 Rock Quarry Road in Stockbridge, Suburban Atlanta, this property has a total number of 60 units, with the following unit breakdown: One Bedroom, Two Bedroom/One and Three Quarter Bath, totaling 53,000 SqFt. Get more detailed information about Red Oak Village, including the property's unit mix, and per-unit and per-square-foot actual rents. Im trying to rent at this property but for some reason nobody is ever in the office. It is obvious, though the renovations werent well thought out or executed. Yardi Matrixs reports cover all the Red Oak Village property characteristics that are needed to help you make the best business decisions  amenities, functional features, services and utilities, and more.                                                         In Unit Washer & Dryer Bedrooms: 2, I noticed my review has been deleted WELL HERES AN UPDATED 1. Help others by contributing with a comment. Transit Score You also agree to Apartmentfinder.coms Privacy Statement and Terms of Service. We can help with our cutting edge and innovative hair loss treatments! The address for Red Oak Village is 770 Rock Quarry Rd. Zumper is built by passionate people in San Francisco. Excellent access to freeways and major arteries, with a vast amount of parking nearby. Cats and dogs are allowed, making it a pet-friendly building.  <img src="https://rentpath-res.cloudinary.com/w_277,h_191,t_rp,cs_tinysrgb,fl_force_strip,c_fill/e_unsharp_mask:50,q_auto/b59a8a9d931c5cac2c6e6cc7a066be6a", alt="stockbridge"></img>     Friday 8:30 am - 5:00 pm  Stop by Red Oak Village today. I have lived here for over a year and have experienced nothing but grief and regret.                                                                         2 bedroom apartments at location.                                                         Range, Dog & Cat Friendly Always beware of scams. Ratings are on scale of 1 (below average) and to 10 (above average) and can include test scores, college readiness, academic progress, advanced courses, equity, discipline and attendance data. Zion and Villas At Hampton.  The closest high school is within a 20-to-30-minute walk.  Transit Score measures access to public transit.                       Yardi Matrix provides comprehensive information on apartment rental rates for Red Oak Village and other multifamily properties of 50 units or larger as well as the tools needed to create accurate and exhaustive apartment rental rate comp reports. Bike Score                                                          Dishwasher BrandsMart/Stockbridge - MT, BrandsMart/Stockbridge - DT. You can rely on the dedicated staff at Eagle's Landing Longevity Center to manage all facets of your health, including sick visits, annual exams, well-woman checkups, and disease management. Zion Apartments 701 Mount Zion Rd is an apartment building with 4 floorplans, and 2 - 3 bedrooms units available. It has apartment amenities including garage parking, and swimming pool. This area is considered a car-dependent area and most errands will require a car. It has building amenities including concierge service, fitness center, package service, residents lounge, swimming pool, and business center. Avoid Scams and Fraud, Is this your property? It is obvious, though the renovations werent well thought out or executed. With one low fee, apply to not only to this property, but also other participating properties. Factors that influenced these ratings include building design, construction, exterior spaces, and amenities. Contribute!                                                         Pool Contact Now: Information deemed reliable but not guaranteed. To qualify for this property, your annual income must be. Call today for a "free" skin consultation. Households must earn either less than 50% or 60% of the area median income (depending on the set-aside option chosen by the property owner) to qualify for these units.  I've never had a major maintenance issue, but the staff always responds quickly to resolve any maintenance request that I've entered. <img src="http://img.promove.com/Atlanta/villas_at_eagles_landing/alt-med-15-768649.png", alt="promove eagles landing atlanta"></img>  Units, floorplans, amenities, dimensions, details, availability, and prices may be approximate and subject to change.         Transit Score, We also advise parents to visit schools, consider other information on school performance and programs, and consider needs as part of the school selection process. Need a stop gap, or want to try a new spot?  The area combines modern conveniences with quiet suburban living. Disclaimer | Site Map | Strategic Legal Web.                                                         Kitchen <img src="https://rentpath-res.cloudinary.com/w_277,h_191,t_rp,cs_tinysrgb,fl_force_strip,c_fill/e_unsharp_mask:50,q_auto/8351c62ea6bfc5f933b18a0f695c5701", alt="stockbridge crossing"></img> The 770 Rock Quarry Rd. <img src="http://www.aptselector.com/ga/images/24152-2.jpg", alt="ga southwinds point apartments plans floor"></img>                                                         Pool This apartment community has 3 stories with 60 units. The 4 closest neighborhoods to Red Oak Village are: Brentwood Park Whitker, Crystal Lake Golf And Country Club, Eagles Landing, Falling Waters. <img src="https://cdngeneral.rentcafe.com/dmslivecafe/3/515275/villas-hannover-ext-1147-(ZF-3039-95667-1-001).jpg?crop=(0,0,300,200)&cropxunits=300&cropyunits=200&width=350", alt="stockbridge ga apartments rent hannover villas"></img> It has building amenities including business center, onsite management, fitness center, outdoor space, and swimming pool. The healthcare team at Eagles Landing Longevity Center, offers physician-supervised weight loss for people who are serious about losing weight and keeping it off for life. I am the landlord or property manager Currently, Crossings at Eagles Landing has 4 available units.                                                         Refrigerator Ive called nonstop, left multiple messages, even stopped by a few times to nobody being in the office. Im trying to rent at this property but for some reason nobody is ever in the office. Red Oak Village is a multifamily property that was built in 2017. <img src="http://www.aptselector.com/ga/images/24560-2.jpg", alt="abbey eagles landing ga apartments plans floor"></img> Drop by the leasing office to schedule a tour and find your new place at Red Oak Village. <img src="http://img.promove.com/Atlanta/villas_at_eagles_landing/building-med-6-768629.png", alt="promove eagles landing atlanta"></img> Cats and dogs are allowed, making it a pet-friendly building. Eagle's Landing Longevity Center  I plan on living here until I purchase a home!     Wednesday 8:30 am - 5:00 pm  School boundaries are subject to change. Atlanta, Agape Christian School Of The Performing Arts, Apartments in The Retreat at Eagle's Landing, Pet-Friendly Apartments in Stockbridge, GA, Apartments with Utilities Included in Stockbridge, GA, Apartments with Washer/Dryer in Unit in Stockbridge, GA, Apartments with Wheelchair Access in Stockbridge, GA, Apartments with Parking in Stockbridge, GA, Apartments with Fitness Center in Stockbridge, GA, Income Restricted Housing in Stockbridge, GA. A couple amenities for this apartment building include but are not limited to: fitness center and swimming pool.                                                         Clubhouse, Dog & Cat Friendly Consent is not a condition for services.     Saturday 8:30 AM - 12:00 PM By Appointment   I've lived at this property for a little over 5 years and overall it's been a great experience. The apartment itself isnt too bad. After picking a Stockbridge, GA, apartment, you can spend your free time swimming, playing a game, or simply chatting. <img src="http://img.promove.com/Atlanta/villas_at_eagles_landing/recreation-med-12-142991.jpg", alt="stockbridge quarry 1107 ga rock road promove eagles landing atlanta"></img>  Are these apartments safe? At Red Oak Village, residents enjoy abundant apartment and community amenities. You can view other amenities for this apartment complex as well as find shops and businesses nearby. <img src="http://www.aptselector.com/ga/images/23245-1.jpg", alt="ga call featured local community"></img> Experience Stockbridge living at Red Oak Village. <img src="https://hellosection8.com/images/lowincomeapartments/11/03/17/redoakvillage770rockquarryrdstockbridgega30281-125125.jpg", alt="stockbridge"></img>                                                         Kitchen Few day-to-day needs are within walking distance.                        Red Oak Village is 11.4 miles from Fort Gillem, and is convenient to other military bases, including Fort McPherson. <img src="https://492rds3kc8riwwb4o7zxcf68-wpengine.netdna-ssl.com/wp-content/uploads/sites/8/2017/04/Red-Oak-Multistory-Building-300x169.jpg", alt="village"></img>                                                         Fitness Center The miles and minutes will be for the farthest away property. You can also check available tour dates to view rentals. Dr. Sylvain and her associates also use their extensive medical training and expertise to develop individualized treatment plans that manage and help prevent heart disease, diabetes, and other serious medical conditions.                                                         Range, Dog & Cat Friendly 1050 Rock Quarry Rd., Stockbridge, GA 302810.66 miles away from Red Oak Village - Stockbridge, 635 Dailey Mill Rd, McDonough, GA 302534.90 miles away from Red Oak Village - Stockbridge, 3156 Mt. Privacy Policy, 1855 Dr. Andres Dr. The average Stockbridge resident moves 34 days after starting their Stockbridge rental search. Management has changed a few times but the staff has been courteous and professional through each transition. The zip code is 30281. Red Oak Village is an apartment located in Henry County and the 30281 ZIP Code. Platelet rich plasma (PRP) injections can help to trigger natural hair growth and maintain it by increasing blood supply to the hair follicle and increasing the thickness of the hair shaft. Cats and dogs are allowed, making it a pet-friendly building.  Note: Based on community-supplied data and independent market research. Walk Score measures the walkability of any address.                                                          Clubhouse, Dog & Cat Friendly Suburban delights, like national retailers and chain restaurants, abound along Lake Spivey Parkway and North Henry Boulevard. The manager, Breanna as well as her employees, Lauren and Kristen, have only given me the run around about the issues I face in the apartment. ";s:7:"keyword";s:36:"logitech g413 keyboard double typing";s:5:"links";s:1674:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=technophobia-treatment">Technophobia Treatment</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=ohio-criminal-record-check">Ohio Criminal Record Check</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=charter-crossbody-24-in-signature-canvas">Charter Crossbody 24 In Signature Canvas</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=blue-cowboy-boots-mens">Blue Cowboy Boots Mens</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=triumph-motorcycle-collectables">Triumph Motorcycle Collectables</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=felix%27s-restaurant-%26-oyster-bar">Felix's Restaurant & Oyster Bar</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=tchs-early-release-schedule">Tchs Early Release Schedule</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=icd-10-compression-fracture-l1">Icd-10 Compression Fracture L1</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=monthly-rentals-santa-rosa-beach%2C-fl">Monthly Rentals Santa Rosa Beach, Fl</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=jagged-fork-southfield">Jagged Fork Southfield</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=purpose-of-bank-transfer">Purpose Of Bank Transfer</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=matt-fitzpatrick-schedule">Matt Fitzpatrick Schedule</a>,
+";s:7:"expired";i:-1;}

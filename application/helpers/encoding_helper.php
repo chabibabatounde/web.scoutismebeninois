@@ -27,7 +27,7 @@ function GenerationCle($Texte,$CleDEncryptage)
 
 
 if ( ! function_exists('compressImg')){
-  function compressImg($input, $output)
+  function compressImg($input, $output, $q)
   {
   $api_key = "f5q6jRD3f4Jh1Vv79WwtpDwvVSw6BZg0";
   $request = curl_init();

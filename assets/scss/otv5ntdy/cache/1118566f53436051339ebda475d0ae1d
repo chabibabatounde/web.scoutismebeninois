@@ -1,0 +1,362 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:18092:"$239.95. We want you to focus on soaking up your . Helinox Cot One Cot $500 (1) Klymit V Seat Air-Filled . You&#x27;ll find our tents, our hammocks, and even our floating dinghy lightweight and easy to use, saving more of your energy, so you can enjoy yourselves when you step outside.  The Therm-a-Rest Z-Seat Pad uses the company&#x27;s popular closed cell foam sleeping pad and trims it down to a 16 x 13-inch rectangle.  Astro Ultralight Sleeping Pad Series $119.95 - $149.95 Flyer Self-Inflating Sleeping Pad $119.95 - $139.95 Longbow Alpine Ultralight Insulated Sleeping Pad $239.95 - $259.95 Vortex Pump Sack $29.95 Roamer Double Self-Inflating Mattress Weekend Adventure Rides review of the Thermarest Ultralite CotAvailable here: https://amzn.to/37zz6cg_____M. .  On top of being lightweight, it&#x27;s also capable of holding up to 325lbs. It does pack smaller than the other options but is still heavier than the blue foam. When it comes to the lightest possible cot out there, it&#x27;s hard to find lighter or more durable than the Thermarest Ultralite. Only the price is slightly high. . We continually innovate sleeping pads, sleeping bags, and other lightweight camping gear to help you rest outdoors comfortably. - Ultralight: Advanced fabrics and a tapered design make this the lightest 3-season backpacking air mattresses available, with no peer in its warmth-to-weight ratio.  - Warm: Patent-pending, reflective ThermaCapture technology traps radiant heat while Triangular Core Matrix construction .  ,Thermarest  / 30570 / LuxuryLite UltraLite Cot ,,  1822163  sotosotodays -  ,, Helinox Litecot . Collapses into a bag about 10 in long, and at 78 in. I bought this pack and I spend a lot of time camping with my son&#x27;s Boy Scout Troop. . Helinox cot one Thermarest Trekker Lounge Chair AND OR the Crazy Creek HexaLite 2.0 PowerLounger 7&quot; X3 Anchor Stakes OR 9&quot; X3 Anchor Stakes, or Bluescrews from Australia. Thermarest Ultralite - Most Lightweight and Compact.   It has a spring to accommodate varying tip lengths. The sleeping surface area for our Lite Cot is 72.5 x 23.5 in (185 x 60 cm). you to easily and attach and remove your Inflatable Pillow or Pillow Dry Bag to most inflatable sleeping pads like the Thermarest NeoAir and NeoAir Uberlight. Thule 916XT T2 2-Inch Receiver 2 Bike Carrier Hitch Rack ^_^ Best . Shop Helinox for the world&#x27;s lightest, strongest, most comfortable portable chairs, cots, tables &amp; outdoor equipment. Tarp Desert Walker Ultralight Tarp,0.44kgBlack . This jack will fit on almost all trekking pole tips! #Helinox #Thermarest #survivalpietACHTUNG: KEIN WERBEVIDEO!!  It&#x27;s 6&#x27; 6&quot;long, 2 wide and sits 5&quot; off the ground. Onlineversand ist von den Betriebsferien nicht betroffen  Therm-a-Rest LuxuryLite UltraLite Cot | Backcountry.com I have heard from those that use them that they work great.  Standard and lightweight setup options. Specifications.   Where weight and size is a factor, the Sleeprite cot comes second in comfort.   Backpacking sleeping pads are usually in the  -1  pound range, so you aren&#x27;t going to be winning any ultralight awards if you go with the Helinox Lite  or any cot, for that matter  for backpacking. Cots for camping come in a wide variety of different sizes and shapes. $ 129.95 - $ 199.95. Helpful. The large packs ****ing small as hell. Thor Motocross Blitz MX Boots - White Size - 10 ^_^ Best PRICE! While it can fit adults who measure around 6&#x27; and support up to 320 lbs, this model is our smallest and designed to save pack space and weight. Bring along some outdoor carpet to lay on the tent floor. Whether you need ultra lightweight, extra length, extra width, or an off-the-ground, supremely packable bed for the pup-our cots help you rest well so you can go further tomorrow. Fold up a tarp to place under the cot. Made in the USA. Qualified orders eligible for FREE S&amp;H and FREE RETURNS. Fast and easy assembly - no tools required. It is a doddle and really quick to put up. to fit easily in bicycle panniers, portage bags and backpacks; large size packs down to 5 x 17 in. Durable ripstop polyester laminate with a reflective ThermaCapture coating provides a comfortable sleeping surface that helps retain your body&#x27;s radiant heat for greater comfort. The blue foam was much lighter than the chair but not as versatile. Include a stuff sack for on-the-go convenience. 2 oz. Life is too short to use bad camping gear. Some are made for backpacking, others deliver expanded versatility by striking a balance between comfort and lightweight design. High cot is $400 (though I can get it for $320), and the Cot One v3 is like $330 + legs so all told- about $430. Lightweight Outdoor Clothing &amp; Gear Specialist.  Bring wood planks to place under the cot feet. Thermarest Therm-a-Rest UltraLite Cot $219.95 - $239.95 Helinox Cot Lite $279.95 Thermarest Therm-a-Rest LuxuryLite Mesh Cot . The Thermarest is pretty comfy, I think the most comfortable out of the 3, but it does not like to be unlevel. Best Ultralight Backpacking Chairs HELINOX Zero. Therm-a-Rest Mesh Cot Parts Kit. New (4) from $239.95 &amp; FREE Shipping. One example is the Helinox Cot One, that uses the shock corded system as its frame - and weighing in at 2kg but able to support up to 145kg (the Lite One weighs 1.3kg) this is a camping stretcher for those who want ultralight camping comfort. Thermarest Neo Air Xlite. Regular-size cot weighs only 2 lbs. Plus it is made or assembled in USA where the Helinox is foreign. The Therm-a-Rest Ultralite Cot, Helinox Lite Cot, and Big Agnes Goose Nest Inflatable Cot. How To Choose The Best Thermarest Luxurylite Ultralite Cot What is the Purpose of a Thermarest LuxuryLite Ultralite Cot? I gave my choice to the Helinox Cot 1 because it needs really fewer motions of setting .  GBP. by 30 in. BEST ULTRALIGHT SLEEPING PAD FOR 3-SEASON BACKPACKING. . Read more. This item: Therm-a-Rest Ultralite Cot. This stove includes a FREE ultralight &quot;TriFlex&quot; stand, in addition to the heavier standard &quot;4Flex&quot; stand. A year or so ago I got a Thermarest Pro-lite Plus (small) which is 20&quot; by 47&quot; and 449g. +.   Ultralight Chairs expand. 3.9 out of 5 stars. They all fold down into a compact package and weight 2-3lbs.  As a company based in Utah - home of the &quot;Mighty Five&quot; National . I may even get 2 of them one with a cot tent and one without. Assembles in minutes. It&#x27;s the lightest ultralight cot on the market . They were the Helinox Cot 1 and Therm-a-Rest ultralight Cot. We have a variety of accessories to personalize your favorite Helinox Cot.  Chairs that take a minute to set up/break down: Helinox Chair Zero, REI Flexlite Air, REI Flexlite, Big Agnes Skyline UL, Therm-a-Rest Trekker &amp; Moon Lence Portable Chair .  Used it under my trap last weekend camping with some pwople.  Packed Size: 12 x 2.75 x 2.5 inches. But it is bulky and not comfy enough. Therm-a-Rest Ultralite Cot. Product Description. ThermaRest Hyperion 32F/0C Ultralight Down Sleeping Bag.  Black OEM Motorbike Adjustable Rear Sets Rearsets Foot Pegs fit for Honda CBR 600RR 2007 2008 . Big Agnes inspires you to get outside with our comfortable and durable down sleeping bags, lightweight tents, self-inflating sleeping pads, and down jackets. Lay down some rubber or foam flooring, like foam tiles.  Lightweight (about 2kg) and most easy installation under 1.5 min with good design. Desert Walker Cot. Whether exploring the National Parks, traveling, bagging peaks, or going for a quick day hike, the DARK SKY 18L Daypack is the pack for the job. Report abuse. Newer Than: Search this thread only; Search this forum only.   thermarest()    THERMAREST() - / ,, : ,,   - / - www ,!  Helinox Cot Lite Review Specs The Helinox Cot Lite weighs 2 pounds 12 ounces. R-VALUE: 4.2 PROS: Exceptional warmth-to-weight ratio, packs down small, comfortable, supportive, pump sack included, trusted brand with great warranty CONS: Expensive, crinkle sound annoying to some BOTTOM LINE: In our opinion, the Therm-a-Rest NeoAir XLite is the best all-around 3-season sleeping pad on the . Helinox Cot One. $100. , A light cot with a pad makes for some of the most comfortable sleep I have had in a tent. THERMAREST . The Desert Walker Cot is a collapsible tool, and here this implies that a) in the collapsed state it reduces to a very small size, and b) it needs an assembly.  $189.95 -$219.95. It folds up like an accordion and fits easily in a backpack. Compact design fits easily in the included carry-bag. The award-winning UltraLite  Cot is lighter and packs smaller than any other cot on the market.  Both of these options were 100% reliable -- no patches ever required. 2.3 oz / 65.0 g. $64.95 . Created with lower backs to minimize material weight, all of our ultralight chairs focus on shaving every gram possible while providing support. Axe - $5/Day. !Da ich Produkte im Video zeige, muss ich ber YouTube den WERBUNG Butten einblenden lassen, dami. It has a packed size of just 5&quot; x 21&quot;. While the Desert Walker Ultralight cot costs less than the other ultralight models, we weren&#x27;t thrilled with it overall.  MSRP: $199.95 WEIGHT: 12 oz. Shop Cot Warmers and Pads for extra warmth or Cot Extension legs to provide a more bed-like experience. [2019.07.27 ,Thermarest  / 30570 / LuxuryLite UltraLite Cot ,ThermarestUltra lite cotMasahiroMat.com,ThermaRest()   . The thermarest cot is fiddly (although very comfortable once up). To me the luxury lite is much less prone to mechanical failure. Weight. Search child forums as well Altai Hok Backcountry skis (includes universal binding &amp; poles . So indeed, its packed size is 20 x 5 inches (51 x 13 cm), see the picture below, and all elements are separate, but the setup is easy and can be done in a couple of minutes literally . Therm-a-Rest Ultralite Cot. August 15, 2021 at 8:25 pm #2054813. You can get them in a different size too.   As you can see, both of the beds are large and wide enough to keep you comfortable during your sleep. Application: Camping, Color: Black/Blue, Packed Size: 20.9 x 5.1 x 5.1 in / 53 x 13 x 13 cm, Age Group: Adults, Weight: 2.8 lb, Weight Range: 2 - 2.9 lb, My son has a Helinox light cot.  This makes it very much suitable for backpacking and hiking. 374.95 . 5 yr. ago. Tensor Ultralight Insulated Sleeping Pad (84) 84 reviews with an average rating of 4.0 out of 5 stars. Let&#x27;s make camping comfortable. Shopping Cart (0) However, it is one of the lightest of the camping cots we have . Stands up to heavy use.  Features. Our universal pole jack has an insert to catch your pole tip and keep it centered and vertical. This minuscule camping cot tips the scale at just under three pounds.   BUY Helinox Cot Lite. Reviews. Sitting low to the ground, 11 inches to be exact, is a great way to take a load off your tired feet. Forged Ice Spud (Chisel) - $5/Day.   The Therm-aRest luxurylite ultralite cot is perfect for . This pole jack will boost your pole height by about 10-10.5&quot; (26 cm). Therm-A-Rest LuxuryLite Ultralight Cot. STREAMLINED DESIGNS, SERIOUS PERFORMANCE. 12 oz., making it light enough to take on backpacking trips; large size weighs 3 lbs. Features.  Exped.   The Helinox Chair Zero Camp Chair is an ultralight chair for bringing along on every adventure. DARK SKY 18L - ALL NEW FOR 2022! . Also because of the mechanism to tension the cot, the fabric is held very taught. Helinox Cot Lite: Very light and comfortable: 2.5 lbs (1.1kg) $$$$ Therm-a-Rest UltraLite Cot: Very light and easy to use: 2 lbs (0.9kg) $$$$ REI Co-op Camp Folding Cot: Very comfortable: 16.5 lbs (7.6kg) $ Eureka Camping Cot: 1 year warranty: 18 lbs (8.2kg) $$ Coleman cot with side table: Sturdy with a side table: 21 lbs (9.5kg) $ ALPS . Had a light topquilt and a Thermorest zlitepad abd was good into the high 20s low 30s. We develop ultralight &amp; portable outdoor adventure gears designed specifically for cost-conscious campers and backpackers &quot;SUMMER SPECIAL DEAL 15% OFF&quot;&quot; WITH CODE: SUMMER15&quot;&quot; Free Shipping $35+ &quot;Menu. Ice Fishing Shelter - $22/Day. They are also the lightest and strongest available.  The DARK SKY 18L Daypack was designed with adventure in mind!  Whether you&#x27;re fishing, backpacking .  Best quick &amp; easy chairs: Therm-a-Rest Z-Seat, Gossamer Gear Thinlight, REI Flash Sit Pad, REI Trail Stool &amp; Crazy Creek Hex 2.0. 241. Item No. Drift off to dreamland on the Helinox Lite Cot. BowFrame patented technology eliminates painful crossbars, squeaky joints and . Primary. . - Lightweight folding camp cot - Made using the superior strength of Helinox TH72M aluminum - Unique Helinox tension system that provides a strong support and quick, simple set up - Includes storage bag - Compact packed size - Packed weight: 4.9lb/2215g - Cot and frame only: 4.6lb/2100g - Load capacity: 320lbs/145kg - Length 78&quot;/190cm - Width 26.5&quot;/67cm - Height off ground 6&quot;/15cm . Our reflective ThermaCapture  material helps retain your body&#x27;s radiant heat for a warmer night at camp. .   I looked at those Helinox Cot lite but i was worried that they would damage a tent floor quickly. Home PROMOTIONS. Cot packs down to 6 x 15 in.  Massive range of Backpacking, Trekking &amp; Adventure Racing kit with reviews, specs &amp; advice.  Reply. Mike Ver Duin July 5, 2017 . Shipping weight: 5 ounces. Set Up your Ultralight Tarp.   However, for those who are 6 ft 5 or above, the Helinox would be a more suitable cot to go for. One parts set which replaces one full cot bow and foot assembly for the Therm-a-Rest Ultralite cot, large. The longest option in Thermarest is 77 inches long and 26 inches wide while the Helinox is 82.5 inches long and 27 inches wide.  Helinox Cot One Convertible $349.95 Big Agnes Rapide SL Insulated Sleeping Pad $149.95 - $299.95 NEMO Tensor Sleeping Pad $169.95 - $199.95 .  Helinox.  Free shipping on all orders over 199 Imported. Coming in at under 3lbs, this is a cot that is extremely easy to take on backpacking trips. Credit: Marissa Fox. Hang out by the lake or fireside, enjoying what nature has to offer. Big Agnes Helinox Cot One V2. +. considerably bigger than most lightweight cots.   Helinox cots are supportive, easy to pack, and way more comfortable than what enters your mind when you think of sleeping on a cot. Therm-a-Rest LuxuryLite UltraLite Cot - Gear Review . Share. Helinox leads the world in innovative lightweight equipment for the outdoor adventurer. This is a high quality, ultra-lightweight, strong, and collapsible camping bed, with only 4.4 lb (2 kg) of weight. Buy Now: at $239.95, check out their other cots, or read more about their gear at thermarest.com. LIGHTWEIGHT COTS.  9 people found this helpful. 0. The poles, feet and carry-bag are designed to make the UltraLite the most compact cot available.  The Helinox Lite Cot and Thermarest Ultralight Cot go head to head when it comes to choosing the best backpacking cot. I also cross-shopped the Helinox ultralite cot and chose the thermarest. Shop Betriebsferien 29.8 bis 12.9.  I&#x27;d been looking for a light and easy cot and found two of all. Compare cot .  Select. Quick View. I&#x27;ve used a Thermarest mattress with a seat cover on it for years. Lite cot Report - YouTube, Helinox   / - demolition ,ThermarestUltra lite cotMasahiroMat.com,4! Thermarest LuxuryLite UltraLite Cot ^_^ Best PRICE! Search titles only; Posted by Member: Separate names with a comma. Big Agnes Helinox Chair One Camp Chair - Black ^_^ Best PRICE! With the helinox cot, its worth checking out the youtube clips on how to put it up. All are good.  Tarps are a great ultralight backpacking shelter optionAnd this Desert walker ultralight Tarp, you will never know. Introducing the DARK SKY 18L Daypack! 8 offers from $219.95. Big Agnes Goosenest Cot is a little bit heavier and inflatable so it&#x27;s not like a traditional cot, but it does raise you up off the ground. Now redesigned to include thermacapture to help retain your body&#x27;s radiant heat, we&#x27;ve also revamped the feet and upgraded the carry-bag to make the Ultralite even more compact. The V2 in the name of this cot indicates that this is an upgraded version of a popular outdoor tool. Attach tennis balls to the feet of the cot. Cot sits 4&quot; off the ground. Helinox Cot Max Convertible Lightweight Compact Camp Bed As light as 2 pounds, the award-winning Ultralite cot is lighter and packs smaller than any other cot on the market. Soto Windmaster Stove w/ Triflex. I have the Thermarest ultralight cot (the mesh one) and a Helinox Cot One. LIMITED TIME OFFERS ( UP TO EXTRA 25% OFF) REFURBISHED CENTER (EXTRA 30% OFF USA ONLY) Thermarest Ground Pad - $6/Day. Price: $15 on thermarest.com. Camp Saw - $4.50/Day. Bring a space blanket or just a thick blanket to use on the floor. 8.  Packed Weight: 2 oz.   Desert Walker New Camping Cot (Black) $ 150.00. I used before the combination of a 1&quot; thick thermarest + blue foam mattresses. .  Packing smaller and lighter than a pair of hiking boots, it keeps your tired bones off the cold, hard ground without adding much weight to your gear. All Ultralight Chairs; Chair Zero High-Back; Chair Zero; Ground Chair; Speed Stool; Lightweight Chairs expand. Helinox makes some good ones, but the longer length of the Sleeprite sold me, and the small packed size. Helinox Chair - $8/Day. Helinox Ultralight Folding Cot - $12/Day.  10421406. Snowshoes - $22/Day. Therm-a-Rest UltraLite Cot Cot $220 - $239 (1) OutdoorsmanLab Ultralight Inflatable Pad Air-Filled .  Never could sleep well on the sleeping pads myself. XC skis (includes boots &amp; poles) - $25/Day. I&#x27;m in the market for a camping cot. my regular thermarest from 1998 wasn&#x27;t exactly doing the job. Our camp chairs, camp stretchers &amp; tables, walking poles, trekking umbrellas and tent pegs are at the cutting edge of technical design &amp; innovation.  That combo makes a great double duty camp/canoe seat and a mattress pad. ";s:7:"keyword";s:32:"how deep can whales dive in feet";s:5:"links";s:1070:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=blackman-plumbing-supply">Blackman Plumbing Supply</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=boba-fett-guide-battlefront-2">Boba Fett Guide Battlefront 2</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=most-toxic-foods-to-avoid">Most Toxic Foods To Avoid</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=tyler-bingham-tattoos">Tyler Bingham Tattoos</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=body-language-teaching-resources">Body Language Teaching Resources</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=palo-verde-elementary">Palo Verde Elementary</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=prime-moments-larsson">Prime Moments Larsson</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=convertible-cavaliers-for-sale">Convertible Cavaliers For Sale</a>,
+";s:7:"expired";i:-1;}

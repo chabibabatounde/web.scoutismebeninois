@@ -1,0 +1,366 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:14518:"Smooth cuts with minimal chipping are made possible by the continuous cutting rim. Nov 21, 2016 - Diamond cutting discs are used for ordinary steel sheet, stainless steel and non-metallic materials with abrasive and binder resins made. : 2607019475. Materials. Laser-welded diamond cutting segments (15-mm height) are robust for rapid cuts. 56 each. Bosch Professional Straight Cutting Disc Expert (for Metal, X-LOCK, Diameter 125 mm, Bore Diameter: 22.23 mm, Thickness: 1.6 mm) 4.6 out of 5 stars 81 2 offers from $6.94 Part Number: 2608602200. Best for Universal Diamond Cutting Disc provides fast cuts in universal building materials. Use this disc for cutting building materials such as concrete and masonry. Diamond Cutting Discs are a type of saw blade used in conjunction with grinders and chop saws. Variants: 1. For small angle grinders. Construction material cutting disc with the segmented rim, cutting width 1.7 mm. Size: 100 mm dia. Bosch Professional Diamond Cutting Disc for Concrete 230mm. Changing of discs is fast and convenient thanks to the keyless X-LOCK system. EXPERT MultiMaterial X-LOCK Discs For small angle grinders Lasts up to 4x longer than a standard multi material diamond disc Extremely durable cutting edge using Bosch Diamond Technology. X-LOCK Heavy for Metal Cup Brush, Knotted Wire. Materials. Buy Bosch Professional 2608602197 Standard for Concrete Diamond Cutting disc, Silver/Grey, 125 mm online on Amazon.eg at best prices. EAN: 3165140415934. Bosch Diamond Cutting Disc. All Bosch 105mm Universal Diamond Cutting Disc, 2608602797 (Pack of 10) are manufactured by using quality assured material and advanced techniques . from 4.80 AED Recommended retail price excluding VAT. being processed. Bosch Professional 2608602201 Standard for Ceramic Diamond Cutting disc: 8.2: Buy On Amazon: 9: GRAFF BLACK 4 1/2 Diamond Cut Off Wheel for Metal - Cutting Wheel for Angle Grinder - 60x Longer Wheel Life - 115 mm: 8.2: Buy On Amazon: 10: Tysun 5 Pcs 4.5 inch Diamond Saw Blade Tile Blades Cutting Disc Wheel for Cutting Porcelain Tiles Granite . Home; Tools. Up to 30% off on selected Spare Parts. Diamond Cutting Disc Universal. ITEM CODE: 2 608 600 704 Category: Power Tool Accessories Brand: BOSCH. The bosch concrete cutting discs looking exactly the same but work better. Bosch PRO+GUARD™ dust solutions are designed to help you move toward compliance with the OSHA silica dust regulation. Buy Bosch Professional 2608602197 Standard for Concrete Diamond Cutting disc, Silver/Grey, 125 mm online on Amazon.eg at best prices. Excellent Removal Rate. Variants: 2. The Standard for Concrete Diamond Cutting Disc provides reliable cuts in concrete. Carbide Grinding Head, 180 mm. Sabeel. 3.80 OMR Recommended retail price excluding VAT. Get this and other Bosch Power tools from GZ Industrial Supplies in Nigeria. : 819679. GZ Industrial Supplies Nigeria is the distributor of Bosch Power tools in Nigeria. The three-diamond concrete disc seems to cut through reinforced concrete three times faster than this. Diamond Drilling, Cutting &amp; Grinding . Bosch Professional Diamond Cutting Disc for Ceramic 230mm . Materials. Product descriptions. Powerful Cutting Performance. Bosch´s diamond competence centre in Switzerland ensures consistent quality. But, there is a bonus. Sabeel. 3 out of 3 products. Guaranteed product originality. The continuous cutting edge enables precise results for all types of tiles. Variants: 2. Out of stock. Diamond Cutting Disc Universal. Best for Ceramic Extra Clean Turbo Diamond Cutting Disc. 4.3 out of 5 stars . BOSCH 7″ Diamond Disc (Universal) ₱ 670.00 Add to cart; Related products. Bosch Power Tools Accessories. For large angle grinders with locking nut. Show more. Fast Cuts. Very suitable for the processing of materials such as ceramic tiles, porcelain, marble, brick, brick, concrete, granite and natural stone. For large angle grinders with locking nut. Diamond Cutting Disc Turbo. tiled with an edge of the disc cutter, cut width . 4 1/2&quot; (115mm x 2mm x 22.33mm) Angle Grinder ECO Universal Diamond Cutting Disc. Standard for Concrete Diamond Cutting Disc provides reliable cuts in concrete. Diamond Cutting Disc Turbo | Bosch DIY Diamond Cutting Discs Diamond Cutting Disc Turbo Diamond Cutting Disc Turbo produces precise cuts in various construction materials Diamond matrix offers chip-free cuts Continuous cutting rim provides optimal precision Variants overview Variations Powerful Cutting Performance in Stone with Maximum Safety. TrustSEAL Verified Verified Exporter. View Mobile Number. Variants: 1. Diamond Cutting Disc Standard for Ceramic. Variants: 5. being processed. Materials. BOSCH 4″ Diamond Disc ( Continuous / Tiles ) ( 2608600704 ) ₱ 370.00 Add to cart; BOSCH 4″ Diamond Disc ( Fast Speed- Clean Cut ) ( 2608603615 ) ₱ 285.00 Add to cart; BOSCH 4″ Diamond Disc (Continuous- Ceramic) ( 2608615026 ) ₱ 190.00 Add to cart; BOSCH 7″ Diamond Disc (Universal) ₱ 670.00 Add to cart Bosch Power Tools, Post Box No. Car­bide Multi Wheel cut­ting discs. Car­bide Multi Wheel cut­ting discs. Tile Drill Bits. $ 20 . See more ideas about cutting discs, steel sheet, abrasive. Variants: 1. Reliable Cuts in Tiles. For small angle grinders. Best for Metal Cutting Disc. Welcome to Bosch Blue. Buy BOSCH Diamond Cutting Disc Standard for Universal 105x20.16mm or Bosch products at the Lowest Price in Sri Lanka. 20 people found this helpful. Router Bits &amp; Planer Knives . Extra-Clean Cuts in Porcelain. BOSCH 4″ Diamond Disc ( Continuous / Tiles ) ( 2608600704 ) ₱ 370.00 Add to cart &quot;PHASED-OUT&quot; - BOSCH 4″ Diamond Disc ( Segmented- Stone ) ( 2608615055 ) ₱ 165.00 Add to cart; BOSCH 4″ Diamond Disc ( Fast Speed- Clean Cut ) ( 2608603615 ) ₱ 285.00 Add to cart; Related products. 277/12, Phatak Karor, Ajmeri Gate, Chawri Bazar, Delhi - 110006, Delhi. Special Speedteq segment design and 3Dteq diamond arrangement ensures highly rapid cutting; Optimised diamond matrix provides fastest cuts in all sorts of building materials; With 22.23 mm bore for standard locking nut angle grinders. Speed stripes integrated in the diamond segment minimise side friction, enabling high-speed work. Bosch Dust Bag for GAS 11-21 2605411150 Our Bosch Professional Diamond Cutting Disc for Ceramic 230mm is b est for Ceramic cutting, delivers clean cuts in tiles.Smooth cuts for your fittings and your installation work.. Material: Ceramic Bosch&#x27;s diamond competence centre in Switzerland ensures these standards by enabling consistent quality time and again. Diamond Cutting Disc for Concrete. For large angle grinders with locking nut. Best for Universal Diamond Cutting Disc. Its sintered cutting segments deliver good performance in a variety of materials including concrete, brick, limestone and roofing tile. Buy BOSCH Diamond Cutting Disc Standard for Universal 300×25.4mm or Bosch products at the Lowest Price in Sri Lanka. . Item Weight:0.9Kg Get Quote. BOSCH 4″ Metal Grinding Disc (Professional) ( 2608600017 ) ₱ 290.00 Add to cart; BOSCH TCT Hole Saw- 20mm ₱ 1,520.00 Add to cart; BOSCH 4″ Diamond Disc (Continuous- Ceramic) ( 2608615026 ) ₱ 190.00 Add to cart; BOSCH 12x100x160 SDS Plus 1 Drill Bit ₱ 150 . 4 1/2&quot; (115mm x 2mm x 22.33mm) Angle Grinder ECO Universal Diamond Cutting Disc. Suitable for cutting ceramics, porcelain and porcelain stoneware. Diamond Cutting Disc for Construction Material. An example is that Bosch dust extractors keep the air cleaner by using HEPA filters that capture 99.97 percent of dust particles. Bosch Professional Accessories. With 25.4 mm bore, fits 20 mm bores with reduction rings. Visit the BOSCH Store Bosch Professional 2608615161 Diamond Cutting Disc Best (Universal, X-Lock, Diameter 125 mm, Bore Diameter 22.23 mm, Cutting Width 2.2 mm) 65 ratings $38 59 Size: Ø 125 mm About this item Diamond cutting disc Best for Universal - for superior durability in general building materials Best for Universal Diamond Cutting Disc. 8 out of 10 products. Privacy settings. Product descriptions. Guaranteed product originality. The core success factors are innovative strength and pace of innovation. Optimised diamond matrix provides fastest cuts in all sorts of building materials. Car­bide Multi Wheel cut­ting discs. Island-wide Delivery with Secure Payments and Estimated Delivery Within 2-4 Days. Island-wide Delivery with Secure Payments and Estimated Delivery Within 2-4 Days. Diamond matrix is optimised to cut through tiles. Powerful Cutting Performance; Materials. Long Life. MVR 106.00. Bosch 2608615049 Diamond Cutting Disc, 110 x 20.16 x 10 mm Segment. Variants: 4. Non segment; . Island-wide Delivery with Secure Payments and Estimated Delivery Within 2-4 Days. Expert for Universal Diamond Cutting Disc provides long life in universal building materials Laser-welded diamond cutting segments (12-mm height) provide robustness when cutting Optimised diamond matrix provides long life With 22.23 mm bore for standard locking nut angle grinders. The Power Tools Division of the Bosch Group is the world market leader for power tools and power tool accessories. $ 9 . 4 Inch Bosch Tungsten Carbide Wood Cutting Blade ₹ 70/ Piece. Variants: 4. Fast and Free Shipping Free Returns Cash on Delivery available on eligible purchase. Distinguished Lifetime; Materials. 3000, Hosur Road, Adugodi, Bangalore- 560030 Karnataka. Sawing . Bosch X-Lock Concrete/Stone Diamond Cutting Disc 125 x 22.23mm (832HJ) Cuts various types of building materials including concrete, reinforced concrete, brick, sandstone, limestone and roof tile. Bosch Diamond Cutting Disc For Ceramic 115mm Silver. Multitool Accessories . Island-wide Delivery with Secure Payments and Estimated Delivery Within 2-4 Days. Read more. : 1976187. Diamond Drilling, Cutting &amp; Grinding. Chawri Bazar, Delhi. FEATURES The low-cost diamond cutting disc that is a problem solver in all building materials Sintered diamond . X-LOCK Expert for Inox and Metal Cutting Disc. Optimised diamond matrix delivers solid results thanks to the disc&#x27;s high-quality standards. Diamond Cutting Discs. 6-12 Month Repair Warranty for All electronic Products. 6-12 Month Repair Warranty for All electronic Products. Example of using diamond cutting disc for bricks with new bosch X-lock. For small angle grinders. Welcome to Bosch Blue. Masonry &amp; Concrete Drill Bits. Chiselling . Contact Supplier Request a quote. Specifications Diameter: 200mm Cutting width: 2.2mm Segment height: 10mm Bore diameter: Drymix Quick To Set Concrete 20 kg Grey. Bosch Power Tools, Post Box No. Buy BOSCH Diamond Cutting Disc Standard for Universal 180x22.23mm or Bosch products at the Lowest Price in Sri Lanka. For virtually every task is equipped in the best way: Diamond cut-off wheel, diameter 125 mm, for precise, clean cuts in different materials. Up to 30% off on selected Hand Tools. With 22.23 mm bore for standard locking nut angle grinders. Product descriptions. The three-diamond concrete disc seems to cut through reinforced concrete three times faster than this. The X-LOCK cutting disc Best for Universal Diamond offers an excellent service life for general construction materials such as Concrete, reinforced concrete . Bosch Professional Diamond cutting disc for Stone 230mm . X-LOCK cutting discs FITS ALL, including standard angle grinders. Variants: 2. Ideal for materials such as brick, brick . Bosch 4&quot; Diamond Cutting Disc Universal for Concrete, Stone, and Tiles ( 2608615025 ) ₱159.00 HIGHLIGHTS: 105mm Diameter For concrete, marble, granite, cellular concrete, clay brick, plaster / wall chasing, pumice, gypsum plaster, eternit, sand lime brick (medium), sandstone (medium), natural slate, artificial stone, lime flooring. Diamond cutting disc that is a problem solver in all building materials. 3000, Hosur Road, Adugodi, Bangalore- 560030 Karnataka . Up to 30% off on selected Spare Parts. EXPERT Diamond Metal Wheel Cutting Discs For small angle grinders, For marble cutters Lasts up to 50x longer than a bonded cutting disc Extremely durable cutting edge using Bosch Diamond Technology. This is the website of the professional blue power tools from Bosch - for trade and industry professionals. 09 each. Up to 30% off on selected Spare Parts. Best for Universal Diamond Cutting Disc provides fast cuts in universal building materials. Reliable Cuts. Bosch 230mm Diamond Blade Standard for Universal 2608615065 The Bosch 2608615065 230mm standard universal diamond blade is compatible with angle grinders and is suitable for use on concrete and stone. You may also like… BOSCH 4″ Diamond Disc ( Fast Speed- Clean Cut ) ( 2608603615 ) ₱ 285.00 Add to cart &quot;PHASED-OUT&quot; - BOSCH 4″ Diamond Disc (Segmented) ( 2608600923 ) : 2608615161. Variants: 2. This Bosch 230mm diamond cutting disc offers 30% faster speed than its predecessor! Standard for Universal Turbo Diamond Cutting Disc. Materials. © Robert Bosch Power Tools GmbH 2020, all rights reserved Bosch 105mm Universal Diamond Cutting Disc, 2608602797 (Pack of 10) is a premium quality product from Bosch. 49 each. Offers . Bosch Diamond Cutting Disc Universal Turbo 115mm Silver. For small angle grinders. 6-12 Month Repair Warranty for All electronic Products. Pioneers in the industry, we offer bosch diamond cutting disc, marble cutting blade, buffing wheel bosch, bosch saw blades, bosch cutting wheel and bosch screwdriver bit set grey from India. BOSCH - PROFESSIONAL (BLUE) The high-quality Diamond Cutting Disc ECO for Universal is the perfect choice for reliable and precise cuts in a variety of construction materials including concrete, brick, limestone and roofing tile. Expert for Universal Diamond Cutting Disc.  You may also like… BOSCH 7″ Metal Grinding Disc ₱ 83.00 Add to cart BOSCH 7″ Metal Cutting Disc ₱ 83.00 Add to cart Related products. Best for Universal Diamond Cutting Disc. Island-wide Delivery with Secure Payments and Estimated Delivery Within 2-4 Days. Suitable for cutting through stones and hard rocks. Variants: 1. Drilling. Up to 30% off on selected Spare Parts. Cutting Wood and Plastic with Angle Grinder. The bosch concrete cutting discs looking exactly the same but work better. Best for Ceramic Extra Clean Turbo Diamond Cutting Disc. 36.70 AED Recommended retail price excluding VAT. Home / Tools &amp; Equipment / Power Tool Accessories / Bosch Diamond Cutting Disc 100mm Bosch Diamond Cutting Disc 100mm. ";s:7:"keyword";s:26:"bosch diamond cutting disc";s:5:"links";s:1708:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=civil-battery-vs-criminal-battery">Civil Battery Vs Criminal Battery</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=oatey-43904-pvc-backwater-valve%2C-4-inch">Oatey 43904 Pvc Backwater Valve, 4-inch</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=eric-johnson-studio-church">Eric Johnson Studio Church</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=premier-pipe-joint-compound">Premier Pipe Joint Compound</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=canyon-creek-elementary-school-hours">Canyon Creek Elementary School Hours</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=peak-training-program">Peak Training Program</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=seedrs-secondary-market-revolut">Seedrs Secondary Market Revolut</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=mann-hann-fried-noodles">Mann Hann Fried Noodles</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=signs-of-happiness-in-a-relationship">Signs Of Happiness In A Relationship</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=disney-baby-crib-bedding-set">Disney Baby Crib Bedding Set</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=closest-airport-to-crested-butte">Closest Airport To Crested Butte</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=computer-based-learning">Computer-based Learning</a>,
+";s:7:"expired";i:-1;}

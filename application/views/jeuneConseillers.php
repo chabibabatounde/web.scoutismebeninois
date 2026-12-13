@@ -29,7 +29,7 @@
 			      		
 					Le comité se présente comme suit :
 					<div style=" padding-left:10px;">
-						<strong>Présidente : </strong> Apollinaire AKELELE <br>
+						<strong>Président : </strong> Apollinaire AKELELE <br>
 						<strong>Secrétaire : </strong> Alban AKPO <br>
 						<strong>Membres : </strong><br>
 						- S. Miracle GOSSOU <br>

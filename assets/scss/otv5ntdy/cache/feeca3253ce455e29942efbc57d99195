@@ -1,0 +1,367 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:11851:"Bringing a new puppy home is a thrilling experience, but if you don't have everything in place upon its arrival, the experience can turn from happy to harrowing. We are located in North Carolina. The Neonatal Stage (0 to 2 weeks) This is the newborn puppy growth stage that lasts until two weeks of age. The puppy just doesn’t seem to get she’s hurting her. … Continue reading "10 Things You Should Know About Cats Before Taking One Home" One last tip, if it’s clear your dog is experiencing a terminal illness, you can … Thank you, this article was way better than every other article I read on this subject. Police recommend the following safety tips if you’re considering buying a puppy online. At this developmental stage, puppies are blind and deaf. Sorry about the bat problem. PRO TIP: It can be helpful to set an alarm for yourself during the night to wake up and take your puppy for a quick potty break. The puppy‟s mother (this is a legal requirement for licensed breeders in England) The puppy‟s father Other puppies in the litter 40. However we are extremely happy that we bought Echo (now named Tully) from Infinity pups and the breeder Maria Nolt. Below you'll find a handy checklist as well as detailed explanations of what to look for when buying your first aquarium. 1. Basic Equipment Collar – Adjustable sturdy nylon or … If you're satisfied that the puppy you've chosen is healthy and happy, and you're confident you've chosen a good breeder, it's now time to think about taking your puppy home. It’s best to measure your new dog before making the purchase to ensure a proper fit. This Is a Lifetime Commitment. 1. Next up on the list is what you need for walking and identifying your pooch. Puppy Socialization – September 2013 Temperature and Humidity in Dog Kennels – April 2013 Using Cage Cards to Identify Puppies and Kittens – March 2015 ... Canine Care Checklist – January 2017 Minimum Space Requirements for Dogs – May 2014 Minimum Age Requirements for Transporting Dogs and Cats – January 2017 Visit our website for more information. 20. You stay still, the puppy runs back and forth. Behaviour. Shopping Checklist: It may be a good idea to wait until you select your new pet before you begin shopping for supplies. The puppy will not quit biting at the little one no matter what we do or how the little one responds . Almost last but not least on our new puppy checklist is puppy insurance. Keeping a Puppy Potty Log can really help you determine your puppy's natural potty schedule, which can help you adjust feeding times to increase longer sleep time at night. Many grandparents find joy in buying gifts for the grandchild, cooking them delicious meals, treating them to an extra cookie, letting them stay up past bedtime…That’s why children tend to adore their grandparents. Check out Dog School , our fun, friendly and educational classes for owners and their dogs. Limited-time offers like this are a great way to improve your click-through rate and get people to switch mindsets from browsing to buying. Kong toys, puzzle toys, learning tricks and commands or heading out for an adventure keep a puppy busy and happy. Yes No 41. Use the puppy contract. Week 1. A puppy between 2 and 4 months old will be 4% less expensive than a newborn to 2-month old puppy on average. People need to be doing some extensive research on puppy sellers before paying money to anyone. Buying a puppy or a kitten. We have a 3 year old chi- terrier mix. Puppy Insurance. Is the puppy’s pedigree known? We’re looking at a 100-year-old home in De Soto, KS, and a 60-year-old home in Olathe, KS, today, and I made a whole checklist based off your post. These documents help new owners know the lineage of the pup and pedigree. Safety First. Instead of feeding your pitbull a grain-free diet, which can lead to heart disease, Dr. Richardson recommends one that’s high protein with a mix of good-for-your-pup whole grains.This Wellness Complete formula contains a mix of chicken and high fiber grains including oatmeal, barley, peas, and brown rice with added omega fatty acids, antioxidants, glucosamine, … If your parent or in-law I love this recipe because things are "even". 10. Use this when to put your dog down checklist to help you recognize the signs, so you’ll know when it is the right time to say goodbye to your beloved pet.  Use our Kitten Checklist to help you find a healthy, friendly kitten and make sure you're buying from a responsible breeder. We'd recommend using the puppy contract to help you find your perfect pup from a good and responsible breeder. There are many different types of bed for your puppy. 5 Best Class C RVs In 2021. If you don't have DNA profiles on file, you can request them at a … For example, some items, such as food and water bowls or collars and harnesses, depend upon the size of the pet you will be adopting. Full stick of butter, full box (I also use a smaller 14oz box) of cereal, etc. Bedding. Sticky bar promotion: Check out that sticky bar at the top of the page offering a 10% discount for visitors. A newborn pup depends on its mother and littermates for warmth. A puppy care package is what a new owner typically receives from the breeder; apart from toys and other essentials, this puppy pack contains all necessary documents from a dog breeder. If you plan to buy a puppy or kitten: use the puppy contract or the kitten checklist; read the RSPCA and Animal Welfare Foundation information; The analysis is £25 for each puppy or dog, plus £25 to verify parentage. Neither is a breeder registering the puppy before you get it… all these things are red flags. New puppy parents need to make sure to have an adjustable collar, leash, a name/ID tag with your phone number, and a rabies tag to … Most puppies love snuggling into a piece of 'Vetbed' or similar. Everyone has their likes and preferences when it comes to the purchase of an RV. We've assembled a checklist of items you may already have on hand, and a … Provide mental stimulation too. On the other hand, buying an unborn puppy from a coming litter (usually from registered breeders) is likely to cost 28% more! Our puppies are raised in our home and are well socialized! Your puppy needs a comfortable bed, so be sure to buy one that's big enough for it to grow into and stretch out in. (They’re also making me want to adopt a cute husky puppy, but maybe that part was unintentional.) If you're buying a puppy from a breeder, beware of puppy farms and get to know the signs so you can recognise one when doing your research. Puppies are born blind, deaf and toothless, and are unable to regulate their own body temperature for the first week or two. Downloadable PDF "5 things to ask a breeder before adonpting a puppy" ... – “We were very skeptical at first about buying a puppy online. OK, you’ve now got a lovable pooch who will need training. Or by buying an adult sized crate which comes with a divider, to allow you to provide the correct amount of space for your growing puppy. If you are thinking of getting a cat here are some things that you need to know before you make that decision. Before you visit the kitten What is the relationship between the puppy’s parents? You will of course also need bedding to line the crate. Whether it’s a Class A, B, or C, fifth wheel or travel trailer, there is a size and type to fit all needs and budgets.. Class C RVs have many benefits and can range in price from $50,000-$100,000. Training. New Puppy Essentials Checklist “Our” New Puppy Checklist should apply to all puppies, but keep in mind that I raise mostly Golden Retrievers, Labrador Retrievers, and of course Linus was an Australian Shepherd mix puppy, other breeds can have different specialized needs that aren’t reflected on this list. Most experts recommend skipping a leash and getting a dog harness because it’s much safer. The following are the stages of puppy growth and development, starting at birth and end when your dog reaches adulthood. The most important meal of the day got even more innovative in 2021. We’ll watch out for signs of bats. Yes No If yes, is the puppy‟s pedigree certificate attached to this information pack? But to some grannies, gift-giving is a calculated chess game designed to buy their grandchildren’s love. It's unrealistic to think that puppy training can happen so quickly. Sticky bar promotion: Check out that sticky bar at the top of the page offering a 10% discount for visitors. Before buying a dog, it’s important to make sure you are comfortable with the breeder‘s decisions about your puppy. New Dog Care & Basic Equipment Checklist. If you’re adopting a puppy, consider buying supplies that will grow with him. The Stages of Puppy Growth and Development Month by Month. If you have your heart set on a purebred cat, choose a breeder carefully and be sure their cats are well looked after. Cats make great pets. While letting your dog out regularly is the best way to potty train them, that’s not always feasible for a puppy who cannot hold his or her bladder for a full day at work. Puppy development: From birth to 12-weeks. Get the Checklist . Puppy chow is a staple in my home (my 4 year old autistic son struggles to get enough protein, so this is a nice way to sneak protein in!). One calls the puppy, gives it a treat and then the other immediately calls the puppy to the other end of the room, house or yard, also for a treat. First of all, don't think that by buying this book and 100% adhering to the advice that you will have a "perfect" puppy - or anything close to one - in 7 days. It will also help the new owner in the long run, should any problem surface in the future in terms of … If your dog has DNA profiles for both its parents on file, the British Kennel Club can order a parentage and pedigree analysis. Always buy from a reputable breeder or authentic seller if you can. Doesn’t sound fun. If you will be welcoming a new dog into your home, the following is the checklist you want to follow to help ensure everything gets off to a great start! 20 Best New Breakfast Recipes of 2021 It was a big year for breakfast! Remodeling a bathroom can be as simple as applying a new coat of paint or buying a new sink and fixtures. And a puppy between 4 and 6 months old will be 8% cheaper on average. Lyon's Puppy Pride: We are a small, in home, family breeder of Top Quality Miniature Schnauzer's. Don't buy on the first visit, and use our visiting a puppy checklist to make sure you've asked the right questions. Alternatively you can download and print the puppy buyer advice checklist (PDF 65KB) Training your puppy. I also agree you don't need a full pound of powedered sugar. Limited-time offers like this are a great way to improve your click-through rate and get people to switch mindsets from browsing to buying. Consider buying an instructive dog bed to prevent your new puppy from developing bad bed chewing habits. Bathroom Remodel Checklist Remodeling a bathroom is an excellent way to refresh your space and increase your home’s value at the same time. They’re nowhere near as loud as dogs and they can curl up in your lap, helping you to relax after a hard day. Puppy Pads. Convenience worked its way into a lot of our new breakfast recipes, especially with air fryer breakfast recipes. A … Bookmark this page or print the new puppy checklist PDF to make sure you don't miss anything! (They’re also making me want to adopt a cute husky puppy, but maybe that part was unintentional.) Three weeks ago we got a 17 week old border collie/ husky mix at a rescue. Buying a kitten. An ill-kept aquarium can be deadly to fish so it's best to learn as much as you can before purchasing any pets to go in it. Request a Puppy Buying Checklist. ";s:7:"keyword";s:24:"buying a puppy checklist";s:5:"links";s:1799:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=north-face-down-skirt">North Face Down Skirt</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=paypal-next-button-not-working">Paypal Next Button Not Working</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=closest-airport-to-crested-butte">Closest Airport To Crested Butte</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=plumbing-supply-memphis">Plumbing Supply Memphis</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=polish-food-pittsburgh">Polish Food Pittsburgh</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=2800-capital-square-apartments">2800 Capital Square Apartments</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=santana-full-moon-live">Santana Full Moon Live</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=best-distressed-jeans-men">Best Distressed Jeans Men</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=volunteer-visa-germany">Volunteer Visa Germany</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=what-to-do-before%2C-during-and-after-a-landslide">What To Do Before, During And After A Landslide</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=restaurant-service-charge-law-uk">Restaurant Service Charge Law Uk</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=weather-in-turkey-in-february">Weather In Turkey In February</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=concerts-at-winstar-2021">Concerts At Winstar 2021</a>,
+";s:7:"expired";i:-1;}

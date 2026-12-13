@@ -55,7 +55,7 @@
 		              <img style="border-radius: 0px" src="<?php echo img_url('organisation/commissariat/lokossou.jpg') ?>" alt="">
 		              <div class="media-body">
 		                <h4>François LOKOSSOU</h4>
-		                <p>Commissaire National chargé des Ressources Adultes</p>
+		                <p>Commissaire National chargé des Adultes dans le Scoutisme</p>
 		              </div>
 		            </div>
 	            </div>
@@ -103,7 +103,7 @@
 					<img  style="border-radius: 0px" src="<?php echo img_url('teams/9.jpg') ?>" alt="">
 		              <div class="media-body">
 		                <h4>Bruno DANSI</h4>
-		                <p>Commissaire Internationale</p>
+		                <p>Commissaire National chargé de l'International</p>
 		              </div>
 		            </div>
 	            </div>
@@ -123,10 +123,10 @@
 	        <div class="col-lg-4 posts-list">
 				<div class="blog-author">
 		            <div class="media align-items-center">
-		              <img style="border-radius: 0px" src="<?php echo img_url('organisation/default.png') ?>" alt="">
+		              <img style="border-radius: 0px" src="<?php echo img_url('teams/26.jpg') ?>" alt="">
 		              <div class="media-body">
 		                <h4>Brigitte GBAGUIDI</h4>
-		                <p>Commissaire Nationale chargée de la promotion du genre </p>
+		                <p>Commissaire Nationale chargée du Genre, de la Diversité, de l'Ethique et de l'Inclusion</p>
 		              </div>
 		            </div>
 	            </div>
@@ -137,7 +137,7 @@
 		              <img style="border-radius: 0px" src="<?php echo img_url('teams/7.jpg') ?>" alt="">
 		              <div class="media-body">
 		                <h4>Marcelin ODOUNLAMI </h4>
-		                <p>Commissaire National chargé de la Spiritualité </p>
+		                <p>Commissaire National chargé de la Spiritualité et des Relations avec les Confessions Religieuses </p>
 		              </div>
 		            </div>
 	            </div>

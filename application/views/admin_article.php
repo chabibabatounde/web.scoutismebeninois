@@ -1,7 +1,7 @@
 <?php
 	require 'admin_header.php';
 ?>
-<link rel="stylesheet" href="https://qinowaticket.com/styles/dashboard/cropper.css">
+<link rel="stylesheet" href="<?php echo css_url('cropper'); ?>">
 
 <div style="width:75%; align-content: center;">
 		<select required="" id="categorie" class="selection" >
@@ -73,7 +73,7 @@
 </div>
 
 <script src="https://code.jquery.com/jquery-2.2.4.min.js" integrity="sha256-BbhdlvQf/xTY9gja0Dq3HiwQF8LaCRTXxZKRutelT44="crossorigin="anonymous"></script>
-<script src="https://qinowaticket.com/js/dashboard/cropper.js"></script>
+<script src="<?php echo js_url('cropper'); ?>"></script>
 <style type="text/css">
 	.selection{
 		width: 90%;
@@ -97,8 +97,9 @@
 	var file8 = "N";
 	var file9 = "N";
 	var file10 = "N";
-	
+
     document.querySelector("#coover-img").src = "<?php echo img_url('event/e2.jpg'); ?>"
+
 	$("#coover-input").change(function(){
         readURL(this);
     });
@@ -136,6 +137,11 @@
 			file10 = content;
 		}
 	}
+
+
+
+
+
 	function deleteFn(argument) {
 		if(confirm("Voulez vous vraiment supprimer l'article?")){
 		  	var xhr = new XMLHttpRequest();

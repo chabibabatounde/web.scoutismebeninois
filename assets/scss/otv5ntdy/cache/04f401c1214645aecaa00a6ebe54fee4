@@ -1,0 +1,366 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:24958:"Museum hours are Monday through Friday, 8:30AM to 4:30PM (closed federal holidays). Silhouettes cut from zinc to illustrate the work and mission of the Department were installed in some of the lighting coves above the exhibits. A photo ID is required to gain admittance to the Stewart Lee Udall Building. The scope included upgrades to MEP systems; installation of new telephone, communications and data systems; and selective replacement of fire protection systems. Together these teams developed the exhibits featuring objects, photographs, maps, watercolor illustrations, and interpretative panels. He designed most of it himself, and financed it through PWA." Russell immediately gathered a staff of curators, model makers, artists, sculptors, and others to begin work on the Museum. The building has more than three miles of corridors, with the main corridor on each floor a full two blocks long. Melding aspects of practicality and aesthetics, the Main Interior Building became "one of the most functional and innovative government office structures in Washington" in the 1930s. [2], In Ickes' official portrait, the plans for the Main Interior Building are shown lying on the table in front of him. [2], By the time President Franklin D. Roosevelt took office, the Department of the Interior had outgrown its headquarters, and satellite offices in 15 additional rented offices in Washington left employees scattered across the city and overcrowded. Breaking Camp at Wartime and Buffalo Hunt by Allan Houser depict the Apache.  ", Per diem localities with county definitions shall include"all locations within, or entirely surrounded by, the corporate limits of the key city as well as the boundaries of the listed counties, including independent entities located within the boundaries of the key city and the listed counties (unless otherwise listed separately).". <img src="http://1.bp.blogspot.com/_gEk6wZK-fi4/TGfrdcqixzI/AAAAAAAAAJc/jJKu_TWUbYM/s320/placeforfire.jpg", alt="fireplaces fireplace"></img> I travel not to go anywhere, but to go. Starting in 1936, the Interior Museum has collected over 6,000 objects of cultural, historic, and scientific importance, including a collection of over 800 North American Indian baskets. Apsis es la respuesta a las necesidades de comunicacin que hoy en da se presentan en un mundo netamente visual, donde los valores The design consists of six wings running east-west with a connecting central corridor running north-south. The Office of the Secretary Art Collection is composed of two and three-dimensional artwork relating to the work of the Department of the Interior. The red-tile-roof building is the U.S. Department of the Interior. In addition to developing exhibitions and public programs, Interior Museum staff also conduct public tours highlighting the elements that made the Stewart Lee Udall Department of the Interior Building a symbol of a new day during the Great Depression. Sworn in on March 4, 1933, immediately after the Roosevelt administration took office, Ickes received permission from President Roosevelt to take over the soon-to-be finished Interstate Commerce Building in the Federal Triangle area, but this plan was difficult because it required an act of Congress. Ambientacin, mobiliario, cobertura del evento, credenciales colgantes VIP, invitacin impresa y digital (creacin y manejo de Base de Datos). Custom House - Restoration and Partial Modernization, U.S. Department of Agriculture South Administration Building - Modernizations, U.S. Department of the Interior Headquarters Building - Renovation, U.S. Internal Revenue Service Headquarters Building - Renovation and Restoration, U.S. Treasury Main Headquarters Building - Renovation and Restoration, American University Cassell Residence Hall, American University Nebraska Residence Hall - Addition, Annandale High School - Renovation and New Additions, Ashlawn Elementary School - Renovation and New Addition, Brightwood Elementary School - Renovation and New Additions, Carl Sandburg Middle School - Renovation and New Additions, Dorothy Height Elementary School Renovation, Fairfax High School - Renovation and New Additions, George Peabody Library Fire/Life Safety Upgrades, George Peabody Library Skylight Replacement, Herndon High School Renovations and Additions, Jefferson (Thomas ) Middle School - Renovation, Long Nguyen and Kimmy Duong Student Services Center, McKinley Elementary School Renovation and Addition, Montgomery College Science West Renovation, Montgomery College TV Suite Renovation and Macklin Tower MEP Upgrades, Northern Virginia Community College - Reynolds Building Renovation, NVCC Brault Building Expansion and Renovation, Reed School / Westover Library - Renovation and New Additions, UMCP Stamp (Adele H.) Student Union - Renovation and New Addition, Montgomery County Liquor Warehouse - Renovation, TSA Operational Testing Facility - Interior Build-Out, Johns Hopkins Hospital, Meyer Building Renovation, MedImmune - Renovation, Tenant Fit-out and New Addition, Walter Reed National Military Medical Center - Partial Renovation, Building 54 - West Addition at St. Elizabeths Historic Center Building, Federal Deposit Insurance Corporation (FDIC) Design-Build HVAC Retrofit, Fort Detrick Auditorium & Training Center - Renovation and Expansion, Hart-Dole-Inouye Federal Center Fire/Life Safety, IRS Enterprise Computing Center - New Addition, P1311 Consolidated Information Technology / Telecommunications Complex, Pentagon Air Traffic Control Tower and Fire Day Station, Potomac Annex Buildings No.                              Guionado, modelado y animacin 3D. Con pantalla de TV y servicio de catering para los invitados VIP. Mesas Touch-Screen con los detalles tcnicos, comerciales de televisin, imgenes de los autos y camionetas. Desarrollo de software de uso interno. Privacy & Terms, Udall Department of the Interior Building  Washington DC, Udall Department of the Interior Building: Curry Murals  Washington DC, Udall Department of the Interior Building: Mopope Mural  Washington DC, Udall Department of the Interior Building: McCosh Murals  Washington DC, Udall Department of the Interior Building: Sheets Murals  Washington DC, Udall Department of the Interior Building: Newell Murals  Washington DC, Udall Department of the Interior Building: Warneke and Stackpole Reliefs  Washington DC, Udall Department of the Interior Building: Houser Murals  Washington DC, Udall Department of the Interior Building: Bouch Mural  Washington DC, Udall Department of the Interior Building: Fiene Murals  Washington DC. The plot including the area between 18th and 19th Streets and C and E Streets NW and was one of the few double-block sites in the city where an intervening street (D Street) could be eliminated for development. Diseo y construccin de la arquitectura del stand, imagen esttica, videos para las pantallas de TV LED HD y cenefa animada en LED de 6 mm. Secure .gov websites use HTTPS Traveler reimbursement is based on the location of the work activities and not the accommodations, unless lodging is not available at the work activity, then the agency may authorize the rate where lodging is obtained. The artwork is intended to catalyze moments of inspiration to employees, keeping them in touch with the resources theymanage and to serve a public relations function by communicating the mission of the [Department of the Interior] to its visitors. The collection includes works by Alvin Pimsler, John Schoenherr, and Donald Moss. [4]  Stewart Udall served as Secretary of the Interior for eight years (19611969). All structured data from the file namespace is available under the. These included a central vacuum system, a floor between the fifth and sixth floors for mechanical equipment (including plumbing, electrical panels, telephone equipment, and air conditioning) and fire and security systems (automatic sprinklers in the parking garage and storage areas, a fire detection system on the mechanical floor, and 11 stairways for rapid evacuation). Secretary Ickes was deeply involved in the design of the new building, and the January 9, 1937 edition of the Washington Daily News stated that "Secretary Ickes has a paternal concern for the new Interior Building. As the 37th Secretary of the Interior, Secretary Udall served from 1961 to 1969 under Presidents John F. Kennedy and Lyndon B. Johnson. Para ello interpretamos el diseo como una herramienta esencial que nos acerca al otro, y nos basamos en un objetivo de comunicacin claro que brinde a nuestros clientes los mejores resultados, y a nosotros la satisfaccin de haber cumplido con sus expectativas. On March 21, 1934, the third proposed site was selected. All structured data from the main, Property, Lexeme, and EntitySchema namespaces is available under the. Mdulo vertical autoportante para soporte de las pantallas.                               This page was last edited on 20 March 2021, at 01:13. The Stewart Lee Udall building was designed to house the Department of the Interior and built under President Franklin D. Roosevelt's New Deal program. <img src="http://2.bp.blogspot.com/_Pd2RRu6JYqs/SiaQcB0B3HI/AAAAAAAAAE8/InJEGILvh8g/w1200-h630-p-k-no-nu/angry-mob.jpg", alt="shrek mob torch pitchfork grab angry"></img> When a military installation or Government - related facility(whether or not specifically named) is located partially within more than one city or county boundary, the applicable per diem rate for the entire installation or facility is the higher of the rates which apply to the cities and / or counties, even though part(s) of such activities may be located outside the defined per diem locality. Ickes did not design the building, but many of its features were a result of his influence in the planning, design, and construction stages. 									95%, DISEO Y CONSTRUCCIN DE STANDS  Articles using NRISref without a reference number, Short description is different from Wikidata, Creative Commons Attribution-ShareAlike License 3.0, This page was last edited on 23 June 2022, at 21:58. Although the building takes up the entire block, the address is "1849 C Street, NW" to commemorate the founding of the Department of Interior in 1849. The building has seven stories and a basement. Produccin de chanchos alcanca de cermica y su packaging con la marca impresa como regalera. <img src="https://www.kirknielsen.com/wp-content/uploads/2015/03/Cob-Mud-House-400x284.png", alt="cob mud building"></img> Main Interior Building viewed from the south. The Interior building combines elements of both modern and classical architecture, and illustrates the principles of utility and economy characteristic of the New Deal style. The Interior Museum also has 1,500 items made in the United States insular areas of American Samoa, Guam, the U.S. Virgin Islands, and the Republic of Palau. National WWI Memorial in Washington, D.C. Sewall-Belmont House & Museum - Partial Renovation and Restoration, Smithsonian Institution National Zoological Park Bird House Renewal, Thomas Jefferson Memorial Roof and Portico Restoration, U.S. Capitol Stone and Metal Preservation, North Extension, Washington Monument Visitor Screening Facility and Elevator Modernization, Kennedy (John F.) Center for the Performing Arts - Partial Renovation, New York Avenue Presbyterian Church Facade Restoration, Scottish Rite, House of the Temple - Renovation, 1150 K Street, NW - Luxury Condominium Building, 5333 Connecticut Avenue, NW - Luxury Apartment Building, The Drake - 1355 17th Street, NW - Luxury Apartment Building, The Harper - 1919 14th Street, NW - Luxury Apartment Building, National Airport Facade and Window Repair. As an alternative, Roosevelt recommended that funds be appropriated for a new building specifically for the Department. The Main Interior Building, officially known as the Stewart Lee Udall Department of the Interior Building, located in, headquarters building of the United States Department of the Interior, Department of the Interior (New Interior Building), Stewart Lee Udall Department of Interior Building, Stewart Lee Udall Department of the Interior Building, Udall Department of the Interior Building, United States Department of the Interior Building, Red Cross Men and Women Killed in Service Statue, Association of Oldest Inhabitants Building, American Red Cross History and Education Center. Cada servicio es pensado desde sus inicios con el objetivo de respetar y potenciar la imagen de marca. importance of having the American people understand the work of the Department. Building tours are offered on Tuesdays and Thursdays at 2PM; advance reservations are required. From Wikimedia Commons, the free media repository, Stewart Lee Udall Department of the Interior Building (en); Stewart Lee Udall Department of the Interior Building (es); Stewart Lee Udall Department of the Interior Building (fr); Stewart Lee Udall Department of the Interior Building (de) headquarters building of the United States Department of the Interior (en) New Interior Building, US Department of the Interior Building, U.S. Department of the Interior Building, U S Department of the Interior Building, Udall Department of the Interior Building, DOI Building, Department of the Interior (New Interior Building), Department of the Interior Building, Interior Department Building, Main Interior Building, Stewart Lee Udall Department of Interior Building (en); Main Interior Building (es); Main Interior Building (fr); Main Interior Building (de), headquarters building of the United States Department of the Interior, Exterior of the United States Department of the Interior. He inspected murals painted in the building daily (some were painted in studios and brought to the buildings for installation). 					    y las caractersticas principales de una empresa deben orientarse a travs de nuevos mecanismos de acercamiento con su pblico. The U.S. Department of the Interior Museum was created by Interior Secretary Harold Ickes to help the American taxpayer understand the work of the Department. Building - Partial Renovation, Consumer Financial Protection Bureau Headquarters Renovation, Eisenhower Executive Office Building - Modernization, FDA Building One - Renovation, Restoration and Expansion, Federal Office Building No.  DISEO Y APLICACIN DE IMAGEN INSTITUCIONAL Revestimientos de madera, letras corpreas, pintura de las paredes y techo, artefactos de iluminacin, cartelera backlight interior y exterior, heladeras, sillones revestidos en arpillera estampada con la marca de caf. The following 47 files are in this category, out of 47 total. Diseo grfico, industrial, audiovsual aplicado a las necesidades comunicacionales y funcionales del cliente. Visit www.doi.gov/interiormuseum for more information. The, U.S. National Register of Historic Places, U.S. General Services Administration Building, Main Interior Building Modernization Project, Self-Guided Tour of Public Areas of Main Interior Building, Identified as the Main Interior Building here, Stewart Lee Udall Department of the Interior Building, Native American murals in South Penthouse, Revisiting the Department of the Interior, Bureau of Safety and Environmental Enforcement, Office of Surface Mining Reclamation and Enforcement, Office of the Assistant Secretary for Insular and International Affairs, Central Utah Project Completion Act Office, History of the National Register of Historic Places, List of U.S. National Historic Landmarks by state, National Historic Preservation Act of 1966, List of jails and prisons on the National Register of Historic Places, University and college buildings listed on the National Register of Historic Places, National Register of Historic Places portal, Faceted Application of Subject Terminology, https://en.wikipedia.org/w/index.php?title=Main_Interior_Building&oldid=1094668683. Idea creativa y diseo de campaa publicitaria. Interior Department Building, Washington, D.C. National Register of Historic Places listed place, District of Columbia Inventory of Historic Sites, Library of Congress authority ID: sh86005872, National Library of Israel J9U ID: 987007288073105171, HABS images of Stewart Lee Udall Department of the Interior Building, Stewart Lee Udall Department of the Interior Building murals, Stewart Lee Udall Department of the Interior Building sculpture, Aerial view of Washington, D.C. in which the red-clay rooftops of the Federal Triangle government office buildings are prominent.  Visit: Collection:  Other murals in the building are by Maynard Dixon, Gifford Beal, and William Gropper.  Territories and Possessions are set by the Department of Defense. Buildings of the United States government in Washington, D.C. Public Works Administration buildings in Washington, D.C. Government buildings on the National Register of Historic Places in Washington, D.C. General Services Administration, United States, National Register of Historic Places with known IDs, National Register of Historic Places missing SDC depicts, National Register of Historic Places missing SDC location of creation, Creative Commons Attribution-ShareAlike License, start of manufacturing or construction (1935), end of manufacturing or construction (1936). In 1935, Ickes appointed Carl Russell from the National Park Service museum division to head the museum committee charged with developing and designing the exhibits. To the south is Triangle Park.  Apsis, creada en 2004, cuenta con un equipo de diseadores grficos, industriales, arquitectos, ingenieros, licenciados en letras especializados en publicidad y profesionales independientes provenientes de diferentes reas pero aunados todos en un objetivo comn: la comunicacin exitosa del cliente. En Expo Real Estate 2014, 2015 y 2016, Tina Hyde (inversiones internacionales en bienes races) nos encomend la realizacin integral de su stand. [2], Construction of Main Interior began in April 1935 and was completed in December 1936. headquarters building of the United States Department of the Interior, Stewart Lee Udall Department of the Interior Building, Stewart Lee Udall Department of the Interior Building (Washington, D.C.), Department of the Interior (New Interior Building), Exterior of the United States Department of the Interior.                              [2] Ickes reported in a Cabinet meeting that the Interior Building cost 10 to 15 percent less to operate than the buildings in the Federal Triangle even with air conditioning, and cost less per square foot.                               Produccin y postproduccin de videos institucionales, promocionales y publicitarios. The Interior Museum preserves artifacts and documents related to the history of the Department and the architecture of the 1930s Stewart Lee Udall Department of the Interior Building. [2], Three sites were considered for the Interior Building: One on the National Mall facing Constitution Avenue between 12th and 14th Streets NW, the current site of the National Museum of American History; another on a cluster of small lots on the east, west, and north sides of the old Interior Building; and a third just south of the old Interior building and Rawlins Park in the Foggy Bottom neighborhood. To the west is the Office of Personnel Management headquarters. A curator was assigned to each of the Departments bureaus. Stewart Udall died in March, 2010 at the age of 90. Completed in 1936, the building's construction was closely overseen by Harold Ickes, then Secretary of the Interior. [2], The building design was directed as utility and economy. <img src="http://www.planndesign.com/sites/default/files/styles/400x310/public/2019/09/huge-master-bedroom-with-study-and-dressing-area-interior-detail-cad-file.jpg?itok=ehXPBaUX", alt="dwg planndesign"></img> Three murals in the shop were completed by PWA artists. 3 and 4 Renovations, Robert C. Weaver Federal Building Fire Alarm Replacement, Sidney Yates Building Exterior Restoration, Washington Monument - Stabilization, Preservation and Earthquake Damage Repairs, Arts & Industries Building Revitalization, National Archives - Renovation and Faade Restoration, National Museum of American History Garage Infill - Conversion, National Museum of American History Public Space Renewal Program III, National Museum of American History Roof Repair, National Museum of Natural History Southeast Quad HVAC Renovation, National Museum of Natural History, Dinosaur Hall, HVAC Renovation Halls 2 - 6, National Museum of Natural History, Southside Improvements, National Sporting Art Museum - Renovation and New Addition.  People, Land & Water: This state-of-the-art exhibition introduces audiences to the scope and influence of the U.S. Department of the Interior. <img src="https://www.planndesign.com/sites/default/files/styles/400x310/public/2019/10/multi-family-residential-building-45-x60-autocad-architecture-free-dwg-file-download-option-2-.jpg?itok=Ghgw1Q3e", alt="dwg autocad file residential architecture multi building plan"></img> The Main Interior Building, officially known as the Stewart Lee Udall Department of the Interior Building, located in Washington, D.C., is the headquarters of the United States Department of the Interior. The headquarters building contains more New Deal-era murals than any other government building, featuring such artists as John Steuart Curry, Maynard Dixon, William Gropper, Allan Houser, Velino Herrera, and Millard Sheets, plus a series of photomurals by Ansel Adams. The great affair is to move. The stripped classicism motif rejected the lavish design, ornate decoration, and exorbitant construction costs of earlier federal buildings. There are 2,200 rooms in the building and specially designed spaces such as an auditorium, museum, gymnasium, and library.                             A .gov website belongs to an official government organization in the United States. The Museum opened to the public the next day and was an immediate success with 3,000 to 4,000 people visiting the museum monthly. The program places works of art into administrative office spaces in the Stewart Lee Udall Department of the Interior Building. Presidential & Congressional Commissions, Boards or Small Agencies, Identity, Credentials, and Access Management. Avisos grficos, spot radial, spot televisivo, mailings, grfica vehicular y grfica para la vidriera.  These were contributed by private donors who collected in the Southwest, California, and to a lesser extent the Northwest, and the Plains. 									98%. Murals commissioned by the Federal government are set in strategic positions at the end of each corridor, near the elevator banks, and in key public places. This project consisted of six phases of complete modernization within this 1.29 million square foot historic occupied building. Its reference number is 86002898. The building contains more Public Work Administration artwork than any other government building and includes the work of the second-highest number of PWA artists, more than any except the Franklin Street Post Office Station in Washington.[2]. The construction of the Main Interior Building provided an opportunity for the new Museum and it was given one floor of an entire wing. The End Date of your trip can not occur before the Start Date. To the east is DAR Constitution Hall, the headquarters of the Daughters of the American Revolution, as well as the World Resources Institute and the American Red Cross National Headquarters. ", in honor of his contributions. In 2010, the United States Congress passed legislation designating the Main Interior Building in Washington as the "Stewart Lee Udall Department of the Interior Building. In 1934 Ickes - who as Administrator of Public Works led the Public Works Administration in addition to his position of Secretary - allotted $12.74 million, with the approval of the President, for a new Interior building. Plans for a new headquarters were undertaken by Roosevelt's Secretary of the Interior, Harold L. Ickes. Armado de un sector VIP junto al palenque, ambientacin, mobiliario, cobertura del evento, servicio de catering. The White House and Lafayette Park are in the forefront LCCN2011632544.tif, Aerial view showing the Ellipse in the foreground before the White House. Rates for Alaska, Hawaii, U.S. Nuestra filosofa de trabajo es apostar siempre al compromiso, como un camino ineludible para lograr los objetivos de nuestros clientes. The Building includes offices of the Secretary of the Interior and major bureaus with their employees. His legacy is marked by his commitment to American Indian and Alaska Native communities, his forward-looking stewardship of our Nations natural resources, and his support for the arts and humanities. Unless otherwise specified, the per diem locality is defined as "all locations within, or entirely surrounded by, the corporate limits of the key city, including independent entities located within those boundaries. ";s:7:"keyword";s:36:"mcmaster wellness centre appointment";s:5:"links";s:1764:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=restaurant-near-pinto-art-museum">Restaurant Near Pinto Art Museum</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=black-metal-drumming-techniques">Black Metal Drumming Techniques</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=halloween-lesson-plans-for-high-school">Halloween Lesson Plans For High School</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=bosch-dust-extractor-vs-festool">Bosch Dust Extractor Vs Festool</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=district-wise-per-capita-income-of-assam">District Wise Per Capita Income Of Assam</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=weatherby-healthcare-address">Weatherby Healthcare Address</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=tioga-county-deed-transfers-2021">Tioga County Deed Transfers 2021</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=esse-latin-conjugation">Esse Latin Conjugation</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=ashley-microfiber-couch-and-loveseat">Ashley Microfiber Couch And Loveseat</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=eggshell-stickers-promo-code">Eggshell Stickers Promo Code</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=foxtel-channel-changes-2021">Foxtel Channel Changes 2021</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=is-fever-a-symptom-of-foodborne-illness">Is Fever A Symptom Of Foodborne Illness</a>,
+";s:7:"expired";i:-1;}

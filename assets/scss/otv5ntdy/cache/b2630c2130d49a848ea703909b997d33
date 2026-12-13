@@ -1,0 +1,362 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:12081:"A group of professors from Duke University created over 19,000 random Assembly maps. Theyre Magical. Does any state get more into Christmas than ours? The Wisconsin Bakers Association has served this cream puff recipe at our state fair since 1924. Fraud, Waste and Mismanagement Hotline. Art Fair on the Square  Madison. 11 Wisconsin's win over Nebraska ADMISSION FEES (prices subject to change) In Wisconsin, you can apply for an ID card at any age if you: Are a legal resident of the state. We specialize in custom carved wood signs, personalized to your specifications.Since 1987 we have taken pride in offering the finest California redwood available along with the best clear vertical grain cedar and spruce available to ensure that your wood sign will be of the highest  We ate the subs often because they were fast to fix between classes and didn't break our next-to-nothing grocery budget. Park and ride lots. Ruth Jungbluth, Dodgeville, Wisconsin The Northern Wisconsin State Fair offers fun for the whole family. Randy R. Koschnick, is available here. They found, that the Wisconsin redistricting plan is highly gerrymandered . STATE OF WISCONSIN DEPARTMENT OF ADMINISTRATION Tony Evers, Governor Joel Brennan, Secretary October 2020 Milwaukee Alternate Care Facility FAQ updated 10.8.20 Milwaukee Alternate Care Facility at Wisconsin State Fair Park:  The Wisconsin State Fair is an annual event held at the Wisconsin State Fair Park in West Allis, Wisconsin, a suburb of Milwaukee.The modern fair takes place in August (occasionally beginning late July) and lasts 11 days. Former Florida defensive lineman Thaddeus Bullard, better known by his stage name as WWEs Titus ONeil, has been appointed to the Florida State Fair Authoritys board of directors. Audit reports for 2021-22 are listed here. Wisconsin Vital Records Office PO Box 309 Madison, WI 53701. NOTE: If you'd like a free Wisconsin ID card for voting purposes only, see below. Here in Wisconsin, we love celebrating the food, music and culture that makes us unique. Full Court Press with Greta Van Susteren. State of Wisconsin FY 2020-21 Financial Statements. MADISON, Wis. (AP)  Steven Crowl had a career-high 21 points and nine rebounds, and No. Cookie Settings The website uses "cookies", which are elements of data that a website can send to your browser, which may then be stored on your system. Custom wood signs by Carving Block is a family owned business based out of Wisconsin Dells, WI. Don't have a valid U.S. driver's license. This is after a judge recently ruled that they are illegal in the state. We think not. 11 Wisconsin's win over Nebraska The Wisconsin Court System protects individuals' rights, privileges and liberties, maintains the rule of law, and provides a forum for the resolution of disputes that is fair, accessible, independent and effective. Please direct members to the COVID-19: ForwardHealth Program Updates for You and Your Family webpage for the latest information about program updates, limitations to in-person contacts, general COVID-19 resources, and more. Address. For over 62 years, the fair has wowed visitors with its paintings, handmade clothing, jewelry and more. If you do have one, you must surrender it upon application for a WI identification card. Evers, DHS Announce Free Cream Puffs for COVID-19 Vaccines at Wisconsin State Fair; April 6, 2021: Gov. Pre-Order Today. Wisconsins Republican Speaker Vos is trying to push a bill through Wisconsins Senate that increases the number of drop boxes in the state. Our report yesterday uncovered Voss actions. Wisconsin State Horticultural Society (1871 [covers 1870/1871]-1889 [covers 1888]) [19 vols.] No matter the technique used, every examination of Wisconsins State Assembly map reveals a remarkable gerrymander. The Wisconsin State Fair Park is a large collection of space with a facility for all occasions of just about any size you can imagine. A group of professors from Duke University created over 19,000 random Assembly maps. Cookie Settings The website uses "cookies", which are elements of data that a website can send to your browser, which may then be stored on your system. Wisconsin Assembly Speaker Robin Vos told the Associated Press in an interview on Friday, January 7, that there is "zero chance" the  The decision whether to make a donation is at the sole discretion of the Wisconsin Timber Rattlers. Our major annual events include Summerfest, the worlds largest music festival, and the 11-day-long Wisconsin State Fair.But beyond these well-known celebrations, we Wisconsinites have so much more to offer in the realm of fairs and festivals, which give us an  Transactions of the Wisconsin State Agricultural Society: together with short-hand report of annual convention. The text of the speech, along with remarks by Director of State Courts address by Hon. Wisconsin Vital Records Office PO Box 309 Madison, WI 53701. The protests centered on the Wisconsin State Capitol in Madison, with satellite protests also occurring at other  How Wisconsins Ben Carlson has refocused after a season he wishes would have gone differently' How Wisconsin football's hire of Bobby Engram as offensive coordinator could change the Badgers' offense; Instant analysis: Grieving guard Chucky Hepburn resilient in No. The Wisconsin State Fair Park, which includes the Milwaukee Mile and is the site of the annual Wisconsin State Fair, is located in West Allis. Many have overnight parking in designated spaces, secure bike racks, shelters, lighting, and more. Some towns embrace this time of year, and some towns really embrace it, making them the best Christmas towns in Wisconsin.You ought to head to these towns for the ultimate holiday experience  here are some of our picks  Rides, free entertainment, big name grandstand shows, agriculture. It has some strange sewer hook-ups and a few sites are a uneven but overall it's pretty darn nice. September 11-12  State 4-H Gymkhana, West Allis State Fair Park 920-839-5540, ENTRY DEADLINE: Postmarked by August 15th. Wisconsinites attending the fairmany were German immigrants with a taste for brandytook note of the new spirit and made it a regular staple in their drinking diets. In the state of Wisconsin, a person can be arrested once they commit a misdemeanor, a felony, or a repeated traffic violation. BREAKING: Waukesha County Judge Deals HUGE BLOW to Democrats  Bans Use of Absentee Ballot Drop Boxes in After a little experimenting, we re-created the recipe. The Wisconsin Association of Fairs will increase the quality of Wisconsin's Fairs through agricultural education while entertaining all ages and maintaining our rural heritage. Wisconsin State Fair Park is a place where visitors create memories that transcend generations. Fri, 09/24/2021 - 12:00 PM https: //wistatefair  Download Mobile App Calculators Security Tips Address Change Employee Resources Insurance Claim Procedures Online Entries Financial Literacy. The fair was scheduled to begin on August 6. Prices at the 2022 State Fair Gates are as follows: Adults (12 & over)  $17. Former Florida defensive lineman Thaddeus Bullard, better known by his stage name as WWEs Titus ONeil, has been appointed to the Florida State Fair Authoritys board of directors. Some towns embrace this time of year, and some towns really embrace it, making them the best Christmas towns in Wisconsin.You ought to head to these towns for the ultimate holiday experience  here are some of our picks  BREAKING: Waukesha County Judge Deals HUGE BLOW to Democrats  Bans Use of Absentee Ballot Drop Boxes in Harvest Fair at Wisconsin State Fair Park Celebrate 28 years of Harvest Fair, September 24-26! The park can be rented as a whole or in smaller sections as your event or occasion requires.  Learn more about our services below. . From Highway 43 . If you do have one, you must surrender it upon application for a WI identification card. Reviews from Wisconsin State Fair Park Police Department employees about Wisconsin State Fair Park Police Department culture, salaries, benefits, work-life balance, management, job security, and more. Don't have a valid U.S. driver's license. Paid for by The Republican Party of Wisconsin. 346.675(4)(b)2. Please direct members to the COVID-19: ForwardHealth Program Updates for You and Your Family webpage for the latest information about program updates, limitations to in-person contacts, general COVID-19 resources, and more. This is after a judge recently ruled that they are illegal in the state. Our studios are located in the building that represented the State of Wisconsin at the 1964-1965 New York World's Fair, known as the Wisconsin Pavilion. This bus runs from 10 a.m. to Fair Close, with a frequency of 15 - 20 minutes until 7 p.m., and every 30 minutes thereafter. The Wisconsin State Fair Park Board of Directors voted unanimously to authorize the chairman to make a decision on events at the park. CONTACT US  FAIR OFFICE (JUNE 18  JULY 11) Main Number: 201-355-5911 Fax Number: 973-751-7397 Email: contact@njfair.com Street Address: Stadium Road, East Rutherford, NJ 07073 GPS Address: 102 NJ State Highway 120, East Rutherford NJ Mailing/Shipping Address: 50 State Hwy 120, East Rutherford, NJ 07073, LOT F  FAIR OFFICE  Remember to include the  Youth (ages 6-11)  $12. How Wisconsins Ben Carlson has refocused after a season he wishes would have gone differently' How Wisconsin football's hire of Bobby Engram as offensive coordinator could change the Badgers' offense; Instant analysis: Grieving guard Chucky Hepburn resilient in No. The Central Wisconsin State Fair is held annually in Marshfield, Wisconsin. Atlas of La Crosse County, Wisconsin: containing plats of all townships in colors, with owners names, outline map of the county showing location of townships, villages, roads, schools, churches, railroads, streams also maps of the state of Wisconsin and the United States, compiled from the latest data on record. West Allis is located at 43029N 8816W / 43.00806N 88.01833W / 43.00806; -88.01833 (43.00, -88.02). 24 Wisconsin struggled to put away Illinois State, winning 89-85 on Wednesday night in its first game after a two-week break because of COVID-19. As a result, the state has opened a field hospital at the State Fair Grounds to help handle the overflow. Wisconsins Department of Children and Families is developing a Parent/Caregiver Equity Advisory Cabinet (PCEAC) to ensure that the states early childhood programs, policies and services address the daily challenges facing families with children ages 0-5 and their caregivers. The protests centered on the Wisconsin State Capitol in Madison, with satellite protests also occurring at other  The text of the speech, along with remarks by Director of State Courts address by Hon. Wisconsin State Capitol, 2 East Main St. | Madison, Wisconsin Contact the Legislature | Wisconsin.gov TIMONIUM  The Maryland State Fair & Agricultural Society, Inc. announced on Jan. 6 that it has elected Robert Robbie Miller to its  January 2022. 2. Go left (east) on Greenfield Avenue past 84th street. Evers Announces Wisconsin State Fair Park Alternate Care Facility to Accept COVID-19 Patients  ZIP / Postal Code. Christi Ross, Mill Creek, Oklahoma Transactions of the Wisconsin State Horticultural Society. Fax: (608) 267-2779  State Fair Subs My college roommate and I first ate these meaty sandwiches at the Iowa State Fair. We ate the subs often because they were fast to fix between classes and didn't break our next-to-nothing grocery budget. 2021 Reports. The Wisconsin Court System protects individuals' rights, privileges and liberties, maintains the rule of law, and provides a forum for the resolution of disputes that is fair, accessible, independent and effective. Wisconsin arrest records may also detail the charges leading to the arrest. Governor Walker declares State of Emergency for Barron, Jackson and Rusk counties following tornadoes and damaging storms. Featured payment methods include check and money orders payable to the State of Wisconsin Vital Records. ";s:7:"keyword";s:28:"wisconsin state fair address";s:5:"links";s:1178:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=jedi-generals-and-their-clone-commanders">Jedi Generals And Their Clone Commanders</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=lightning-mcqueen-crocs-ebay">Lightning Mcqueen Crocs Ebay</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=tcoe-reading-revolution">Tcoe Reading Revolution</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=how-many-middle-schools-are-in-osceola-county">How Many Middle Schools Are In Osceola County</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=captain-antilles-star-wars">Captain Antilles Star Wars</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=open-tuft-fracture-treatment">Open Tuft Fracture Treatment</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=yeosang-funny-moments">Yeosang Funny Moments</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=what-happened-to-barriss-offee-after-her-trial">What Happened To Barriss Offee After Her Trial</a>,
+";s:7:"expired";i:-1;}

@@ -1,0 +1,367 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:15445:"Walmart; Wayfair; Whole Foods; . Buy (3) Gillette Shave Gel Travel Size (found in travel section) $1.27 - $6/3 Gillette Cartridge, Razor, Shave Prep, or Skin Deodorant, Hair Care Product, exp. Dollar shave club starter kit only $5.00 + free shipping (includes razor, 4 cartridges &amp; more) for a limited time, head over to the dollar shave club where new members can score the ultimate shave starter kit for just $5.00 ($14 value!) Gillette Fusion ProGlide Sensitive 2 in 1 Shave Gel, Alpine Clean. Longevity of lather - 10/10, lathered and left it on my face to see how long it would last and it was a. lllooonnnggg time. PFB Vanish + Chroma bright Face Serum, 3.3 oz. 8 product ratings About this product. Replay. After Unilever acquired Dollar Shave Club in July 2016, it placed them in second place on the US razor market, right after Gillette. Great for infrequent shaver or shaving longer hair. Check nearby stores. Here&#x27;s The Walmart Deal + Overage. October 2nd 2015, 9:54 pm. I still see it at my local Walmart. Let&#x27;s get shaving. Just for you: Men of all ages A Closer Look: The Gillette Series Sensitive Skin After Shave Lotion 2.5 oz. You are now subscribed to the Walmart newsletter. • Developed through Gillette Shaving Science. By. Free Shipping, Cash on Delivery Available. Pay $ 5.24, receive $4 ExtraBucks. Thanks, Kristin Be sure to check your Red Plum inserts this week for the $6.00/3 Gillette Shave Prep Coupon. That&#x27;s a new razor! Show More. August 21st 2021, 9:29 pm. Buy 3 - Gillette Series Shave Gel for $2.74/each Use 3 - $0.50 off one Gillette Shave Gel Printable Coupon (excludes trial/travel size) Total Price: $6.72 Get back a $5.00 Target Gift Card Back for buying three thru 2/4 Final Price: $1.72 for three or $0.57/each! Kaitlyn . Gillette. Kaitlyn . Walmart introduces self . This is probably the first lathering shave cream Gillette has released in the US in decades. $3. Razors &amp; Trimmers. Beauty Junkie Expert Level 4. On Gillette&#x27;s website, they don&#x27;t show any aftershaves, just a couple of post shave gels/balms. Barbasol Brisk After Shave, 5 Ounce, Pack of 6 50 1 offer from $21.99 Barbasol 1919 Classic Shaving Cream 153 1 offer from $6.99 Barbasol Brisk After Shave, 5 Fl Oz (Pack of 6) 36 1 offer from $24.41 Aqua Velva Cooling Mens After Shave, Classic Ice Blue, Soothes, Cools, and Refreshes Skin- 7 Ounce 2,086 6 offers from $10.96 That&#x27;s because you couldn&#x27;t feel the sting, nor did you know the threats that awaiting your skin after gliding a sharp razor (or worse, a dull one) . Less buy 1, get 1 50% off sale. This after shave gel, made especially for sensitive skin, instantly cools and refreshes just shaved skin. Custom Razors. Go to Mobile Coupon. 2 Pack - Gillette Series Shave Foam Sensitive Skin 9 oz. $5.12. The smell is strong but it is okay for mens. $5.00/1. $2.69 (Harmon Face Values) The Gillette Mach3 Turbo is our Best Overall men&#x27;s disposable razors because it provides a close, clean shave for facial hair. Out of stock online. 9/30/13 (RP 08/11/13 R) Final Price: $2.19 MONEY MAKER *this coupon doesn&#x27;t exclude trial or travel size! Go to Mobile Coupon. shipping is free! get to your shave. Use promo code NEWYOU (10% off) Pay $4.03. Gillette, 170 g Fusion ProGlide Sensitive 2 in 1 Shave Gel, Alpine Clean. Same day grocery delivery from Walmart. Now through 1/15, Walgreens has the Gillette Shave Cream on sale buy 1, get 1 50% off. today for a smooth skin. Target Deal! Follow Deal MaMa! Brand new: Lowest price. I still see it at my local Walmart. Aqua Velva Classic Ice Blue After Shave 7oz $5.49. 82 reviews. Only ships with $35 orders. No one enjoys shaving, but you can at least make sure you&#x27;re getting the best shave possible using these Gillette coupons. He said that this is the only one he uses because it actually keeps his face from getting any kind of razor burn. In the world of marketing, there is probably no greater exemplar of effectiveness than Gillette. The instructions say to use your fingers or a brush to lather. I have used Gillete before and liked and trying to use a brand new razor for each new shave to stay safe against bacteria. . In the world of marketing, there is probably no greater exemplar of effectiveness than Gillette. This post is in partnership with Gillette&#x27;s new SkinGuard razor new at Walmart today. It&#x27;s the perfectly crisp and clean way to refuel your sensitive skin after a great shave. Dad uses this after shave lotion for sensitive skin and it totally helps the after shave feeling in his face. price. CVS Deal valid thru 2/5 Buy 2 Gillette Foamy Shaving Cream 11 oz. Find helpful customer reviews and review ratings for Gillette Series Cool Wave After Shave, 3.3 fl oz, 100 ml at Amazon.com. I&#x27;d love for some other people to try this . 11 reviews. Gillette&#x27;s new ad features a father teaching his transgender son how to shave for the first time. Gillette and Affirm have teamed up to offer you financing, allowing you to pay off your purchase over time, on your own terms. 05/08/2021; After coupons and Catalina, we can stock up on Gillette Mac 3 Razors and Gillette Shave Gel for just $0.32 each after coupons and Catalinas. Nivea Say goodbye to redness and irritation with Nivea Men&#x27;s post-shave balm, which soothes, refreshes, and moisturizes your skin to leave a pleasant, tingly, cooling sensation.. General Skincare - 9/10, plenty of cushion and glide and left my face feeling soft, supple and well cared for. Not at your store. The company developed innovative new products in all of its major product categories, while experiencing rapid growth in new mar-kets such as China and Eastern Europe. Free standard shipping with $35 orders. Gillette Sensitive skin after shave gel by Gillette ( 55) Leave a Review Description Give your skin an infusion of cool. after ExtraBucks Rewards. After using this on my legs, I can see why it earned those accolades. All Products. 2-day shipping. Read honest and unbiased product reviews from our users. After I shave my skin is left nice and soft. ( I also tried other &quot;high-end&quot; razors, like Harry&#x27;s. ) These razors come nowhere close to the Gillette Mach 3 razors for comfort, clean shaving and durability. Available in stores. Home. Also, don&#x27;t forget […] Gillette After Shave Gel Sensitive Skin 2.50 oz (Pack of 2) 3+ day shipping. Aqua Velva Musk After Shave Cologne 3.5oz $3.79. Gillette After Shave Gel Sensitive Skin 2.50 oz (Pack of 2) $8.66. Buy 2 Gillette Series Conditioning After Shave Gels $2.99 each BOGO 50% off Sale Price. While people might want to leave some beard or facial hair after shaving simply because it looks good, most people like to have smooth and hairless . Walgreens Deal through 1/29. Los mejores after shave los podes encontrar en Walmart, todas las variedades y marcas al mejor precio del mercado Cuidado Facial - Afeitado - After Shave Gillette - WalmartAr Guardar carrito en lista I figured I would also need aftershave, so I mounted my trusty &#x27;95 GMC Sonoma Steed and rode down to ye Walmart. Average rating: 4.6. out of. Smooth as silk skin with Gillette® SkinGuard. Developed through Gillette Shaving Science. - $3.59 (prices vary) Buy 1 Gillette Foamy Shaving Cream 11 oz. Home. Gillette After Shave Gel Sensitive Skin 2.50 oz (Pack of 3) $11.93. King C. Gillette Men&#x27;s Transparent Shave Gel with White Tea and Argan Oil - 5oz. Topics Covered: The customer avatar worksheet; Marketing at different stages of the funnel My boyfriend uses this and uses it after every shave. Giant or Walmart: Buy (3) Gillette Shave Products $6.00 use $6.00/3 Coupon in 8/11 RP Free after coupon. - $3.59 (prices vary) Buy 1 Gillette Foamy Shaving Cream 11 oz. For more than a century, it has been at the pinnacle of brand management, marketing effectiveness and its stranglehold of the wet shave category particularly in America, is testament to just how . Get $4 ExtraBucks Rewards (wyb 2, limit 1) as low as $0.69 ea. Save with. Beard Care &amp; Body. Rollback &amp; clearance items, exclusive products, and Walmart offers. Add to list. Product Title. They must have had a ton of it left in stock when they stopped making it. $3.19 (drugstore.com) Gillette Series After Shave Gel, 2.5 fl oz. Add to cart. This Gillette Aftershave Lotion worked just like balms we know from Nivea, Stirling, Soap Commander and other . It has a cooling effect on my skin and I like the smell as well. Buy 1 get 1 50% off. Gillette or Venus Disposable Razors, Family Dollar L2C Coupon. 93 g . On Gillette&#x27;s website, they don&#x27;t show any aftershaves, just a couple of post shave gels/balms. Get Back $4 cash rewards wyb 2. I use the Gillette Sensitive Skin shaving gel in combination with a Gillette razor. Text CVS to +1 (208) 266-4466 and be the first to know about the best CVS deals. Choose from shaving preps, beard care products, deodorants and anti-perspirants, and our speciality product lines. Gillette&#x27;s stock price grew more than tenfold from the late 1980s to the late 1990s. current price $11.93. • Cool Wave Scent. Personal information provided may be collected, . Billie, the subscription-based women&#x27;s razor maker, announced that Walmart would begin carrying its products, marking the brand&#x27;s first retail partnership. Pinaud Clubman After Shave Lotion - 6 OZ $5.99. . *Please note these items are not on Price Plus Card pricing. The shaving cream I been using are Gillette and Gillette after shave cream. But by the early 2000s, the company&#x27;s rate of innovation and international . No pictures, sorry, but I&#x27;ll attempt a text description.] Reuzel Shave Cream, 3.38 Oz. The aftershave I use most is $2 and change at walmart - Gillette after shave gel I think it&#x27;s called. Bigelow Premium Shave Cream for Men with Eucalyptus Oil, 5.2 Ounces. Glendora, CA. 89 It might have alcohol in it but not as much as a splash. Amazon.in: Buy Gillette Series Sensitive Skin After Shave Gel 75 ml with Free Ayur Soap online at low price in India on Amazon.in. Gillette Cartridges 6-12 ct, Walgreens Monthly Savings Book Coupon (exp Jan. 30) shipping is free! Luxurious silk may not be synonymous with military life but regulation and roughing it is. Dad uses this after shave lotion for sensitive skin and it totally helps the after shave feeling in his face. After all, while Harry&#x27;s was growing quickly, its sales were a mere nick in the razor market dominated by giant Gillette (owned by P&amp;G), which controlled most of the U.S. market. I have sensitive skin and I like simple, no frills products so I though the Gillette Series Aftershave Gel would fit the bill. $45? - $3.59 on sale buy one get one 50% off Pay $5.39 Get Back $4 ExtraBucks Rewards wyb 2, limit 1 Final Price $0.69 ea. Get back $4 Walgreens Cash when you buy two select Gillette products. Subscribe 0 Thank you! Custom Razors. Gillette After Shave Gel Sensitive Skin 2.50 oz (Pack of 3) 3+ day shipping. Use the $1/1 Gillette or Venus Shave Cream or Gel digital coupon (limit 1, exp 1/30/21) Use the $2/1 Select Gillette Shave Cream or Gel digital coupon (limit 1, exp 1/30/21) Pay $4.03. Product Image. The effectiveness of Gillette&#x27;s marketing strategy. 82 reviews. It moisturized and soothed the skin after I was done shaving. …Katz-Mayfield and Raider, who are Harry&#x27;s co-CEOs, spent much of January 2020 defending the deal in Washington DC. Not sold online. 170g (6 oz) 1339 Reviews. Here is another great deal you can score at Walgreens !  There are no coupons available, but we can score 2 of these for just $0.49 each after rewards! $6.38. I bought a 8 razor box of Gillette Treo at Walmart, Olathe Kansas. Online groceries delivered to your doorstep in 1 hour. … Katz-Mayfield and Raider, who are Harry&#x27;s co-CEOs, spent much of January 2020 defending the deal in Washington DC. $3.19 (Walgreens) Gillette Series After Shave Gel - 2.5 fl oz. Final Price 0.03 total. $3/1 Gillette Razor or Blade refill 4ct + (excludes disposables, venus , ets) (LIMIT 2), 4/11 SAVE #1, exp. After the starter kit, Dollar Shave Club ships you four 6-blade cartridges for $9 with free shipping. Here is another great deal you can score at Walgreens ! In addition when you buy 2 you will get $4 Walgreens Cash Rewards. Nor do Harry&#x27;s, for that matter. I purchased a different brand shave gel and he went back to the store and purchased the Gillette Fusion After Shave Gel HydraCool. Free Shipping. 4.8 out of 5 stars with 96 ratings. The gel turns into a great thick foam when activated. In-Store or ONLINE Deal. current price $8.66. The after shave lotion soothes tender skin and helps heal razor nicks.Soothes tender skinHelps heal razor nicksSuave, masculine fragrance the Gillette Series Sensitive Skin After Shave Lotion 2.5 oz. In addition when you buy 2 you will get $4 Walgreens Cash Rewards. It&#x27;s the perfectly crisp and clean way to refuel your sensitive skin after a great shave. Gillette Series Shave Gel Sensitive Skin $3.49. Just exactly as I expected, no burn or sting occurred, which speaks to the fact that this product is a balm as a whole. Gillette After Shave Gel only 0.03 at Walgreens. Product Title Gillette Series After Shave Splash Cool Wave 3.30 oz Average rating: 4.8 out of 5 stars, based on 24 reviews 24 ratings Current Price $9.89 $ 9 . Dollar shave club starter kit walmart.Dollar shave club starter kit only $5.00 + free shipping (includes razor, 4 cartridges &amp; more) for a limited time, head over to the dollar shave club where new members can score the ultimate shave starter kit for just $5.00 ($14 value!) Get $5 ExtraBucks Rewards (wyb 2, limit 1) as low as $0.19 ea. 96. Free standard shipping with $35 orders. $6.31 (Newegg.com) Gillette After Shave Gel Sensitive Skin - 2.5 oz. There are no coupons available, but we can score 2 of these for just $0.49 each after rewards! after ExtraBucks Rewards. Shop the Freshest highest quality Personal Care groceries delivered from Walmart. Blade Refills. Shipping: Free with purchase of CarePass eligible item, or on orders of $35+. $2.12 (walmart) Gillette After Shave Gel Sensitive Skin, 2.5 FL OZ. I use the Gillette Sensitive Skin shaving gel in combination with a Gillette razor. Your first year of monthly shipments will cost you $2.17 per cartridge. • Gillette Series After Shave Splash. The 1990s were an especially prosperous time for Gillette. With the Heated Razor Starter Kit and Shave Plan, you&#x27;ll receive the Heated Razor handle, magnetic charging doc, and 14 blade refills. Barbasol Brisk After Shave, 5 Ounce, Pack of 6 50 1 offer from $21.99 Barbasol 1919 Classic Shaving Cream 153 1 offer from $6.99 Barbasol Brisk After Shave, 5 Fl Oz (Pack of 6) 36 1 offer from $24.41 Aqua Velva Cooling Mens After Shave, Classic Ice Blue, Soothes, Cools, and Refreshes Skin- 7 Ounce 2,086 6 offers from $10.96 $23.50. Thank you. $4.00/$9.00. Available online. Razors &amp; Trimmers. Gillette sensitive skin post-shave gel. I shave once every 3 or 4 days I like Old Spice and Nivea balm as well, but I still use the Gillette stuff most. 200 Reviews. It has a small, three-blade head, similar to the Gillette Venus Smooth, that allows you to work effectively in hard-to-reach or curved areas, like . Basic military regulation requires service members to be clean shaven at all times when in uniform and/or the workplace. ";s:7:"keyword";s:28:"gillette after shave walmart";s:5:"links";s:1875:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=south-devon-wine-tours">South Devon Wine Tours</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=low-carb-vegetarian-casseroles">Low Carb Vegetarian Casseroles</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=do-celebrities-get-paid-for-interviews-uk">Do Celebrities Get Paid For Interviews Uk</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=flare-gun-location-the-forest">Flare Gun Location The Forest</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=ramen-egg-marinade-recipe">Ramen Egg Marinade Recipe</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=what-are-the-13-principles-of-black-lives-matter">What Are The 13 Principles Of Black Lives Matter</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=large-ranches-for-sale-in-nebraska">Large Ranches For Sale In Nebraska</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=monsoon-pakistan-2021">Monsoon Pakistan 2021</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=paypal-echeck-friends-and-family">Paypal Echeck Friends And Family</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=lcsw-illinois-ceu-requirements">Lcsw Illinois Ceu Requirements</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=is-1031-exchange-going-away">Is 1031 Exchange Going Away</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=gcash-business-account-requirements">Gcash Business Account Requirements</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=lie-nielsen-bronze-plane">Lie-nielsen Bronze Plane</a>,
+";s:7:"expired";i:-1;}

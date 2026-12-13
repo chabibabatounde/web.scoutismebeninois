@@ -1,0 +1,366 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:16281:" 1. Games. Read a Halloween Chapter Book. Art Make a tiny witch doll and a pumpkin. favorite scary movie) over Zoom or Goggle Hangout; then each student privately messages the teacher their answer. Halloween Lesson Plans Sweeter than Candy Corn. Reading is one of the easiest subjects to add to Halloween lesson plans. Halloween lesson plans let me add a little education to an otherwise fun day. Halloween and Halloween themed lesson plans can help you teach everything from creative writing to physics - those pumpkin drops are great fun and an excellent way to teach about gravity and momentum! Halloween Lesson Plans Sweeter than Candy Corn. End with some fun Halloween activities End the class with some fun Halloween games and actives - choose from the list below: I Went Into a Haunted House: sit in a circle. This lesson plan presents many fundraising ideas. You&#x27;ll find below engaging content that is suitable for in-person or distance learning and spans grade levels and multiple subject areas. 5 Halloween English Lessons to Spook Your Students Silly. Fright-night Stories. Several involve apples or pumpkins, which you can always incorporate into your lesson plans around Thanksgiving. Science Buddies has science and engineering projects, activities, and lessons that tie in with Halloween and can make for great classroom, home, or independent science, technology, engineering, and math (STEM) learning opportunities. Carefully pour the mixture into the hole and watch how the pumpkin starts to foam. by. elementary computer lab lessonsmalco theaters memphis. Halloween ELA Activities for Middle School and High School. Black Cats - In this lesson, students will choose whether . Included: A detailed plan for a Read-a-Thon for UNICEF, plus ten more ideas and links to many others. Classes with Computers Make iron-on graphics for T-shirts. Halloween P.E. Halloween Activities for Teenagers. Not only did I embrace Halloween, I dove in head first dressing up as a detective and transforming my classroom into a crime scene from Edgar Allan Poe&#x27;s . Included: A detailed plan for a Read-a-Thon for UNICEF, plus ten more ideas and links to many others. There is a grievance procedure for processin Create computer lesson plans for k-2. Replace your typical school Halloween party with a valuable service-learning project. The lesson includes two activities, a vocabulary section, and a creative writing assignment. Through my many moons as a middle school teacher, teaching 6th, 7th and 8th grade, I find that students really appreciate this nod to their childhood. Several involve apples or pumpkins, which you can always incorporate into your lesson plans around Thanksgiving. Nonfiction Close Reading - History of Halloween. Maybe we will invite a few friends and turn it into a poetry party. Watch a Halloween video. Have your students paint a pumpkin. If your school doesn&#x27;t celebrate Halloween, don&#x27;t worry - many of these activities work well in class apart from that holiday. Elementary Computer Lab; I&#x27;m looking for. Bones and Biology 1. 2. Halloween Lesson Plans for Middle School Language Arts Halloween Lesson Plans. There are so many amazing short stories that have elements of suspense and intrigue. 20 Oct. Fall-themed worksheets, spooky season lesson plans, or Halloween ELA activities, whatever you call your October lessons, you can make them both festive and educational for middle school and high school students! 1. Spend some time talking about narrative leads. Halloween is a perfect time to read a story such as Dracula or Frankenstein. From spooks and spiders to ghosts and goblins, which Halloween lesson plan will frighten your students into learning? These activities can spark ideas to help you create lessons celebrating Halloween spanning all areas of learning across the curriculum. Here&#x27;s how it works: the teacher asks students a Halloween-themed question (e.g. Get some math. Pumpkins are the ultimate October icons -- the fruit of the month, if you will. Mix one tablespoon of dry yeast and three tablespoons of warm water for about one minute. History of Halloween Lesson Plan. This lesson plan presents many fundraising ideas. This Halloween, use Share My Lesson&#x27;s free preK-12 activities and resources to have fun teaching new concepts. Nonfiction Close Reading - History of Halloween This fall, get your students in the holiday spirit with this nonfiction close reading focused on a National Public radio article titled &quot;Halloween for Adults: A Scary History.&quot;. Each mobile has a model of a bat and several bat facts listed on it. Create a Character Sketch Spiders may be creepy crawlies, but they are also master engineers. With limited availability and spaces filling up fast, we recommend booking early to avoid disappointment. Confession: in the past, I&#x27;ve skipped right over Halloween and continued class as usual. . I am a bit sad that our fun days of trick or treating as a family are over. She has master&#x27;s degrees in applied, clinical and community . We&#x27;ve found a whole selection of terrific educational Halloween videos. And, of course, all of the coloring pages, Halloween worksheets, cross-curricular resources, Halloween activities, and Halloween costume ideas and patterns . Candy Corn Tower Challenge students to build the tallest tower using toothpicks and candy corn marshmallows. (Yes! History of Halloween Lesson Plan. PDF. A great story has all the right elements: spooky characters, unknown shadows or noises, and a . Confession: in the past, I&#x27;ve skipped right over Halloween and continued class as usual. The spooky season is here! The Literary Maven. Students will find the slope of line segments to create a Halloween picture. Not only did I embrace Halloween, I dove in head first dressing up as a detective and transforming my classroom into a crime scene from Edgar Allan Poe&#x27;s . Spider webs. Halloween also comes with a rich history and an opportunity to teach about different cultures. I don&#x27;t think this is a bad thing in secondary ELA. Read Suspenseful Fiction. Replace your typical school Halloween party with a valuable service-learning project. This guide for activities, games, songs and crafts will provide you with the &quot;bewitching&quot; teaching tools to achieve academic success in many areas of focus including poetry, literature, graphing, shapes and even encourages an appreciation for culture. The Literary Maven. However, a few years ago, I decided to embrace the Halloween excitement, and I&#x27;ll never look back. A lesson in which you tell your students a few scary stories as they listen in the dark will work their listening, discussion, prediction, writing and reading skills. When it comes to Halloween, elementary students are the ones who have the parades and parties, but what about high school students? It can be super simple to incorporate Halloween through clipart, little trinkets, and themes to activities, but it can definitely pay off with students who are having fun while doing math. Student A says &quot;I went into the haunted house and saw a witch&quot;. You can adapt them to the needs of your students, making . 40 Frightfully Fun Halloween Activities, Crafts, and Games For the Classroom 1. Spider webs. Here are a few of my favorite fall and Halloween ELA activities that are fun enough to spice up your spooky season and academic enough to where you wouldn&#x27;t be aghast if administration walked during the lesson. We&#x27;ve found a whole selection of terrific educational Halloween videos. Beyond Columbus: Teaching the Lessons of 1492 Links to lesson plans and web sites for teaching about Columbus across the grades. 1. 5 Halloween English Lessons to Spook Your Students Silly. Insert a little biology lesson about the skeletal system when you work on these . Watch a Halloween video. Dana teaches social sciences at the college level and English and psychology at the high school level. Then explain to your students that they will have 1-3 minutes (your call) to make as many English words as they can using only the letters that make up the word &quot;Halloween.&quot; Start the timer and let students rack their brains for as many words as they can come up with. The Halloween demon art resource below is a great way to teach your students how to use different media. With a bit of trick-or-treat-inspired thinking, teachers can plan fun Halloween-themed activities for science class! This is a great way to give kids hands-on practice measuring. Read Spooky . Create a Monster: Jack-o-lantern Students follow the directions to create their own jack-o-lantern. Educators, parents and students are sure to find this collection of science, math and English language arts lessons spellbinding! From spooks and spiders to ghosts and goblins, which Halloween lesson plan will frighten your students into learning? Halloween ELA Activities for Middle School and High School 20 Oct Fall-themed worksheets, spooky season lesson plans, or Halloween ELA activities, whatever you call your October lessons, you can make them both festive and educational for middle school and high school students! The top box is a straight forward copy and the box below requires the students to create a mirror image. I recommend this one for high school students because of the mature topic. Fright-night Stories. However, a few years ago, I decided to embrace the Halloween excitement, and I&#x27;ll never look back. Let&#x27;s Celebrate Diwali A lesson plan for grades 1-2 on this festival observed by many Hindus in late October or early November. However, the suspenseful mood and chilling nature of the topic make it the perfect fit for Halloween. Dana teaches social sciences at the college level and English and psychology at the high school level. Spiders may be creepy crawlies, but they are also master engineers. A lesson in which you tell your students a few scary stories as they listen in the dark will work their listening, discussion, prediction, writing and reading skills. Halloween also comes with a rich history and an opportunity to teach about different cultures. $3.00. I don&#x27;t think this is a bad thing in secondary ELA. 29. Play Halloween Math Games (K-5) There are countless Halloween math games to help students practice their addition, subtraction, multiplication, and division. This Halloween, use Share My Lesson&#x27;s free preK-12 activities and resources to have fun teaching new concepts. The one I like to use with high school students is about body farms, so it can really be used at any time of year. Bat Mobiles - In this lesson, students create Model Magic bat mobiles. These powerpoint lesson plans are set up in the same style as the popular game show Who Wants to Be a Millionaire.Your students will love playing this fun Halloween activity while they are reviewing homophones! . A high school lesson plan. Options include: Halloween picture books Halloween chapter books Salem Witch Trial books A Halloween tea with poetry is always fun too. There are enough ideas here for the entire month of October! A great story has all the right elements: spooky characters, unknown shadows or noises, and a . games give students the chance to compete, cooperate, be physically active, and enjoy class. PDF. 12.00noon (Early Years) 12.15pm (Years 1 - 4) The Pointer School,19 Str Bones and Biology 1. But, I think this is the year that my oldest will officially stop trick or treating. Halloween Halloween Lesson Plans A Broom&#x27;s Story - The student will be able to explain point of view and write a story from a witch&#x27;s broom&#x27;s point of view. $3.00. Celebrate the fun with these Halloween activities, crafts, and games. And, of course, all of the coloring pages, Halloween worksheets, cross-curricular resources, Halloween activities, and Halloween costume ideas and patterns . If you are teaching older kids be sure to check out the middle school Halloween lesson plans. The top box is a straight forward copy and the box below requires the students to create a mirror image. It&#x27;s also a useful resource for engaging boys! With TeacherVision&#x27;s Halloween resource hub, you&#x27;ll find everything from story starters and writing prompts to math and science activities for use in your classroom Halloween celebrations. It&#x27;s also a useful resource for engaging boys! Add in one or more of these Halloween lesson plans for middle school to increase focused learning while still having fun! Students can play games like Bug Bash from National Geographic Kids, where students must use their mathematical and critical-thinking skills to eliminate spiders and other insects, or . by. She has master&#x27;s degrees in applied, clinical and community . You&#x27;ll find below engaging content that is suitable for in-person or distance learning and spans grade levels and multiple subject areas. Bat Mobiles - In this lesson, students create Model Magic bat mobiles. These Halloween lesson plans are intended for elementary school grades, but many can be adapted to be easier or harder, depending on what you need. These Halloween P.E. Once responses are all in, the teacher reads them aloud and students must then try to match the reply to the correct student. 29. Each mobile has a model of a bat and several bat facts listed on it. This guide for activities, games, songs and crafts will provide you with the &quot;bewitching&quot; teaching tools to achieve academic success in many areas of focus including poetry, literature, graphing, shapes and even encourages an appreciation for culture. This experiment is the perfect way to add spooky excitement into your high school science class. They, too, would like to celebrate Halloween and partake in some fun festivities. You&#x27;ll find writing prompts, STEM challenges, math activities, and so much more. Halloween Lessons for Middle and High School Write a Scary Story. A Broom&#x27;s Story - The student will be able to explain point of view and write a story from a witch&#x27;s broom&#x27;s point of view. Truth be told, my older kids have gone trick or treating with friends the last few years. Spooky Halloween Punch. The Day of the Dead art resource below asks students to copy the image they can see. Write the word &quot;Halloween&quot; on the board in large letters. Halloween Lesson Plans. Nonfiction Close Reading - History of Halloween This fall, get your students in the holiday spirit with this nonfiction close reading focused on a National Public radio article titled &quot;Halloween for Adults: A Scary History.&quot;. Pour in a half of cup of hydrogen peroxide. This ESL Halloween lesson for adult learners of the English language goes beyond the commercial observance of the day, focusing on the origins of the celebration along with the roots of many of the customs still practiced during this autumnal holiday. There are 15 sets of questions and answers in this powerpoint presentation, as well as a student response worksheet (shown below) for students to write their answers on. The Day of the Dead art resource below asks students to copy the image they can see. Drop about 10 drops of food coloring (the actual amount is up to you, depending on the color you want). Halloween and Halloween themed lesson plans can help you teach everything from creative writing to physics - those pumpkin drops are great fun and an excellent way to teach about gravity and momentum! With TeacherVision&#x27;s Halloween resource hub, you&#x27;ll find everything from story starters and writing prompts to math and science activities for use in your classroom Halloween celebrations. The Halloween demon art resource below is a great way to teach your students how to use different media. Make straw skeletons. If your school doesn&#x27;t celebrate Halloween, don&#x27;t worry - many of these activities work well in class apart from that holiday. It is hard to believe but my oldest child is in high school. Teach students about different ways authors begin. Chorus Do your warm-up exercises making ghost sirens. Nonfiction Close Reading - History of Halloween. Pick a Pumpkin Activity Pumpkins are the ultimate October icons -- the fruit of the month, if you will. ";s:7:"keyword";s:38:"halloween lesson plans for high school";s:5:"links";s:1662:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=kingdom-classification-activities">Kingdom Classification Activities</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=kennedy-king-scholarship">Kennedy-king Scholarship</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=scallion-pancake-carb">Scallion Pancake Carb</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=audiocodes-presentation">Audiocodes Presentation</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=t4-compression-fracture-icd-10">T4 Compression Fracture Icd-10</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=how-to-block-incoming-calls-in-airtel">How To Block Incoming Calls In Airtel</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=choroidal-nevus-right-eye-icd-10">Choroidal Nevus Right Eye Icd-10</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=top-hvac-distributors-2021">Top Hvac Distributors 2021</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=lego-darth-vader-75534">Lego Darth Vader 75534</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=fake-wire-transfer-receipt-generator">Fake Wire Transfer Receipt Generator</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=logic-pro-x-mixing-template">Logic Pro X Mixing Template</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=mythic-rank-pathfinder">Mythic Rank Pathfinder</a>,
+";s:7:"expired";i:-1;}

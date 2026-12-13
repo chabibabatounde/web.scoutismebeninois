@@ -1,0 +1,367 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:22778:"Guests are encouraged to participate! This event listing provided for the Baton Rouge community events calendar. Posted by 5 minutes ago. Event: Baton Rouge African American Museum (BRAAM) Juneteenth Celebration featuring live music, poetry, Keynote Speaker Raymond Jetson . The Arts Council of Greater Baton Rouge's popular Sunday in the Park outdoor music program returns this fall. Sunday 16 January 2022 (19 Events) Laidback Brunch w/ King Solomon. La Divina Italian Cafe • Baton Rouge, LA. Office | (225) 389-5523 Fax | 8:00 am - 5:00 pm M-F Price: FREE. The new clinic, located at 1770 Physicians Park Drive in Baton Rouge, will be open Monday through Friday from 8 a.m. to 4 p.m. and on the weekends from 8 a.m. to noon. Dive into the Red Stick’s music scene while you’re here. From a hot culinary scene to live music, Baton Rouge offers a unique Louisiana experience. Published: Jan. 14, 2022 at 3:01 AM PST. BATON ROUGE, La. … To entertain your guests, we are equipped with superb sound and lights, two video projection screens and a stage large enough to accommodate any band, DJ or speaker. Vote. Enjoy 5 hour premium bar, 4 top DJs, 3 areas to mingle, 2 rooms of music, 1 Live DJ led countdown. Stop by before day gamesor grab dinner and drinks after night games when we stay open late! (225) 928-4655. There are 13 upcoming events at Chelsea’s Live in Baton Rouge, LA. BATON ROUGE, La. Our beautiful outdoor patio is a great backdrop for live music by local artists. Each month, a different artist will lead a group of interested musicians from throughout the area. Port Allen LA 70767. Jazz Brunch every Sunday. Music Playlist; Connect. After Party. Sep 10, 2016 - Daily Live Music Schedules from www.RedStickMusic.com Baton Rouge's Live Music Calendar #GeauxListen. Join us on the 3rd Sunday of every month to enjoy live music, singing, and dancing. See Nearby Cities. Baton Rouge emerges from overnight freeze with slick roads, icy glaze I-110 reopens after hours-long closure due to possibility of ice, Baton Rouge officials say Private, group and community meeting and events. Brooks will be performing in Tiger Stadium on Saturday, April 30, 2022. Friday. 3535 Perkins Road #360 Baton Rouge, LA 70808. Enjoy a bite to eat and listen to some great music every Friday and Saturday. Live Music - Steve Judice. New dates … I just joined reddit yesterday, still figuring this thing out. BATON ROUGE, La. 854 N. Jefferson Ave. The West Baton Rouge Museum is the new permanent host for the Cajun French Music Association's Le Jam. Baton Rouge insurance agent accused of stealing premiums, Ida victims left without coverage Posted: Jan 13, 2022 / 02:44 PM CST Updated: Jan 13, 2022 / 02:44 PM CST Baton Rouge Live Music. Find the formats you're looking for Sullivan's Baton Rouge Music Calendar here. – The Texas A&M men’s basketball team heads to Baton Rouge to square off against No. View Detail. Filter by artist. We offer party trays that are perfect for tailgating. Read More. X. Baton Rouge; Port Allen; Brusly; Addis; Baker; Plaquemine; Denham Springs; ... Live Music - The Rough and Tumble. (WAFB) - Country music legend Garth Brooks will be calling Baton Rouge very soon. Our online calendar here at RedStickMusic.com is updated daily and provides clickable links to artists, musicians and venues. The Michael Foster Project, a staple of the Baton Rouge music scene, played the last live music show at the Perkins Road location on Dec. 31, 2015. See Nearby Cities. 854 N. Jefferson Ave. Print. Hey y'all! Saturday. The Baton Rouge Blues Festival has been an annual affair for 25 years. Subscribe to calendar notifications by clicking on the Notify Me® button, and you will automatically be alerted about the latest events in our community. Established in 1957, the City Club of Baton Rouge has been downtown Baton Rouge’s premier private member club with a rich history and has enriched the lives of community leaders, business professionals, and families for over 60 years. Get the iOS app. Sat, Jan 29, 6:00 PM. Save Steve Levine & Friends: Live Music Saturday Jan. 29th at La Divina to your collection. X. Enjoy live music with select wines, ice cold beer, delicious dining and gelato. From Zydeco to Blues, the Capital City serves up a blend of musical talent. Join us on the 3rd Sunday of every month to enjoy live music, singing, and dancing. Where to play around Baton Rouge this month All Month Throw me something Baton Rouge krewes are getting back to business after not being able to roll last Carnival season. The Oasis, 7477 Burbank Dr., Baton Rouge, LA, 70820 Visit Baton Rouge, Louisiana to experience all the things to do in the capital city. Community events are not associated with or sponsored by AARP, but may be of interest to you. 8470 Goodwood Blvd. February. Call (225) 268-2339 1024 Executive Park Ave. Baton Rouge, Louisiana 04. Thursday, Feb 17, 2022 at 6:00 p.m. La Divina Italian Cafe. 19 LSU on Wednesday at 8 p.m. at the Pete Maravich Assembly Center. A calendar of Live Music, Comedy, Arts/Theatre, Karaoke, Family Events, Open Mic & Nightlife in the 225 Red Stick area. A wide range of choices for you to choose from. If you are interested in traditional Cajun and French music, put the 3rd Sundays of the month from 3 to 5 p.m. on your calendar! Concerts in Baton Rouge. Order from the menu, enjoy some wine or one of our specialty cocktails and stay for the live music beginning at 6:30 p.m. Wednesday & Thursday and 7:00 p.m. Friday & Saturday! Your … Baton Rouge; Port Allen; Brusly; Addis; Baker; Plaquemine; ... Baton Rouge Featured Events. The LSU School of Music is proud to support Kids' Orchestra, a 501 (c)3 organization building a community of creative and engaged students through music education in East Baton Rouge Parish. Because multiple longtime Baton Rouge music venues have closed or become inactive, including the Spanish Moon, Chelsea’s Café … Live. Live Music - Steve Judice. High School. All in one place, unlike anything Baton Rouge has seen before. Live Music in Baton Rouge, LA The event, originally started by 225 and inRegister in 2014 and later taken over by the Arts Council, was rescheduled from last fall due to the pandemic. 12:00 AM. Baton Rouge's Live Music Schedule 6 PM Kirk Holder @ Superior Grill Highland Rock/Soft Rock 630 PM The Eddie Smith Band @ On The Half Shell Swamp Pop/Variety 7 PM Blues Jam @ Teddy's Juke Joint Blues Jam 730 PM LSU Symphonic Band Concert @ LSU Student Union Theater Classical 8 PM Desert Noises @ Red Dragon Listening Room Indie Rock See our full … Where: Hilton Baton Rouge Capitol Center Hotel, 201 Lafayette St., Baton Rouge, LA 70801. A wide range of choices for you to choose from. (WAFB) - The Louisiana Marathon is coming back to Baton Rouge for its 11th year. West Baton Rouge Museum. Read more about January 6 Ryan Linguiti 5pm All Tonight This weekend This month Feb Mar Apr 2022 2023 Filter by … Private Parties. (KLFY) 19th Judicial District Court Judge Christopher R. Dassau was found dead in his home on Sunday, Jan. 16. See our live music calendar for band listings. The case arose from the January 2020 traffic stop and arrest by Baton Rouge police of Clarence Green. Grammy Award Winner Wayne Toups AKA “Le Boss” is a high-energy showman who has long been dubbed “The Cajun Springsteen.”. 225-926-2291. office@unitarianchurchbr.com Official Spanish Town After Party @ Red Stick Social. Photos courtesy of Ochsner Health Baton Rouge. Carter Hampton: Live Music at La Divina. The museum is pleased to welcome Dr. Benjamin J. Harbert and Dr. Marianne Fisher-Giorlando to discuss Louisiana prison music. Baton Rouge, LA 70802, USA. LSU Football. A calendar of Live Music, Comedy, Arts/Theatre, Karaoke, Family Events, Open Mic & Nightlife in the 225 Red Stick area. (WAFB) - Officials with the Louisiana Bureau of Investigations Cyber Crime Unit say they have arrested a Baton Rouge man accused of soliciting pornographic images and videos from a teenage girl in Idaho over the course of two years. Baton Rouge, LA Event Calendar - Events in Baton Rouge, Louisiana. February. Scratch and Pete is Peter Duffield of 3 Blind Mice & Blind Date, both bands being long time favorites in the Baton Rouge Area and Steven Smith aka 'Scratch' who also has performed with various groups in the Baton Rouge area over the last 40 years. – The Texas A&M men’s basketball team heads to Baton Rouge to square off against No. BRProud.com partners with WGMB FOX 44 and WVLA NBC Local 33 to bring you the latest in Baton Rouge news, sports, weather, and more. The business closed for good in … Baton Rouge, LA 70808. From a hot culinary scene to live music, Baton Rouge offers a unique Louisiana experience. Calendar; Careers; Calendar of Happenings. My name is Caitlen, and my husband and I run Red Stick Music, Baton Rouge's Live Music Calendar. BAKER, La. join us for live music every week!. Christmas in Baton Rouge is our family’s favorite time of year; there are plenty of family-friendly activities for everyone to enjoy! Scratch and Pete Live ! Baton Rouge Restaurant Week at Sullivan's Steakhouse. The outdoor plaza offers a place to jam out to live music in the cooler fall weather while enjoying a family-friendly environment. 247 Florida St. Baton Rouge, LA 70801 | (225) 389-5520 . Filter by date. Born and raised in Baton Rouge, Louisiana, and influenced at an early age by the music culture of the area, Ryan Linguiti began playing guitar at the . See all 36 reviews, insights and star ratings from major platforms (Facebook, Google, Yelp, TripAdvisor) in one place! State of the art bowling. 19 LSU on Wednesday at 8 p.m. at the Pete Maravich Assembly Center. 9:30 PM - 1:00 AM Southern Rhythm Venue Entertai Denham Springs Read More. Choose Select a Calendar to view a specific calendar. Or watch the game on one of our 18 TVs! When: December 31, 2021 at 9:00pm. BAKER - European Pop Zindy Laursen performed live Saturday night at the Baker Municipal Auditorium. It’s all here, look for yourself. Sat, Jan 29, 6:00 PM. Music is synonymous with the city of Baton Rouge and on any given night, you'll find a music venue in town hosting local bands playing live music. March 12, 2022. Details Title: Live Music - Steve Judice Date: Thursday, Feb 17, 2022 at 6:00 p.m. Place: Baton Rouge, LA The Basin Music Hall Baton Rouge Read More. 3535 Perkins Road, Suite 360. Add to Trip. Social gathering spots. Price: $35 advance. Community events are not associated with or sponsored by AARP, but may be of interest to you. Red Stick Music on Instagram serves as Baton Rouge’s live music calendar, with updates on show prices, dates, locations, and times. Downtown Radio downtown Baton Rouge Louisiana radio. (WAFB) - Officials with the Louisiana Bureau of Investigations Cyber Crime Unit say they have arrested a Baton Rouge man accused of soliciting pornographic images and videos from a teenage girl in Idaho over the course of two years. La Divina also offers authentic Italian coffee beverages. Location: Capitol Park Museum (600 N. Fourth St. ) Time: 6 p.m. Visit Website. Listen; Music. Baton Rouge, LA 70808. Baton Rouge, LA 70809. Whatever your preference, Baton Rouge won’t disappoint! LSU Football. Live Music. Texas Club. Find the formats you're looking for Live Music Store Baton Rouge here. Night owls will be at home in cities from Shreveport-Bossier City to Lake Charles to Baton Rouge, and all the way to New Orleans, a 24-hour city where the party never stops. When: Friday, April 29, 2022, 5:00 PM - 8:00 PM. Saturday Feb 26, 2022. Jazz Brunch every Sunday. Join Sullivan’s Steakhouse Baton Rouge from January 24-29, 2022 for Restaurant Week. Currently there are 107 upcoming events. Things To Do in Baton Rouge. The case led to a federal gun charge against Green but it was later dropped by prosecutors. Postal Address & Church Office Address 7808 St. George Drive Baton Rouge, LA 70809 Parish Office Summer Hours Monday - Thursday 8:00 AM - 4:00 PM (Office closes daily from 12:30 PM - 1:00 PM) Friday 8:00 AM - 12:00 PM Main Phone Number: 225-293-2212 Main Fax Number: 225-291-8063 St. George School Website 359 Third Street | Baton Rouge, LA 70801 800 LA ROUGE | 225-383-1825 Monday - Friday, 8am - 5pm 3535 Perkins Road, Suite 360. Experience and enjoy all forms of art in one place on one night, from music to visual art to local dance, not to mention food and beverages from Baton Rouge restaurants ad caterers. Kick back with live music at a local favorite or attend an annual music festival. The Texas Club is Baton Rouge’s premier live music venue. Dozens of Venues, Hundreds of Bands, Thousands of Shows - Baton Rouge, LA#GeauxListen with www.RedStickMusic.com Cajun French Music Association Open Jam 2022-01-16T15:00:00. She performed "Two Of Us," a song she wrote for … The business closed for good in … A native of Crowley, LA, Toups is one of the most successful American Cajun singers and songwriters. Tank and the Bangas are ready to fly in their beautiful balloon. The two-day event attracts more than twenty thousand passionate fans, and as a… Listen • 39:16 Read more » Other Special Events Throughout the Year Live Music. News App. Baton Rouge and New Orleans were not alone in 2021, with citizens watching daily reports about crime, especially shootings and homicides. Baton Rouge Louisiana Nearby Towns. From music legends, to cover bands and local powerful voices trying to make it playing the bar scene, there is pure musical talent in Baton Rouge and you need to hear it live! Find tickets to all live music, concerts, tour dates and festivals in and around Baton Rouge. 9:30 AM - … Find tickets for Charley Crockett at Chelsea’s Live in Baton Rouge, LA on Mar 19, 2022 at 8:00 pm. Calendar. #200 Baton Rouge, LA 70801 map. Please join the West Baton Rouge Museum on Tuesday, December 7 at Noon for a lunchtime lecture accompanying the exhibit, Music Behind the Gates. Red Stick Music is Baton Rouge, Louisiana's Live Music Calendar. February 04, 2022 /// 6:00 pm - 10:00 pm View Details Live Music … Red Stick Social Club. Baton Rouge, LA Event Calendar - Events in Baton Rouge, Louisiana. East Baton Rouge Parish has lost a talented and dedicated public servant with the passing of Judge Christopher Dassau. Considering Live Music Inc? See our live music calendar for band listings. December 26, 2021 January, Live Music January 6 Ryan Linguiti 5pm . Please contact office for more information. Whether you’re looking for a Christmas parade, holiday-themed performance, Santa visit, ice skating, or lights displays, there’s the cornucopia of holiday-themed programs and Christmas events in the Capital City throughout the season. Office | (225) 389-5523 Fax | 8:00 am - 5:00 pm M-F Add to calendar. Magnolia Bayou at Red Stick Social! 12:00 AM - 2:30 PM. ... Live Music from The Eric Baskin Duo. There’s plenty to do in the Red Stick, so if you’re looking to get out and explore, check out the city’s nightlife, shopping, arts scene and more. Chris Cagle LIVE in Concert at the Texas Club. Live music events won’t start until early December, but they have already booked acts such as Geaux DJ and Dustin Sonnier with The Wanted. Live Music in Baton Rouge on YP.com. The Oasis, 7477 Burbank Dr., Baton Rouge, LA, 70820 A calendar of Live Music, Comedy, Arts/Theatre, Karaoke, Family Events, Open Mic & Nightlife in the 225 Red Stick area. It’s all here, look for yourself. The event, originally started by 225 and inRegister in 2014 and later taken over by the Arts Council, was rescheduled from last fall due to the pandemic. Hope Chest Breast Cancer Support Group. BATON ROUGE, La (BRPROUD)- The Baton Rouge Jewish film festival has been postponed due to the ongoing COVID-19 surge. more Red Stick Music is the most complete live music calendar for Baton Rouge, Louisiana. BATON ROUGE, La (BRPROUD)- The Baton Rouge Jewish film festival has been postponed due to the ongoing COVID-19 surge. 247 Florida St. Baton Rouge, LA 70801 | (225) 389-5520 . Add to calendar. Baton Rouge Louisiana Nearby Towns. The Varsity Theatre is an ideal venue for cocktail parties, wedding receptions, graduation parties, award ceremonies and more. Live Music in Baton Rouge. La Divina Italian Cafe. Morning, noon and night. Our Mission Statement: Manship Theatre at Shaw Center for the Arts endeavors to enrich the lives of audiences of all ages by presenting and promoting extraordinary and diverse arts and cultural experiences. I’ve created this group for people to share info about local live music in the Baton Rouge, LA area and I hope that we can get lots of people to join and discuss! Guests are encouraged to participate! Red Stick Social was created to bring people together. 1 member in the BatonRougeLiveMusic community. Many other venues are reopening and selling tickets for live shows. West Baton Rouge Museum. Friday, January 28 - Careless Whisper Saturday, January 29 - Will Wesley Duo Friday, February 4 - Eric Peters Saturday, February 5 - Britton Major Friday, February 11 - Rhett Guillot Saturday, February 12 - Charlston Bourgeois Friday, February 18 - Will Wesley Duo Saturday, February 19 - Tramonte Harlow Duo Calendar . Tuesday, Feb 1, 2022 from 6:00pm to 7:00pm. Locally inspired fare with indoor and outdoor seating. The West Baton Rouge Museum is the new permanent host for the Cajun French Music Association's Le Jam. 247 Florida St. Baton Rouge, LA 70801 | (225) 389-5520 . Whether you’re new to the city or simply exploring your own backyard, we hope you will visit all of the historical and cultural attractions Louisiana's Capital City has to offer! Our online calendar here at RedStickMusic.com is updated daily, and we print and distribute a free paper calendar each week here in the capital city. Political leaders and influential groups from Haiti will meet in Louisiana this week in hopes of planning a transitional government for … Steve Levine & Friends: Live Music Saturday Jan. 29th at La Divina. Baton Rouge insurance agent accused of stealing premiums, Ida victims left without coverage Posted: Jan 13, 2022 / 02:44 PM CST Updated: Jan 13, 2022 / 02:44 PM CST Experience and enjoy all forms of art in one place on one night, from music to visual art to local dance, not to mention food and beverages from Baton Rouge restaurants ad caterers. The new clinic, located at 1770 Physicians Park Drive in Baton Rouge, will be open Monday through Friday from 8 a.m. to 4 p.m. and on the weekends from 8 a.m. to noon. Create an Account - Increase your productivity, customize your experience, and engage in information you care about.. Sign In 26. New dates … The Michael Foster Project, a staple of the Baton Rouge music scene, played the last live music show at the Perkins Road location on Dec. 31, 2015. Southern. This event listing provided for the Baton Rouge community events calendar. … Office | (225) 389-5523 Fax | 8:00 am - 5:00 pm M-F Follow Us. "Finish Fest". Thursday, Feb 3, 2022 from 6:00pm to 8:00pm. We compile all the local live music on our website calendar and post daily schedules on social media. Our calendar is hand compiled from over 100 information sources in addition to email submissions from artists & venues, and covers everything we can find within a 25 miles radius of the center of Baton Rouge. What: 2022 Baton Rouge New Year’s Eve Party – Gatsby’s House. Office Hours: Building hours vary. View All Calendars is the default. Time: 7:30 PM. The upgraded facility features eight exam rooms and 4,000 square feet of space. Baton Rouge, LA 70806. LSU. We've been supporting and promoting our local music community non-stop since 2014. Featuring a spacious comfortable venue for our guests, country artists like Garth Brooks, George Strait, Luke Bryan, Jason Aldean and most recently Chris Stapleton, have all jammed on our stage. March 26, 2022. ... Live video from WAFB is available on your computer, tablet and smartphone during all local newscasts. Time: 6:00 PM to 8:00 PM. Office | (225) 389-5523 Fax | 8:00 am - 5:00 pm M-F  Stop by before day gamesor grab dinner and drinks after night games when we stay open late! ... sync via Google Calendar or iCal. Chase Tyler Band. Because multiple longtime Baton Rouge music venues have closed or become inactive, including the Spanish Moon, Chelsea’s Café … We offer party trays that are perfect for tailgating. Close. Cost: Tickets start at $75. The Texas A&M swimming and diving teams will compete against LSU at 11 a.m. Saturday at the LSU Natatorium in Baton Rouge, Louisiana. Sports. Baton Rouge's premier non-profit theatre venue for theatre, film, music, dance and performing arts. The soulful and poetic New Orleans foursome announced the May 13 release of … 456 North Donmoor Avenue Baton Rouge, LA 70806. See more ideas about live music, baton rouge, music. BATON ROUGE, La. Baton Rouge's Live Music Calendar. The health center is located at 29437 S. Frost Road in Livingston, La. This event listing provided for the Baton Rouge community events calendar. La Divina Italian Cafe. Baton Rouge Live Music. Read more » Other Special Events Throughout the Year All Your favorite artists. Where: 238 North Blvd. A Baton Rouge Tradition We are excited to welcome our members and their guests back to the Club. Thursday, Feb 17, 2022 at 6:00 p.m. La Divina Italian Cafe. Find tickets for STRFKR at Chelsea’s Live in Baton Rouge, LA on Feb 17, 2022 at 8:00 pm. Listen on iHeartRadio Riverfront Plaza 300 South River Road, Baton Rouge, Louisiana 70802. Red Stick Social | 1503 Government St, Baton Rouge LA 70802 ... Baton Rouge LA 70802. See reviews, photos, directions, phone numbers and more for the best Disc Jockeys in Baton Rouge, LA. 247 Florida St. Baton Rouge, LA 70801 | (225) 389-5520 . Or watch the game on one of our 18 TVs! Live music in an intimate setting. February 2022. Baton Rouge and New Orleans were not alone in 2021, with citizens watching daily reports about crime, especially shootings and homicides. Calendar. Steve Levine & Friends: Live Music Saturday Jan. 29th at La Divina. Community events are not associated with or sponsored by AARP, but may be of interest to you. BATON ROUGE, La. October 23, 2021. According to news reports, officers were called to his home for a wellness … •. The West Baton Rouge Museum will be hosting Cajun Jam Sessions sponsored by the Baton Rouge CFMA Chapter. It’s all here, look for yourself. September 10, 2021. BATON ROUGE, La. Turn to page 72 in 225‘s February issue for the full calendar of parades. Create an Account - Increase your productivity, customize your experience, and engage in information you care about.. Sign In ";s:7:"keyword";s:31:"live music calendar baton rouge";s:5:"links";s:1889:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=vizsla-rescue-arizona">Vizsla Rescue Arizona</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=alaska-communications-anchorage">Alaska Communications Anchorage</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=mckendree-baseball-roster">Mckendree Baseball Roster</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=frostburg-cruise-in-2021">Frostburg Cruise In 2021</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=eleyo-parent-portal-cobb-county">Eleyo Parent Portal Cobb County</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=how-to-get-carbine-repeater-ammo-rdr2">How To Get Carbine Repeater Ammo Rdr2</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=cda-council-customer-service">Cda Council Customer Service</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=how-to-fix-a-dishwasher-that-won%27t-start">How To Fix A Dishwasher That Won't Start</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=mennonite-church-near-me">Mennonite Church Near Me</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=enchanted-learning-subscription">Enchanted Learning Subscription</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=2003-gibson-guitar-catalog">2003 Gibson Guitar Catalog</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=xenoblade-chronicles-definitive-edition-best-gems-for-shulk">Xenoblade Chronicles Definitive Edition Best Gems For Shulk</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=nike-winterized-utility-bag">Nike Winterized Utility Bag</a>,
+";s:7:"expired";i:-1;}

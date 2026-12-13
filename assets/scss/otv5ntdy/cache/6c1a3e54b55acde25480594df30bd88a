@@ -1,0 +1,366 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:17870:"You Save $3.83 with Mail-In Rebate.  Quantity: Description. Skip to Main Content. Best. Home Improvement: 20x25x1 Merv 13 Furnace Filter (12 Pack) - Glasfloss. $143.00 . $34.79. The grid shall be 100% bonded to the media on the air exiting side to eliminate media vibration and pullaway 16x25x1 MERV 8 Furnace &amp; A/C Air Filter, Pleated Material Filter Rating: MERV 13 | FPR Look here to find replacement air filters by Honeywell, Trion, Lennox, White Rodgers, Diversitech, and Pro1 IAQ The 16x25x4 MERV 13 four inch air . With MERV 8, 11, and 13 to choose from on the perfect fit 20x25x4 air filters, you are guaranteed to find the air quality you need at a price that accommodates your budget. The Honeywell FC200E1037 20X25 Air Filter Replacement is a MERV 13 rated high efficiency media air cleaner. 20 x 25 x 4 Honeywell Home Air Cleaner Filter.    Reduced price. Honeywell Home 20 x 25 x 4 Pleated MERV 12 - FPR 10 Air Filter.  Arrived on time. Honeywell 20x25x5 MERV 13 Replacement Filter. $46.03.  x 5 in. 4.5 out of 5 stars. $48.56. Honeywell 20X25 MERV 13 Carbon Pet Filter 14X20 Merv 11. Also captures bacteria, viruses carrying particles, mold spores and smoke. Order any quantity you need now in 3 simple steps! Designed to fit housing units accommodating 20x25x4, 20x25x4.5, and 20x25x5 whole house filters. MPR Rating. 1,783. You Save $3.83 with Mail-In Rebate. The Honeywell 20X25X4 Air Filter Replacement is a MERV 13 rated, high efficiency media air cleaner that can be used in all compatible size air ducts plus Honeywell cleaners that require a 20&quot;W x 25&quot;L x 4&quot;D filter. Shop 20x25x5 Honeywell Air Filters. Ships in 20-30 Business Days. Image Zoom. High Quality. SpaceGard Box 20x25x4 MERV 13. Easy flow energy efficiency with a heavy duty frame. Specifications: Brand: Honeywell; Part Number: FC200E1029 . F100. 13 offers from $121.66.  FPR 10.  13.00% Buyer&#x27;s Premium This Auction Uses Proxy Bidding. . Final Price $ 30 96. each. Home Improvement: Filtrete Allergen Defense Filter, 16-Inch by 25-Inch by 1-Inch, 6-Pack - Filtrete Description Additional information Description. Filtrete Basic Dust and Lint Air . Buy Now. Active Honeywell Home 20x25x4 MERV 8, AC Furnace Air Filter, 1 PACK (CF100A1025) (Actua MSRP: $57.88 - new . Honeywell MERV 13 Air Filters excel against the aforementioned airborne irritants as well as odor and smog particles. (Actual Dimensions - 20-7/8&quot; X 24-7/8&quot; X 4-3/8&quot;). Indoor air quality is commonly affected by particles such as dust, pet dander, and viruses. ReplacementBrand 20 in. Some families only need a MERV 8 rating. Departments. It will also fit all Aprilaire, Space-Gard, and Trion Air Bear models which use a filter this size.  . $32.97. Honeywell FC100A1037 20&quot;x25&quot;x4&quot; Merv 11 Filter Media,(Packaging may vary) Pack of 5Replacement media air cleaner filterHelps remove small particles from the airMeets industry safety standardsMeasurements are 20 x 25 inchesLongevity (months)- 12. Honeywell Air Filters, Our 20X25X5 MERV 13 Air Cleaner filter replacements are priced low with FREE Shipping. Honeywell Air Filter Replacement 20X25X5 MERV 13 - AfterMarket: Image For Illustration Only. My Items. Actual Size 19 3/4&quot; x 24 3/4&quot; x 4 3/8.&quot; Made in Canada by Furnace Filters.Ca Pkg.  . 11% Mail-In Rebate Good Through 8/21/22. The Honeywell FC200E1029 16x25x4 MERV 13 Air Filter is a replacement air filter for the Honeywell 16x25 F100 and F200 media air cleaner models.  Arrives by Tue, Dec 21 Buy Filterbuy 20x25x4 MERV 13 Pleated HVAC AC Furnace Air Filters (2-Pack) at Walmart.com. 2 Test Method Reviews of Aprilaire #413 Filtrete 16x25x4 Allergen Bacteria and Virus Air Filter 1550 MPR Generic MERV 13 16x25x4&quot; - 1 Pack Merv 13 Merv 13 There are 1 premium filter MERV 13 in this package Standard MERV 8 Pleated Furnace Filter (3 Pieces Included) Average Life of Filter 4 to 6 Months Standard MERV 8 Pleated Furnace Filter (3 .  current price $36.14.    Actual Size 19.88x24.75x4.38&quot;. Minimum Efficiency Reporting Value (MERV) of 13; generating the best filtration with fewer particles and contaminants that pass through the filter. Everyday Low Price.  389 sold . 16x25x5 Honeywell Replacement MERV 14 Plus Carbon AC Furnace Air Filters Qty 4 The agent with whom I chatted said The Merv 16 would be the best as it will filter out 95% There is a youtube video showing how to make MERV 13 4-inch pleated air filters are the highest performing filters available in a residential HVAC furnace systems 12 cm . . Top Rated Plus Top Rated Plus Top Rated Plus Top Rated Plus. $34.79. Quantity. Also captures bacteria, viruses carrying particles, mold spores and smoke. Enjoy high quality filtration at affordable prices in multiple MERV ratings to fit your system. Nordic Pure 20x25x4 MERV 12 Pleated AC Furnace Air Filter 1 Pack. Get the best deals for 14/4 honeywell at eBay.com.  Our Honeywell FC200E1037 - Pleated 20x25x4 MERV 13 Air Filter will provide you with the cleanest air your home has ever had. Honeywell 20x20x5 MERV 13 Replacement Filter. . Kids Add. 4,824. For Use With. Shipping: Free Shipping. Replacement for HVAC AC Furnace (MERV 13) $51.18. $5.79 . . Actual Size 19 3/8&quot; x 24 3/8&quot; x 3 5/8&quot;. Sunday 9am-5:45pm HW1625-13R | BestAir 16 x 25 x 4, Air Cleaning Furnace Filter, MERV 13, Removes Allergens &amp; Contaminants, For Honeywell Models. Model Number: HW1625-13R Menards  SKU: 6331621. back Apparel &amp; Accessories. Qty.  Aprilaire 213 Furnace Filter MERV 13 Replacement Media. $36.14. Honeywell 20x25x4 Furnace Filters, Filter Replacement, Merv 11 (5 Pack) .  Aprilaire 413 Furnace Filter MERV 13 Replacement Media. Nominal size 20&quot; x 25&quot; x 5&quot; (Actual size 20&quot; x 24 3/4 &quot; x 4 3/8 &quot;) Great for reducing air borne particles such as dust, pollen, mold spores, tobacco smoke, pet dander and particles that carry viruses.  Based on what customers bought.   Arrives by Mon, Aug 8 Buy 20x25x4 MERV 13 Honeywell FC100A1037 20x25 Aftermarket Filters (2 Pack) at Walmart.com. Home Improvement: Honeywell FC100A1011 20 x 20 x 5 inch replacement media air furnace filter - MERV 11 - Honeywell. $153.00 In Stock. MERV 13. Quality air filters. 08/13/2022 Second purchase Easy to order. 3063 Reviews. Arrives by Mon, Aug 15 Buy Replacement For Honeywell F100F1038 20x25x4 MERV 13 Air Filter (2 Pack) at Walmart.com  Easy flow energy efficiency with a heavy duty frame. Friday 9am-7:45pm. Ideal for those who suffer from allergies and asthma, MERV 13 gives you reliable results from the trusted . Read reviews and buy BestAir 3pk Honeywell 20X25X4 Replacement Air Furnace Filter Merv 11 at Target. 6 Month Filter. We have a great online selection at the lowest prices with Fast &amp; Free shipping on many items! Will continue to purchase them. 3) quantity. The 20x25x4 Camfil AP-13 is engineered to deliver the best filtration money can buy for today&#x27;s homeowners. Shop standard, custom and hard to find sizes OXYAIR GROUP INC All Nordic Pure air filters are made in the USA     eBay . 20x25x5 Merv 13 Deep Pleat Air Filters For Your Air Conditioner Or Furnace. Filterbuy 20x25x4 Air Filter MERV 13, Pleated HVAC AC Furnace Filters (12-Pack) 2-day shipping. Browse By Department. The Honeywell FC200E media air filter is the replacement filter for all Honeywell F200E media air cleaners. Premium 1 inch air cleaning filter with a MERV 13 rating. Using our best tech and design, this BestAir Furnace Filter is manufactured to trap up to 99% of Airborne Particles from 0.3 to 10.0 microns. Electrostatically charged to effectively catch and trap dust particles. Similar items you might like. 13 - 16: 1.0 - 0.3 Micrometers: Bacteria, droplet nuclei (sneeze), cooking oil, most smoke and insecticide dust, most face powder, most paint pigments .  1947 Reviews. We have a great online selection at the lowest prices with Fast &amp; Free shipping on many items! Monday - Thursday 8am-7:45pm. $3.83.  This pack of four (4) air filters can be installed in all Honeywell 20x25 media air cleaners. Comparison shop for 20x25x4 merv 13 honeywell fc100a1037 Air Conditioners in Appliances. This type of filter removes pet dander, mold, dust, pollen, and lint, alleviating allergy symptoms associated . Trusted Online Store since 1995. . MIN. This Honeywell furnace filter improves indoor air quality and measures 20&quot; x 20&quot; x 4&quot; . Reorder. HW2025-13R | BestAir 20 x 25 x 4, Air Cleaning Furnace Filter, MERV 13, Removes Allergens &amp; Contaminants, For Honeywell Models. This furnace air filter replacement is shipped from Canada and is built for Canadian homes. Honeywell Home 20x25x4 MERV 8, AC Furnace Air Filter, 1 PACK (CF100A1025) (Actua (157683954) .  FPR Rating. Product Description. .  Attracts and captures airborne particles or allergens less than one micron in size such as pollen, fine dust, pet dander. BestAir 3000 Series: AC Furnace Air Filter For Honeywell 20 x 25 x 4 - MERV 13 (Min. Quality, American made 20x25x4 furnace filters delivered free to your home or business.  3 product ratings - Nordic Pure 20x25x4 (3 5/8) Pleated Air Filters MERV .  SKU: HW2025-13R Categories: 20x25x4, Furnace Filter Tags: 203720, CF100A1025, . Attracts and captures airborne particles or allergens less than one micron in size such as pollen, fine dust, pet dander.  20x25x5 Honeywell Replacement Filter MERV 13; 20x25x5 Honeywell Replacement Filter MERV 13. We have a great online selection at the lowest prices with Fast &amp; Free shipping on many items! Cooking odors, odors from smoking and many other activities create offensive odors and are a problem in many homes. See store ratings and reviews and find the best prices on 20x25x4 merv 13 honeywell fc100a1037 Air Conditioners with Shopzilla&#x27;s shopping search engine. Price: $29.99 Save: $10.00. $15.00. Superior frame strength utilizing double wall construction and die cut fingers. May or May Not Be a True Image : Honeywel Filter - Air Filter, Furnaces For:: The Honeywell FC200E1037 furnace filter features a MERV 13 rating, which is an upgrade from earlier models.   Aerostar 18x20x1 MERV 11 Pleated Air Filter, AC Furnace Air Filter, 6 Pack (Actu. Make the smart choice and choose the highest efficiency electrostatic furnace filters guaranteed to reduce dust and allergens. 20x25x4 MERV 13 filters made and manufactured by FilterBuy. Ideal for standard and residential . Captures high percentage of airborne particles and allergens. Availability: Clearance (677) Add to Cart! Get free shipping on qualified 20x25, MERV 13 Air Filters products or Buy Online Pick Up in Store today in the Heating, Venting &amp; Cooling Department. Honeywell FC100A1037-2 Replacement Media, 20&quot; x 25&quot; (Pack of 2) merv 11 Filterbuy 20x25x4 Air Filter MERV 13 Optimal Defense (2-Pack), Pleated HVAC AC Furnace Air Filters Replacement (Actual Size: 19.38 x 24.38 x 3.63 . This product is a genuine Honeywell product, sourced directly from the manufacturer.   Each filter lasts up to 3 months - 4 pack provides 1 year worth of air filtration. $3.83. Hospital Grade. MERV: 13 SIZE: 20x25x4 ACTUAL SIZE: 19 3/4 x 24 3/4 x 4 1/4 . . 20x25x4.5, and 20x25x5 whole house filters. 19.9 in. Free shipping Free shipping Free shipping. Accumulair FD20X25X4 Diamond 4 In.  Product Width. Quantity: Description.   Package of 2 . $534.79. in Furnace Filters. Also captures bacteria, viruses carrying particles, mold spores and smoke. Micro Dust Merv 13 Air Filter Replacement for Honeywell FC100A1037 (2-Pack) Model# RB-DPFW20X25X5M13-2PK (29) $ 77 17 Honeywell Home 20x25x4 MERV 8 AC Furnace Air Filter 2 Pack Part No CF100A1025 Opens in a new window or tab.  4.7 out of 5 stars.  MERV 13 - Box of 6. Honeywell Home CF200A1016 4 . The Honeywell FC200E1011 Media Filter 20x20x4- Merv 13 is a replacement air filter for the Honeywell 20X20 F100 and F200 media air cleaners.  Hospital Grade. Advertised (Nominal) Size: 16 x 25 x 1, Size: 15 3/4&quot;x24 3/4&quot;x3/4&quot; 16x25x1, AC Furnace Air Filter, (Pack of 6 Filters), MERV 13, Comparable to 3M Filtrete MPR 1500 to 1900 Ultimate Allergen Defense, and Honeywell Allergen Elite FPR 10 4.38 in. Arrives by Thu, Mar 10 Buy BestAir HW2025-13R Honeywell 20x25x4 Series 3000 MERV 13 Furnace Filter at Walmart.com Get the best deals for 20x25x4 air filter merv 8 at eBay.com.  Cancel. 3 Month Filter. Each filter lasts up to 3 months - 4 pack provides 1 year worth of air filtration. Electrostatically charged to effectively catch and trap dust particles. Description .   PARTICLE SIZE.  . Product Height. BestAir 20&quot; x 25&quot; x 4&quot; High Efficiency MERV 13 Pleated Air Filter. This item: 20 x 25 x 4 Pleated Air Filter FPR 8 (2-Pack) $41.75. In most home environments, this filter only . Captured Particle Size. Free shipping Free shipping Free shipping. #1 Home Improvement Retailer. Arrives by Fri, Jul 15 Buy Replacement For Honeywell F100F1038 20x25x4 MERV 13 Air Filter (6 Pack) at Walmart.com The 16x24x1 Glasfloss Z-Line Carbotron furnace filters are the answer to these along with many other odor issues associated with IAQ (Indoor Air Quality). Jump to Latest Follow Press to download [Costco] Honeywell MERV 8 16x25x4 filter (5 pack) $57 DF13-16x25x4 16x25x4 Reviewed: 04/13/2020 by Mike Corbin Reviewed: 04/13/2020 by Mike Corbin. Cooking odors, odors from smoking and many other activities create offensive odors and are a problem in many homes. $337.88.  BestAir is dedicated to providing a clean and comfortable indoor . Get the best deals for honeywell dpfw20x25x5 at eBay.com. Final Price $ 30 96. each. PURAFILTER 2000 Vent Filter (12-pack) $5.12. Attracts and captures airborne particles or allergens less than one micron in size such as pollen, fine dust, pet dander. Honeywell 20x25x4 Furnace Filter Model # FC100A1037 MERV 10. Hospital Grade. Replacement Air Filters At Half The Cost - Made In United States.  Product : P25S.042025. . 545 Reviews.  It will also fit all Aprilaire, Space-Gard, and Trion Air Bear models which use a filter this size. . Honeywell Home 20x25x4 MERV 12, AC Furnace Air Filter, 3 PACK (CF200A1016-3PKAM) (Actual Dimensions: 18.84 x 24.75 x 4.38 in.) Replacement For Honeywell F100F1038 20x25x4 MERV 13 Air Filter. . SpaceGard 20x25x4 MERV 13 Carbon Pet Filter 14X20 Merv 11 AXP-213-13R-2 | BestAir 20 x 25 x 4, Air Cleaning Furnace Filter, MERV 13, For Aprilaire/SpaceGard 2200, 2250 (201) &amp; Lennox PMAC-20C 24   Add to cart.   This Honeywell air filter features a MERV 13 rating that helps it remove over 97% of airborne contaminants between 3 to 10 microns in size.  Filterbuy 20x25x5 Air Filters, AC Furnace Replacement for Honeywell (MERV 13) New New New. BestAir 16&quot; x 25&quot; x 4&quot; High Efficiency MERV 13 Pleated Air Filter. Free Shipping. Services. Captures high percentage of airborne particles and allergens. This genuine Honeywell FC200E1011 high efficiency replacement media filter continues to set the standard for high-end media replacements with MERV 13 performance. This Honeywell air filter boasts a MERV 13 rating and removes over 97% of 3 to 10 micron particles from indoor air. Actual Size: . The Atomic replacement 20X25X4 Air Filter is a MERV 13 rated, high efficiency media air cleaner that can be used in all compatible size air ducts plus Honeywell cleaners that require a 20&quot;W x 25&quot;L x 4&quot;D filter. Capacity . Filter, Pack of 2. Honeywell Home 20x25x4 MERV 8, AC Furnace Air Filter, 1 PACK (CF100A1025) (Actual Dimensions: 19.94 x 24.87 x 4.38 in.) Exceeds Honeywell FC100A1037 specifications.  of 3 . Model Number: HW2025-13R Menards  SKU: 6331543. SG213-BOX-13R | BestAir 20 x 25 x 4, Air Cleaning Furnace Filter, MERV 13, Removes Allergens . Everyday Low Price. Honeywell Home Air Filter Ultra Efficiency CF200A1016/U, 20x25x4 - Merv 12. 11% Mail-In Rebate Good Through 8/21/22. Product ID RDP.HW052025M13.  . Filter frames are made of beverage board, which stays strong through humidity and temperatures up to 200 F. Synthetic media provides significantly higher particulate efficiency than standard cotton media. Product Length. MPR 1500-1550. . $79.99 . Available In MERV Rating: .  The MERV 13 rating denotes that this Honeywell AC filter replacement more efficiently reduces pollen, dust, pet dander, mold spores, dust mites, and other allergens from your . 5 offers from $25.06. 3+ day shipping. . Premium 1 inch air cleaning filter with a MERV 13 rating. MediaAirClnr 20x25x4&quot; MERV 13.  x 25.5 in. Find many great new &amp; used options and get the best deals for Nordic Pure 20x25x4 MERV 12 Pleated AC Furnace Air Filters 2 Pack at the best online prices at eBay! 20x25x5 - Honeywell FC100A1037 pleated air filters are at least 20 times more efficient than fiberglass filters. Choose from Same Day Delivery, Drive Up or Order Pickup.   Actual Size 19.75x19.88x4.38&quot;.  Honeywell Air Filters (MERV 12 Rating) are 60x more efficient than typical 1&quot; fiber glass filters, plus they have the added ability of lasting up to one year. Dupont Filters 4pk ProClear Ultimate Allergen Electrostatic Air Filters. High efficiency filter media collects small dust particles before . Honeywell 16X25 MERV 13 . Specifications. Package of 2. Add to cart. $51.18. Filterbuy 20x25x4 Pleated Air Filters, Replacement for HVAC AC Furnace (MERV 13) New New New.  Honeywell media air cleaners significantly reduce the antigens and allergens re-circulated through your home, providing you greater comfort and piece of mind.  The 25x25x2 Glasfloss Z-Line Carbotron furnace filters are the answer to these along with many other odor issues associated with IAQ (Indoor . Apparel &amp; Accessories.  Proudly Made in the USA. Honeywell FC200E1037, 20&quot; X 25&quot; X 4&quot;, MERV 13, Media Air Filter. 0.3-1.0 Microns. Free standard shipping with $35 orders. ";s:7:"keyword";s:43:"coroline roofing sheets fixing instructions";s:5:"links";s:1782:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=2003-gibson-guitar-catalog">2003 Gibson Guitar Catalog</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=eastern-boundary-of-andhra-pradesh">Eastern Boundary Of Andhra Pradesh</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=things-to-paint-for-your-mom-on-a-canvas">Things To Paint For Your Mom On A Canvas</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=sigma-bonding-in-octahedral-complexes">Sigma Bonding In Octahedral Complexes</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=swedish-medical-records-fax">Swedish Medical Records Fax</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=newman%27s-own-pizza-ingredients">Newman's Own Pizza Ingredients</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=south-park%3A-post-covid-butters">South Park: Post Covid Butters</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=quill-editor-angular-example">Quill-editor Angular Example</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=advantages-of-institutional-corrections">Advantages Of Institutional Corrections</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=how-do-i-make-a-complaint-to-hardee%27s">How Do I Make A Complaint To Hardee's</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=vegetable-quesadilla-recipe">Vegetable Quesadilla Recipe</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=mom-and-kid-activities-near-hamburg">Mom And Kid Activities Near Hamburg</a>,
+";s:7:"expired";i:-1;}

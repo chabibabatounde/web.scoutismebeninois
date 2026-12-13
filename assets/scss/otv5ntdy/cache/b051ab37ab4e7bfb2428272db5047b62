@@ -1,0 +1,367 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:18221:"Lewis is returning after a loss to Ciryl Gane in the interim heavyweight fight in August. featuring a great heavyweight main event between Derrick &quot;The Black Beast&quot; Lewis and Chris Daukaus (and a plethora of other awesome fights).Prelims are already live! Derrick Lewis and Ilir Latifi face off in the first fight of tonight&#x27;s UFC 247 pay-per-view card. His l… Derrick Lewis has been taken the distance his last two times out, but managed to have his hand raised in each of those fights. No. ET also on ESPN+. 7-ranked Chris Daukaus and . Curtis Blaydes Tests Positive for COVID-19, Fight vs. Derrick Lewis Postponed. &quot;The Black Beast&quot; knocked out Chris Daukaus within. Lewis will meet Chris Daukaus in a heavyweight main event Saturday night. Derrick Lewis finally broke the UFC knockout record. Houston&#x27;s own Derrick Lewis will battle it out with unbeaten heavyweight title prospect Ciryl Gane in the five round main event of the UFC 265. (Photo by Chris Unger/Zuffa LLC) By Aashish Kumar. Chris Daukaus via knockout (punches) - Round 1, 3:36; Belal Muhammad def. Both men exchanged blows throughout the first round, with Blaydes landing . A heavyweight clash will bring the curtain down on the UFC &#x27;s 2021 calendar this evening, as Derrick Lewis goes up against Chris Daukaus. UFC scheduled another pay-per-view bout on August 7 between Derrick Lewis and Ciryl Gane at UFC 265 in Houston, Texas. 11 months ago Derrick Lewis (25-7) scored the win over Curtis Blaydes (14-3) in a heavyweight bout at UFC Fight Night. Media UFC 270 Free Fight: Ciryl Gane vs Derrick Lewis. I&#x27;ve put together a preview with odds, predictions, and top picks for Ngannou vs. Gane. Derrick Lewis Says He&#x27;ll Fight Greg Hardy &#x27;I Like Knocking These Wife Beaters Out UFC Fight Night: Lewis vs. Abdurakhimov Dec. 09, 2016 KO/TKO Punches 4 3:42 win. However, Ngannou had just gotten back from a trip to Africa, including his native Cameroon, and wanted a bit more time to prepare. ET on ESPN+ followed by the six-fight main card tentatively scheduled to get started at 7:00 p.m. Lewis will seek to avoid consecutive losses in the promotion after suffering a. Derrick Lewis and Chris Daukaus have their lone faceoff ahead of Saturday&#x27;s UFC Fight Night 199 main event.Visit us on the web: https://mmajunkie.usatoday.co. However, compared to the Poirier-McGregor fight at UFC 264, tonight&#x27;s fight might not look fascinating. UFC 265: LEWIS VS. GANE FIGHT ODDS. Strikes Attempted 1095 25% Grappling accuracy Takedowns Landed 5. Discussion in &#x27;UFC Discussion&#x27; started by Young Calf Kick, Jan 6, 2022. Chris Daukaus Tonight. Derrick Lewis looks for a UFC Heavyweight title shot as he squares off with Aleksei Oleinik in a headlining bout at a UFC Fight Night at the UFC APEX facility in Las Vegas, Nevada on Saturday . Derrick Lewis and undefeated Ciryl Gane are facing off the title at UFC 265 from the Toyota Center in Houston. Derrick Lewis isn&#x27;t worried about world titles, or big pay-per-view main events moving forward, but he does have his sights set on a former champion for his next octagon appearance.. Lewis got . Though the card is built . Tonight at the Toyota Center in Houston, Texas, star heavyweights Derrick Lewis and Ciryl Gane are colliding in the Octagon to determine which man will emerge as the new interim UFC heavyweight champ. Lewis missed out on the heavyweight crown in 2018 when he lost to Daniel Cormier at UFC 230. This event will take place at the Holiday Village Mall tonight, Saturday, January 29, 2022, at 7:00 p.m. . 7-ranked Chris Daukaus and . Derrick Lewis made a statement tonight with his win in an extremely difficult stylistic fight over Curtis Blaydes. Although Gane says he wants to face Jones down the line, he will make a quick turnaround and face Derrick Lewis in the main event of UFC 265 for the interim heavyweight title. Derrick Lewis and Ciryl Gane will collide with an interim UFC heavyweight title on the line in the main event Saturday night on ESPN+ pay-per-view at 10 p.m. Aug 5, 2021. by Adam Lykkesteen. Stats &amp; Records 50% Striking accuracy Sig. The Octagon remains in Nevada for tonight&#x27;s UFC Vegas 45 event, a thirteen-bout fight card headlined by Derrick Lewis vs. Chris Daukaus. Lewis (25-8, 1 no contest) is looking to bounce back from a defeat by Ciryl Gane, who stopped the Texan in the second round in August to claim the interim heavyweight title - setting up a meeting with reigning champion Francis Ngannou in the new year. lewis (25-7 mma, 16-5 ufc), who&#x27;s a 12-time ufc knockout record-holder and who espn calls &quot;one of the best heavyweights of this era,&quot; will fight the undefeated gane (9-0 mma, 6-0 ufc) in tonight&#x27;s. It seemed like only a matter of time before the heavyweight&#x27;s knockout power saw him break records. Lewis has 12 knockouts in the UFC, tying with Matt Brown for the most ever. NAACP President and CEO Derrick Johnson called the Senate vote shameful. UFC 270 . What Time Is the UFC Fight Tonight? Lewis (26-8, 17-6 UFC) drew the curtain 3:36 into Round 1, winning for the fifth time in six appearances. UFC goes advocate to the Separate Star Condition on Saturday, Aug. 7 for UFC 265 with an interim heavyweight title bout on the marquee. . Ultimate Fighting Championship (UFC) Heavyweight strikers Derrick Lewis and Ciryl Gane will clash for the interim title TONIGHT (Sat., Aug. 7, 2021) at UFC 265 from inside Toyota Center in Houston,. The 9-0 fighter is . Don&#x27;t Miss A Second Of UFC Fight Night: Lewis vs Daukaus, Live From The UFC APEX in Las Vegas, Nevada on Saturday, December 18, 2021. Derrick Lewis scores huge knockout after Belal Muhammad dominates Stephen Thompson at UFC Fight Night Heavyweight contender Lewis stopped Chris Daukaus in the first round after Muhammad secured a. A championship opportunity against the winner of Francis Ngannou and Ciryl Gane sounds good, but a fun fight with a former two-time heavyweight champion is even better for Derrick Lewis. Heavyweights Derrick Lewis and Chris Daukaus to headline. Checking in this afternoon to give everyone a heads up about tonight&#x27;s awesome UFC card on ESPN+ (the final one of the year!) LAS VEGAS, NEVADA - AUGUST 08: Derrick Lewis prepares to fight Aleksei Oleinik in their heavyweight fight during the UFC Fight Night event at UFC APEX on August 08, 2020 in Las Vegas, Nevada. Heavyweights will take to the stage to headline UFC 265 in the Houston Toyota Center on August the 7th. UFC Fight Night: Derrick Lewis returns to form in KO of Chris Daukaus; Belal Muhammad makes title push with win over Stephen Thompson play Derrick Lewis wants a title shot, but there&#x27;s a catch (1:29) Lewis was a slight underdog against the more mobile Daukaus, but he showed why he&#x27;s one of the sport&#x27;s most frightening punchers at the UFC Apex in Las Vegas. After winning four straight, Derrick Lewis will look to get back on track after dropping his last fight against Ciryl Gane, in a fight where he looked flat and had just a tough time getting going . The 36-year-old Lewis, with his frightening knockout power, is never far from a shot at the gold, but he will have to get past compatriot Daukaus here to get back in the title conversation. Prior to that setback, &#x27;The Black Beast&#x27; had put together back-to . Facebook Twitter It is time to head advocate to Texas. The main card can be seen on pay-per-view on ESPN+ beginning at 10 p.m. VegasInsider.com. Lewis is installed as the +280 underdog, spelling a $100 bet can net you $280 if &quot;The Black Beast&quot; ends Gane&#x27;s undefeated streak. The loss ended a four-fight winning streak. Dec 18, 2021 at 10:21 pm ET 1 min read Getty Images Derrick Lewis had better things to do than spend 25 minutes in the Octagon on Saturday night. &quot;The Voting Rights Act of 1965 took three attempts to pass into law, so we will continue to fight. Derrick Lewis Jack May 0 0 22 5 1 1 0 0 UFC on FOX: Werdum vs Browne Apr. Derrick Lewis Roy Nelson 0 . But it is not bad either, as many talented fighters geared up to get inside the octagon tonight to show […] The UFC wanted Ngannou to fight Derrick Lewis at UFC 265 at the beginning of August. UFC is reportedly planning a heavyweight clash between Derrick Lewis and Tai Tuivasa at UFC 271 next month. Lewis (26-8 MMA, 17-6 UFC) got back on track after his interim title-fight loss to Ciryl Gane in August when he scored a first-round knockout victory over Daukaus (12-4 MMA, 4-1 UFC) in the matchup. Tonight&#x27;s heavyweight headliner between ranked contenders Curtis Blaydes and Derrick Lewis has been called off due to a positive COVID-19 test with hopes that the fight can be rescheduled in the near future. Strikes Landed 549 Sig. Texan Lewis, 36, carries formidable knockout power and is never far from a shot at the gold, but he will have to overcome compatriot Daukaus here to put himself back in the title conversation.. Derrick Lewis is looking to return to title contention with a win over Chris Daukaus this Saturday at UFC Fight Night. Derrick Lewis, the obvious fan-favorite, is competing for the first time since August when he lost an . UFC Fight Night - Curtis Blaydes vs Derrick Lewis Full Fight Highlights | Heavyweight (UFC 4) in UFC 2/20/2021 fight with Blaydes vs Lewis Live fight in UFC . Ahead of another championship opportunity, Derrick Lewis just wanted to find a way to chill. Ciryl Gane and Houston indigenous Derrick Lewis will proper in the principle incident for the interim strap and a possible shot […] Daukaus. Perfect fight by Gane. UFC Fight Night predictions -- Derrick Lewis vs. Chris Daukaus: Fight card, odds, live stream, start time Expect heavyweight to exchange big power in a ranked fight with UFC title complications on . 3 ranked in the MMA, will go head-to-head with Gane, No. The UFC didn&#x27;t oblige with Ngannou&#x27;s request and went on to book Lewis vs. Ciryl Gane for the interim title. Lewis fought Ciryl Gane for an interim heavyweight title at UFC 265 this past August, but his second . Lewis (25-8, 1 . The event is headlined by a five-round bout in the heavyweight division as Derrick Lewis puts his five-fight win streak on the line against Travis Browne. January 6, 2022 UFC heavyweight contender Derrick Lewis has explained why a fight between him and Stipe Miocic &quot;makes sense&quot;. Lewis (31-8 MMA) will be returning to action for the first time since UFC 265, where he suffered a TKO loss to Ciryl Gane in a fight for the promotions interim heavyweight championship. Ultimate Fighting Championship (UFC) Heavyweight sluggers Derrick Lewis and Chris Daukaus will clash TONIGHT (Sat., Dec. 18, 2021) at UFC Vegas 45 inside UFC Apex in Las Vegas, Nevada. Page 1 of 2 1 2 Next &gt; Young Calf Kick Purple Belt. 4 ranked, who is cruising along a 9-0 record. It will take place on December 18th, 2021, at the UFC Apex facility in Las Vegas, Nevada. The only fighter who can challenge Derrick Lewis for the crown of the best knockout artist of UFC is the current heavyweight champion […] UFC heavyweight Derrick Lewis found a true home in Houston, TX. In a heavyweight bout in the main event, Derrick Lewis and Chris Daukaus meet Saturday at UFC Fight Night 199 - also known as UFC Vegas 45 - at UFC Apex in Enterprise, Nev. Below, we analyze the . If you buy something from an SB Nation link . Lewis is. Derrick Lewis def. Lewis is now the all-time leader in KO . 19, 2014 KO/TKO . UFC Results Tonight: On Saturday night, Derrick Lewis had better things to do than spend 25 minutes in the Octagon. Tonight. . Within minutes of their UFC Fight Night headliner in Las Vegas, &quot;The Black Beast&quot; knocked out Chris Bauhaus. Derrick Lewis and Aleksei Oleinik will each be looking to push himself further up the ranks in the heavyweight division during the main event of UFC Fight Night on Saturday. The early prelims are scheduled to begin at 12am GMT on Sunday morning (Saturday 4pm PT, 6pm CT, 7pm ET), with the . Dayne Fox gives instant analysis to UFC Vegas 45, topped by Derrick Lewis blasting through an upstart Chris Daukaus in a way only Derrick Lewis can. Heavyweight Derrick Lewis returns to his hometown in a matchup against undefeated Ciryl Gane for UFC 265 at the Toyota Center in Houston, Texas. Below, we look at the odds and lines for the UFC 265 Lewis vs. Gane fight card ; be sure to check out our UFC picks and predictions . Derrick James Lewis (born February 7, 1985) is an American professional mixed martial artist, currently competing in the heavyweight division of the Ultimate Fighting Championship (UFC), where he currently holds the record for most knockouts in UFC history.A professional competitor since 2010, Lewis has also competed for Bellator MMA and Legacy FC, where he was the heavyweight champion. Clear skies. UFC 270 will take place on Saturday 22 January at the Honda Center in Anaheim. a Championship Belt from UFC President Dana White after the fight against Derrick Lewis (red gloves) during UFC 265 at Toyota Center. UFC Fight Night: Lewis vs. Daukaus will be the UFC&#x27;s last event of the year. At the top of UFC Fight Night: Lewis vs. Daukaus card, Derrick Lewis (25-8) will take on Chris Daukaus (12-3), each of whom are knockout specialists in the 265lbs division. At UFC 265 in August, Gane defeated Derrick Lewis to win the interim belt, and will now face Ngannou in a heavyweight championship unification bout. Derrick Lewis matches up against Junior Dos Santos in the main event of tonight&#x27;s UFC on ESPN+ 4 at INTRUST Bank Arena in Wichita, Kansas. UFC 270: &quot;Ngannou vs. Gane&quot; will take place Sat., Jan. 22, 2022, inside Honda Center in Houston, Texas, streaming live online . . The UFC&#x27;s 2021 calendar culminates in a heavyweight clash between Derrick Lewis and Chris Daukaus in Las Vegas this evening. No stranger to knockouts himself is Tai &quot;Bam Bam&quot; Tuivasa (+160) , who has shut the lights off on his last four opponents. Details about UFC Fight Night: Hermansson vs. Strickland including fighter profiles, schedule, and where to watch. &quot;Today&#x27;s shameful outcome revealed who stands for and who stands against democracy,&quot; Johnson insisted. Stephen Thompson via unanimous decision (30-25, 30-26, 30-26) UFC 265 Lewis vs Gane Betting Odds. Joined: Feb 3, 2021 Messages: 1,539 Likes Received: 5,510 Location: Rotterdam. Read more » Daukaus (12-4, 4-1 UFC) connected with a slashing right elbow and did what he could to. 2 min read. The UFC closes out its 2021 schedule on Saturday with UFC Fight Night 199, which takes place at the UFC Apex in Las Vegas and streams on ESPN+. ET. Lewis will be heading . LAS VEGAS — Derrick Lewis became the greatest knockout artist in UFC history Saturday when he put Chris Daukaus out in the first round of their heavyweight bout in the main event of UFC . Derrick Lewis is back in the octagon. Saturday night, the last two men to defeat Alexander Volkov finally square off as #2 Curtis Blaydes 14-2 takes on the UFC heavyweight knockout king, #4 Derrick Lewis 24-7. . a Championship Belt from UFC President Dana White after the fight against Derrick Lewis (red gloves) during UFC 265 at Toyota Center. According to Farah Hannoun and Mike Bohn of MMA Junkie, UFC has yet to make the fight . Derrick &quot;The Black Beast&quot; Lewis (-190), the man with the most knockouts in UFC history, will look to add to that record and inch closer to yet another title fight. As of Thursday, BetMGM has Gane slated as the favorite at -350, meaning a $350 bet will land you $100 if the French fighter is victorious Saturday night. Lewis, No. How to watch, buy Derrick Lewis vs. Ciryl Gane on pay-per-view Derrick Lewis defeated Chris Daukaus via first-round knockout in the main event of UFC Fight Night 199 from the Apex facility in Las Vegas on Saturday. Derrick Lewis and Ciryl Gane will collide with an interim UFC heavyweight title on the line in the main event Saturday night on ESPN+ pay-per-view at 10 p.m. The two are also fighting for the opportunity to face champion Francis Ngannou after. The event has an eight-fight preliminary card that starts at 4:00 p.m. He and Dana White both reacted to the big . Before the fight, Lewis spoke about a possible rematch . UFC 265 results: Ciryl Gane claims interim heavyweight title with 3rd-round TKO of Derrick Lewis What channel is UFC 265 on tonight? After his defeat to Ciryl Gane last summer, many fans questioned whether or not Derrick Lewis was closing in on retirement. Welcome to F4WOnline.com&#x27;s live coverage of UFC Fight Night 105: Lewis vs. Browne, emanating from the Scotiabank Centre in Halifax, Nova Scotia, Canada. No. Clear skies. . The night is headlined by a heavyweight bout between the veteran Derrick Lewis and Chris Daukaus. That 10:50 shot was tasty. 75%. Lewis and Blaydes were riding a three and four-fight win streak, respectively. &#x27;Razor&#x27;, who is known for his wrestling background, also has the power in both hands to switch off the lights on anyone in the blink of an eye. Tonight.  Where to watch, start times, Vegas odds and much more… Jump to: How to watch UFC Fight Night: Lewis vs. Daukaus; UFC Fight Night: Start times; The UFC will return to its familiar Apex Centre tonight for the promotion&#x27;s final event of the year. One of the most exciting UFC fighters of all time, Derrick Lewis has managed to cement his legacy as the most devastating knockout artist of all time with 20 KOs and TKOs. Lewis seeks to grab the title after dropping the contest against Daniel Cormier at UFC 230. © Photo by Jeff Bottari/Zuffa LLC Daukaus began. The fight is a pay per view only event being hosted by the ESPN+ streaming service taking place tonight in Anaheim with a live . UFC Fight Night 199 full results. Former UFC heavyweight title challenger Derrick Lewis takes on Chris Daukaus in Las Vegas tonight. UFC Expert. Derrick Lewis and Chris Daukaus faced off in a Heavyweight clash tonight (Sat., Dec. 18, 2021) at UFC Vegas 45 from UFC Apex in Las Vegas, Nevada. Derrick Lewis and Ciryl Gane clash in a heavyweight title fight as the main event. ";s:7:"keyword";s:27:"derrick lewis fight tonight";s:5:"links";s:1897:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=cookie-monster-cookies-for-sale">Cookie Monster Cookies For Sale</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=plastic-water-shut-off-valve-under-sink">Plastic Water Shut Off Valve Under Sink</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=weverse-pob-enhypen-dilemma">Weverse Pob Enhypen Dilemma</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=houses-for-rent-pawnee-city%2C-ne">Houses For Rent Pawnee City, Ne</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=how-many-shoes-did-nike-sell-in-2021">How Many Shoes Did Nike Sell In 2021</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=kaiser-high-school-ranking">Kaiser High School Ranking</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=best-business-owners-policy-insurance">Best Business Owners Policy Insurance</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=vans-nightmare-before-christmas-hoodie">Vans Nightmare Before Christmas Hoodie</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=infant-sweatshirt-wholesale">Infant Sweatshirt Wholesale</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=like-some-morning-hours">Like Some Morning Hours</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=asio4all-no-sound-other-applications">Asio4all No Sound Other Applications</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=1975-technology-inventions">1975 Technology Inventions</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=downtown-fredericton-apartments">Downtown Fredericton Apartments</a>,
+";s:7:"expired";i:-1;}

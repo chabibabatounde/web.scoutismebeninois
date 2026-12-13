@@ -24,9 +24,37 @@
 				<div class="progress-table-wrap">
 					<div class="progress-table">
 							<form action="" method="GET">
-								<input style="margin-top: 20px; width:99%; border:none; padding-bottom:05px; padding-top:05px;	 border-bottom: solid 1px black;"  name="find" placeholder="Saisir la référence">
-				                  <br>
-				                  <br>
+								<input style="margin-top: 20px; width:99%; border:none; padding-bottom:05px; padding-top:05px;	 border-bottom: solid 1px black;"  name="find" placeholder="Saisir sla référence"><br><br>
+
+								<center>
+									<strong>
+										Ou vérifiez par Nom, prénom, et année
+									</strong>
+								</center>
+
+								<br><br>
+
+								<input style="margin-top: 20px; width:99%; border:none; padding-bottom:05px; padding-top:05px;	 border-bottom: solid 1px black;"  name="find" placeholder="Nom">
+
+								<br><br>
+
+								<input style="margin-top: 20px; width:99%; border:none; padding-bottom:05px; padding-top:05px;	 border-bottom: solid 1px black;"  name="find" placeholder="Prénom">
+
+								<br><br>
+
+								<select style="margin-top: 20px; width:99%; border:none; padding-bottom:05px; padding-top:05px;	 border-bottom: solid 1px black;">
+									<option value=""> -- Année de cotisation -- </option>
+				                    <?php
+				                      for ($i=date('Y')+3; $i > 2021; $i--) {
+				                    ?>
+				                    <option value="<?php echo $i ?>"><?php echo $i ?></option>
+				                    <?php
+				                      }
+				                    ?>
+								<select>
+
+								<br><br><br>
+
 			                  	<button type="submit" class="button button-contactForm primary-btn">Vérifier la référence</button>
 							</form>
 						<br>
@@ -81,10 +109,38 @@
 						<h4>Un autre reçu à vérifier?</h4>
 					</center>
 					<form action="" method="GET">
-						<input style="margin-top: 20px; width:99%; border:none; padding-bottom:05px; padding-top:05px;	 border-bottom: solid 1px black;"  name="find" placeholder="Saisir une nouvelle référence">
-		                  <br>
-		                  <br>
-	                  	<button type="submit" class="button button-contactForm primary-btn">Vérifier la référence</button>
+	                  	<input style="margin-top: 20px; width:99%; border:none; padding-bottom:05px; padding-top:05px;	 border-bottom: solid 1px black;"  name="find" placeholder="Saisir sla référence"><br><br>
+
+							<center>
+								<strong>
+									Ou vérifiez par Nom, prénom, et année
+								</strong>
+							</center>
+
+							<br><br>
+
+							<input style="margin-top: 20px; width:99%; border:none; padding-bottom:05px; padding-top:05px;	 border-bottom: solid 1px black;"  name="find" placeholder="Nom">
+
+							<br><br>
+
+							<input style="margin-top: 20px; width:99%; border:none; padding-bottom:05px; padding-top:05px;	 border-bottom: solid 1px black;"  name="find" placeholder="Prénom">
+
+							<br><br>
+
+							<select style="margin-top: 20px; width:99%; border:none; padding-bottom:05px; padding-top:05px;	 border-bottom: solid 1px black;">
+								<option value=""> -- Année de cotisation -- </option>
+			                    <?php
+			                      for ($i=date('Y')+3; $i > 2021; $i--) {
+			                    ?>
+			                    <option value="<?php echo $i ?>"><?php echo $i ?></option>
+			                    <?php
+			                      }
+			                    ?>
+							<select>
+
+							<br><br><br>
+
+		                  	<button type="submit" class="button button-contactForm primary-btn">Vérifier la référence</button>
 					</form>
 			</div>
 			<?php

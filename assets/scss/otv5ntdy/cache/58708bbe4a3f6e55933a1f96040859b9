@@ -1,0 +1,366 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:18917:"Fidelo Carbon Fiber Minimalist Wallet Fidelo is made from the highest quality, Grade 3 Carbon Fiber. Featured Best Selling Alphabetically: A-Z Alphabetically: Z-A Price: Low to High Price: High to Low Date: New to Old Date: Old to New. Columbia Men&#x27;s Leather Extra Capacity Slimfold Wallet. 2. level 1. FIDELO Minimalist Slim Wallets for Men - Powerful Magnetic Money Clip Mens Wallet - RFID . Fidelo Minimalist Wallet for Men - Slim Credit Card Holder RFID Mens Wallets with 3K Carbon Fiber Money Clip Removable Black Leather Case. Carbon Fiber Minimalist Wallet,Money Clip Slim Metal Wallet for Men,RFID Blocking Credit Card Holder 4.4 out of 5 stars 3,113. Also, the wallet has high carbon stainless steel multi-tool, making it one of the most sought-after tactical wallets on the market. Email [email protected] Address 282 King St, Unit 1 Barrie, ON L4N 6L2. What&#x27;s more, this wallet is truly easy to use. Access . The wallet is well designed to be carried in your front or back pockets but can still fit well in your shirt pocket. Men RFID Blocking Minimalist Slim Carbon Fiber Wallets Money Clip Card Holder US. This is not a solicted or paid review. In Stock. TITAN - Navy Blue Aluminum $25.90 USD. In a case style, the Ridge offers great card/cash capacity (1-12 cards) while only coming in at a size of 86 x 54 x 6mm. Correspondingly, what is the best minimalist wallet? View cart for details. 99. View on Amazon(US) Also designed for men, FIDELIO Carbon Fiber Minimalist-Wallet is just right for you if you are tired of bulky wallets. Here is our list with 79 best minimalist wallets: Dango D01 Dapper Wallet. This stylish wallet from FIDELO can hold up to 15 cards as well as cash under the included security band. Fidelo&#x27;s new eclipse minimalist wallets for men is exactly what you&#x27;ve been looking for - we guarantee it. About this item. Get it by Thursday, January 13. One of the things that you will love about this product is that it has a minimalistic look and features a strong construction to ensure that it serves you for a long time. This minimalist carbon fiber wallet is stronger than steel, it&#x27;s totally resilient against scratches and scrapes and will last for years, we mean YEARS, to come. Basics Nomatic Slim Minimalist Wallet. Amazon.ca Rewards Mastercard. Carbon Fiber Wallets. Features 【New Version Minimalist Wallet】: The wallet is made of carbon fiber material which better than alloy.A slim, light body, Fashionable and convenient appearance, RFID blocking protection design.Let everyone be free from the heavy purse strings and suit for everyone Fidelo Carbon Fiber Minimalist Wallet - Slim Credit Card Holder Money Clip Wallets for Men - Designed for Front Pocket EDC &amp; Travel - Light Weight &amp; Compact Size: 3.4&quot; x 2.25&quot; - Includes 4 Cash Bands 734 1 offer from $21.90 Fidelo Carbon Fiber Minimalist Wallet - Slim RFID Credit Card Holder Money Clip for Men 2,279 1 offer from $27.90 Switch up your prestige carbon fiber wallet band color to match the latest trend, season, special event, or outfit. This wallet comes in two categories; the Original and Elite each with slightly different features. Find many great new &amp; used options and get the best deals for FIDELO Carbon Fiber Minimalist Wallet - Slim Credit Card Holder money band at the best online prices at eBay! Leather minimalist wallets can cost more but offer a dressy and traditional look, while nylon wallets can be inexpensive but possibly not last as long. VULKIT Card Holder with Money Pocket Pop Up Wallet RFID Blocking Slim Metal Bank Card Case Holds 5 Cards and Notes(Black) Quick View Leather RFID Minimalist Wallet - Wallets for Men with Slim Pop-up Card Holder. The wallet is light, secure and can carry 6 credit cards and 7-10 . Find helpful customer reviews and review ratings for FIDELO Carbon Fiber Minimalist Wallet - Slim RFID Credit Card Holder Money Clip for Men (Prestige &quot;3K&quot;) at Amazon.com. Designed from two forged carbon fiber plates, this wallet also has four interchangeable and resilient money clip bands that allow picking different shades - think blue, light gray, grey, and black. Quantity: 2 or more for $13.50/ea. FIDELO Carbon Fiber Minimalist Wallet - RFID Slim Wallets for Men Sale FIDELO PRESTIGE - Matte Finish 3K Carbon Fiber $24.90 USD $37.90 USD You save: 34% ( $13.00 USD ) Video unavailable Playback on other websites has been disabled by the video owner. HYBRID WALLET &amp; CASE - Rustic Brown Leather $38.90 USD. ECLIPSE SOLO - 3K Carbon Fiber / Black. Why? PRESTIGE - Matte Finish 3K Carbon Fiber $24.90 USD $37.90 USD. 9. Quick View. Harber London Bifold Wallet with RFID protection. $13.50/ea. DITCH THAT BULKY, BACK BREAKING WALLET. In stock. I would recommend this wallet with no hesitations.&quot; All FIDELO wallets come with a 100% Satisfaction Money Back Guarantee so you can buy with confidence! Rating: 4.4 / 5(544) In my opinion, this is the perfect wallet for those guys who hold many cards but do not want to carry a bulky wallet. QUALITY: Aerospace Grade Aluminum, Top Grain Leather with Premium Stitching, Genuine 3K Carbon Fiber amp; POM . TITAN - Gray Aluminum. $42.99 - $46.99 #18. . Bulk savings: Buy 1. Amazon Currency Converter. Condition: New with tags. Ditch that bulky, back breaking wallet - Upgrade with our versatile hybrid slim wallets for men. $54.03. Best Slim: FIDELO Carbon Fiber Wallet with Money Clip. Free shipping Free shipping Free shipping. COVID-19 and Amazon. Fidelo Minimalist Wallets Card Wallet - Hybrid RFID Wallets for Men Slim Wallet . FIDELO Carbon Fiber Minimalist Wallet - Slim RFID Credit Card Holder Money Clip for Men (Prestige &quot;3K&quot;) $35.99. Fidelo Carbon Fiber Minimalist Wallet Best Carbon Fiber Front Pocket Wallet. Tile Slim (2020) 1-Pack - Slim &amp; Sleek Bluetooth Tracker, Item Locator and Finder for Wallets, Passports and Electronic Devices and More; Waterproof with Built-in 3 Year Battery. Compact design holds everything you need securely - incredibly slim RFID rigid card wallet. Bulk savings: Buy 1. Made in the USA, this ultramodern minimalist wallet comes fully equipped with features such as CNC&#x27;d aerospace aluminum material, mil-spec bolts, genuine leather, durable silicone band and it weighs 3.4 ounces. Buy it now. ★ Order your FIDELO PRESTIGE MINIMALIST WALLET TODAY on Amazon.com. Boonsworth. Nylon lining. Buy FIDELO Carbon FIber Minimalist Wallet - Mens Slim Wallet Credit Card Holder Money Clip with 4 Cash Bands - Front Pocket RFID Blocking Wallets for Men online on Amazon.ae at best prices. The Fidelo Wallet is an unusual looking wallet down to its vibrant color palette and use of materials not normally seen in everyday wallets. All Carbon Fiber Wallets. FIDELO Carbon Fiber Minimalist-Slim-Wallet is designed with the RFID Blocking technology to block signals that can render the information within your cards accessible to unauthorized individuals. FIDELO Minimalist Wallet for Men - Slim Credit Card Holder RFID Mens Wallets and Leather Case (A. The Fidelo Prestige is the only carbon fiber card holder (or any wallet, for that matter) that comes with 3 extra money bands.When is the last chance you had to color coordinate your wallet with what you&#x27;re wearing? In stock. Carbon Fiber Wallet, ARW Metal Money Clip Wallet, RFID Blocking Minimalist Wallet for Men 4.8 out of 5 stars 17 FIDELO Carbon Fiber Minimalist Wallet - Slim RFID Credit Card Holder Money Clip for Men (Prestige &quot;3K&quot;) Behold the Fidelo Carbon Fiber Minimalist Wallet, which is an excellent minimalist RFID wallet. (prestige minimalist wallet plates not included). If you fumble with cards often, then the Fidelo Carbon Fiber Minimalist Wallet is for, due to its ability to hold up to 15 cards, in addition to a band that can double as a money holder. Watch on YouTube Watch on Fabric Type: 3K carbon fiber &quot;matte finish&quot; (genuine). Add to cart. With its 3k carbon fiber material, this slim wallet is both durable and fashionable. Add to cart. Back to top. FREE Delivery. $15.00/ea. Buy FIDELO Carbon Fiber Minimalist Wallet - Slim RFID Credit Card Holder Money Clip for Men online at best price at Desertcart. It&#x27;s very slimmer than the classic leather wallet but it has a very large capacity for holding cards. Tuesday 10am - 5pm; Wednesday 10am - 5pm; Thursday 10am - 5pm; Friday 10am - 5pm; It is light, modern, and it looks like a wallet that is meant for the everyday styles of any type of men&#x27;s fashion. Metal Wallets. Currently unavailable. This model also has various eye-catching features. Free shipping for many products! S$45.22. ECLIPSE Minimalist Wallet Kit - 3 IN 1 $61.90 USD $89.90 USD. It also comes in a range of different designs meaning you can choose one that best meets your individual . Hours Tue-Sat 10am-5pm. Crazy horse leather: top-quality leather, wax treated &amp; water-resistant. Therefore, the Fidelo RFID Wallet is the ultimate choice for customers worldwide with the Rugged Material and Pockt Slim Minimalist, respectively, for a more diversified selection suitable for men of all ages. Let Us Help You. This compact 100% genuine 3k carbon fiber cardholder is only 2.25 x 3.4 x .36 inches. The minimalist wallet of the Fidelo is among the dream one which you purchase for yourself and friends. And its no surprise, given this wallet&#x27;s pedigree. All Carbon Fiber Wallets Best Seller Eclipse Hybrid Prestige RFID Protection. If you want something similar to the ridge but budget friendly, look at a carbon fiber minimalist wallet from &quot;Widely Quality&quot;. Fidelo Minimalist Wallets Card Wallet - Hybrid RFID Wallets for Men Slim Wallet: 9.6: Check Price on Amazon: 3: Minimalist Wallet for Men RFID Blocking Aluminum Wallet Carbon Fiber Card Case Metal Wallet Minimalist Front Pocket Card Holder Cash Strap Mens Wallet (Army Green) 9.6: Check Price on Amazon: 4 Fidelo Minimalist Wallets Card Wallet - Hybrid RFID Wallets for Men Slim Wallet: 9.6: Buy Now on Amazon: 3: Minimalist Wallet for Men RFID Blocking Aluminum Wallet Carbon Fiber Card Case Metal Wallet Minimalist Front Pocket Card Holder Cash Strap Mens Wallet (Army Green) 9.6: Buy Now on Amazon: 4 Crafted to be lightweight &amp; compact; aluminum wallet (up to 7 smooth cards &amp; 10 bills / 1.7 oz / 4.3 x 2.6 x 0.32 inches), removable case (up to 4 cards or 2 cards . Featuring two forged carbon fiber plates, this wallet features four resilient and interchangeable money clip bands, and that too in different colors - black, grey, light gray, and blue! Fits great in any pocket with zero bulk. Bryker Hyde Slim Minimalist Wallet. 99. Crafted to be lightweight &amp; compact; genuine 3K carbon fiber wallet (up to 7 smooth cards &amp; 10 bills / 1.3 oz / 4.3 x 2.6 x 0.32 inches), removable case (up to 2 cards &amp; 15 bills / 1.4 oz / 4.3 x 2.9 x 1.0 inches). The Fidelo Prestige minimalist men&#x27;s wallet is crafted from a 3k carbon fiber material. $ 41. Ekster Parliament - Slim Leather Wallet - RFID Blocking - Quick Card Access (Classic Brown) S$121.03. Because it is consistently one of the best-selling wallets on Amazon and has well over 1500 overwhelmingly positive reviews. Bought this for myself on Amazon. More payment options. Available for a mighty reasonable price tag of just $59.50, these great looking and supremely functional Fidelo Minimalist Wallets have a decidedly stealthy aesthetic and they couldn&#x27;t be more versatile. Qty. Fast and free shipping free returns cash on delivery available on eligible purchase. Crafted to be lightweight &amp; compact; aluminum wallet (up to 7 smooth cards &amp; 10 bills / 1.7 oz / 4.3 x 2.6 x 0.32 inches), removable case (up to 4 cards or 2 cards &amp; 10 bills / 0.8 oz / 4.3 x 2.9 x 0.5 inches). Fidelo Minimalist Wallets Card Wallet - Hybrid RFID Wallets for Men Slim Wallet: 9.6: Check Price on Amazon: 3: Minimalist Wallet for Men RFID Blocking Aluminum Wallet Carbon Fiber Card Case Metal Wallet Minimalist Front Pocket Card Holder Cash Strap Mens Wallet (Army Green) 9.6: Check Price on Amazon: 4 Fidelo Carbon Fiber Minimalist Wallet - Slim RFID Credit Card Holder Money Clip for Men 2,401 ratings | 59 answered questions $32.99 &amp; FREE Returns Style: A Prestige 3k Carbon Fiber Wallet + 4 Ba. This item: FIDELO Carbon Fiber Minimalist Wallet - Slim RFID Credit Card Holder Money Clip for Men. Includes 3 bands. This minimalist wallet uses a simple, straightforward design with two genuine 3K carbon fiber panels . Best Carbon fiber: Fidelo Carbon Fiber Credit Card Wallet with Money Clip. Each purchase has a 3-in-1 design with a Stealth Black, Gun Metal Gray &amp; Genuine 3K Carbon Fiber scratch and fingerprint resistant . $13.50/ea. Wasn&#x27;t for me, very hard to get cards in and out. Snap closure. View on Amazon(US) If you want to slim your wallet and to carry a few cards each day, the Fidelo Carbon Fiber Minimalist Wallet is another good choice. Notify me when this product is available: Qty. Condition: New with tags. FIDELO Carbon Fiber Minimalist Wallet Slim Credit Card Holder Money Clip for men. 4.6 out of 5 stars 370. The wallet measures only 3.6 inches by 2.25 inches, which means that it will protect your cards and remain invisible when inside your front pocket. Its superior ultra-modern design makes it strong despite the small size. FIDELO Carbon Fiber Minimalist Wallet - Slim RFID Blocking Front Pocket Credit Card Holder Money Clip . The Fidelo is one of the best carbon fiber front pocket wallets 2019 and we&#x27;d highly recommend it if you are looking for a minimalist wallet that you won&#x27;t need to replace soon. HYBRID WALLET &amp; CASE - Desert Tanned Leather $38.90 USD. In stock. FIDELO Carbon Fiber Minimalist Wallet. Contact Info: Name: Jenna Parker Email: Send Email Shop with Points. Fidelo Carbon Fiber Minimalist Wallet - Slim RFID Credit Card Holder Money Clip for Men - A. Prestige 3K Carbon Fiber Wallet + 4 Bands Game changer - superior ultra-modern thin design is extremely strong and minimal. That&#x27;s going the extra mile, man. Sold by FIDELO and ships from Amazon Fulfillment. Fidelo Minimalist Wallets Card Wallet - Hybrid RFID Wallets for Men Slim Wallet: 9.6: Buy Now on Amazon: 3: Minimalist Wallet for Men RFID Blocking Aluminum Wallet Carbon Fiber Card Case Metal Wallet Minimalist Front Pocket Card Holder Cash Strap Mens Wallet (Army Green) 9.6: Buy Now on Amazon: 4 Lightweight &amp; stronger than steel. From The Manufacturer HYBRID WALLET &amp; CASE - Desert Tan Top Grain Leather. Free shipping Free shipping Free shipping. Quick look. Apart from assuring you the protection of your cards, this wallet is simple to use, making your life simple and fulfilling. FIDELO Carbon Fiber Minimalist Wallet Slim Credit Card Holder Money Clip for men. Classy Pick Ekster Parliament - Slim Leather Wallet - RFID Blocking - Quick Card Access ★ Order your FIDELO MINIMALIST WALLET TODAY on Amazon.com. $15.00/ea. The tough 3K carbon fiber weave is impressively strong and durable.  Fidelo Minimalist Wallets Card Wallet - Hybrid RFID Wallets for Men Slim Wallet 13,736 $38 90 $44.90 Extra 20% off with coupon (some sizes/colors) FREE Shipping by Amazon This smart wallet is lightweight yet durable and will stand up to daily wear and tear. Leather Wallets. Hours of Operation. FIDELO carbon fiber wallet is all you need to put a smile on your man&#x27;s face. The FIDELO Carbon Fiber Minimalists Wallet - Slim Credit Card Holder Money Clip Wallet For Men is a good choice for anyone who would want to slim down form the traditional fat wallets. FIDELO Carbon Fiber Minimalist Wallet - Slim RFID Credit Card Holder Money Clip for Men (Prestige 3K) Game changer - superior ultra-modern thin design is extremely strong and minimal. The FIDELO Carbon Fiber Minimalist Wallet is one of the most popular products on this list of the best carbon fiber wallets. 8. Fidelo Carbon Fiber Minimalist Wallet - Slim Credit Card Holder Money Clip Wallets for Men - Designed for Front Pocket EDC &amp; Travel - Light Weight &amp; Compact Size: 3.4&quot; x 2.25&quot; - Includes 4 Cash Bands at Amazon Men&#x27;s Clothing store Clothing, Shoes &amp; Jewelry › Men › Accessories › Wallets, Card Cases &amp; Money Organizers › Wallets Visit the Fidelo Store HURRY - Limited Time: INSTANT $2 OFF COUPON + 10% OFF DISCOUNT CODE: GMXSVP77Claim Now @. Buy 2. Buy 2. FIDELO CARBON FIBER MINIMALIST WALLET CARD HOLDER/MONEY CLIP. PRESTIGE - Matte Finish 3K Carbon Fiber. Quick View. Plus, it comes with four security bands to give you a choice of colors to use or a spare if you ever misplace one. Improves EDC (every day carry) of your credit cards, cash, receipts, id, etc. Login; Search. ECLIPSE WALLETS. $15.00. This is not only due to its affordable price. 6. It is a superior ultra-modern product with a thin design to enhance privacy and boost portability. It&#x27;s exterior is made up of Carbon Fiber Plates that are shaped identical to a credit/debit card with the exception of a cutout at the bottom for easier access to cash and cards. 6. In our analysis, the FIDELO FIDELO Slim RFID Minimalist Wallet placed 5th when we looked at the top 8 products in the category. This listing has ended! 2 available / 6 sold. FIDELO Carbon FIber Minimalist Wallet. Just picked one up on amazon and came with a key bar knockoff for $30. We don&#x27;t know when or if this item will be back in stock. Those who want a wallet with a little bit of personality will appreciate the Fidelo Prestige. Pros Holds. FREE Shipping. Item Information. Related: The 10 Best Carbon Fiber Wallet for Men. Fidelo Minimalist Wallet for Men - Slim Credit Card Holder RFID Mens Wallets with 3K Carbon Fiber Money Clip Removable Black Leather Case 838 2 offers from $49.99 ROSSM Slim Minimalist Front Pocket RFID Blocking Carbon Fiber Metal Wallets for Men with Cash Strap 2,750 5 offers from $29.99 FLY PHOENIX Minimalist Slim Carbon Fiber Wallet Men&#x27;s with Money Strap and RFID Blocking Front Pocket (One Size, Black) 4.0 out of 5 stars 87 1 offer from £20.00 This model consists of two 3K carbon fiber plates that are held together by a fold . SIZE: Wallet 4.3 x 2.6 x .32 inches, Leather Case 2.9 x 4.3 x 0.5 inches. $19.99 #32. And the wallet of your choice should be FIDELO-Carbon Fiber-Minimalist Wallet. Add to cart. Brand: Fidelo Color: Black Features: Ditch that bulky, back breaking wallet - Upgrade with our versatile hybrid slim wallets for men. Read honest and unbiased product reviews from our users. Fidelo&#x27;s credo is Be minimal, be free.At just 1 ounce in weight, this card holder is super light, but still 5 times stronger than steel! Click here to see description. I&#x27;ve tried the fidelo carbon fiber one. Ships from and sold by Amazon US. . The Ridge is a minimalist carbon fiber wallet that integrates great functionality into an attractive durable design. ";s:7:"keyword";s:37:"fidelo carbon fiber minimalist wallet";s:5:"links";s:1752:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=plumbers-supply-co-louisville%2C-ky">Plumbers Supply Co Louisville, Ky</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=gardein-fishless-fish">Gardein Fishless Fish</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=bilateral-optic-neuritis-symptoms">Bilateral Optic Neuritis Symptoms</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=closest-casino-to-west-palm-beach">Closest Casino To West Palm Beach</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=spaghetti-squash-with-shrimp">Spaghetti Squash With Shrimp</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=roosterfish-happy-hour">Roosterfish Happy Hour</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=thanksgiving-math-coloring-worksheets">Thanksgiving Math Coloring Worksheets</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=transworld-halloween-animatronics">Transworld Halloween Animatronics</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=jameel-disu-biography">Jameel Disu Biography</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=colorado-attorney-general-office-phone-number">Colorado Attorney General Office Phone Number</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=is-chickpea-pasta-starchy">Is Chickpea Pasta Starchy</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=homemade-mac-and-cheese-that-tastes-like-boxed">Homemade Mac And Cheese That Tastes Like Boxed</a>,
+";s:7:"expired";i:-1;}

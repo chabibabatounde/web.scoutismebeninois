@@ -1,0 +1,367 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:21833:"In the movie “Groundhog Day,” Phil Connors wakes up these words when his clock radio goes off at six o’clock in the morning. 2. I just don’t seem to be able to help myself. "More time to build snowmen. Although, according to what I've read, the makers of that film didn't intend it, the movie Groundhog Day is a wonderful metaphor for reincarnation. Punxsutawney held its first Groundhog Day in the United States in the 1800s. The radio is always playing "I Got You Babe" by Sonny and Cher, followed by a pair of annoying radio announcers who say, RADIO HOSTS: Okay, campers, rise and shine! Groundhog Day is a 1993 American fantasy comedy film directed by Harold Ramis and written by Ramis and Danny Rubin.It stars Bill Murray, Andie MacDowell and Chris Elliott.Murray portrays Phil Connors, a cynical television weatherman covering the annual Groundhog Day event in Punxsutawney, Pennsylvania, who becomes trapped in a time loop, forcing him to relive February … Voila! But there is an interesting coincidence if the decimal is dropped: 33,988 days works out to precisely 93 years and 43 days, minus a minute. When he hears them say it is Groundhog Day, he looks out the window to see there is no snow on the ground. Twitter, go! Groundhog Day is a 1993 American fantasy comedy film directed by Harold Ramis and written by Ramis and Danny Rubin.It stars Bill Murray, Andie MacDowell and Chris Elliott.Murray portrays Phil Connors, a cynical television weatherman covering the annual Groundhog Day event in Punxsutawney, Pennsylvania, who becomes trapped in a time loop, forcing him to relive … Groundhog Day is a well-loved 1993 film that massively popularized the time loop trope; with Bill Murray at his deadpan best and a much-lauded script, the film is considered a modern classic.. Phil Connors (Murray), an arrogant and smarmy weatherman for a local TV news station in Pittsburgh, his new producer Rita Hanson (Andie MacDowell), and cameraman Larry (Chris Elliott) go to … 6 Books to Celebrate Groundhog Day. OK, readers, rise and shine — Sonny and Cher are on the radio! And the next day is again February 2. If it is a sunny day and the groundhog sees its shadow, six more weeks of wintry weather are predicted. every day. Unlike the Easter bunny, he keeps his dirty paws outside. June 10, 2020, 9:44 PM UTC. - Across America, US - Punxsutawney Phil will still look for his shadow on Gobbler's Knob, but without thousands of tourists. Folklore states: "If the day is bright and clear there'll be two winters in the year." It’s one of the United States’s oldest traditions, … Enter your Book Clubs order. What does the radio announcer say in Groundhog Day? The movie Groundhog Day (1993) is a dramatic comedy about a man stuck in the same day, over and over again, and it offers some existential clues of how to find a way out of this repetitive hell we are living, or at least how to make the most of it. Bill Murray puts down a pitcher of coffee with Andie MacDowell in a scene from the film 'Groundhog Day', 1993. And how does he know so quickly? It's fun to say "Punxsutawney". The lowest high temperature observed was 1 below in 1971. The film is a comedy about a man who lives the same day over and over again. In the film Groundhog Day eternal return is the fate suffered by the main character. From January 1, 1900 (and not counting "leap days"), 93 years and 43 days ends on February 12, 1993 - the day "Groundhog Day" was released in theaters. It’s a simple question but a good one: How would you act if there … It refers to some of the mourners of Tammuz when talking about other nations, but … Book List. Every morning he awakes to the same song on the radio, the same conversations in the same bed and breakfast, the same weather, and the same events. Groundhog Day (Day Two) Click to Listen to the Show (24 MB MP3) I liked this picture too much not to put it up. Nothing he does has any consequence at all beyond the end of that day—whenever that is. Clymer Freas, a local newspaper editor, came up with the idea, selling a group of businessmen and groundhog hunters collectively known as the Punxsutawney Groundhog Club. Every time he wakes up it's Groundhog Day again, and people always say the same things and do the same things over and over, and he's the only one who is aware of the infinite repetition and who is capable of doing things differently. For our latest Weekend Watch, we asked you to check out … So download Groundhog Day, read it, and join in the conversation. Groundhog Day is celebrated on February 2, and the next morning when Phil Connors wakes up he is reliving February 2nd. So, if you cannot make this year’s celebration, or are coming here to be with Phil and his followers, you will want to get this Commemorative Coin while supplies last! To provide a smidge more detail, the movie Groundhog Day is about a man reliving the same day over and over and over. [1] No matter what he does, his alarm goes off at 6:00 a.m. sharp. How Groundhog Day changed my life Read more Members of Phil’s “inner circle” woke the groundhog at 7.25am at Gobbler’s Knob in Punxsutawney, Pennsylvania , to see if he would see his shadow. Check out what other weather professionals have to say about Groundhog Day: "Groundhog Day is a way for people to embrace the winter. Groundhog Day (Pennsylvania German: Grund'sau dåk, Grundsaudaag, Grundsow Dawg, Murmeltiertag; Nova Scotia: Daks Day) is a popular North American tradition observed in the United States and Canada on February 2. Phil, a TV weatherman played by Bill Murray, finds himself trapped in a time-loop re-living exactly the same day. What is the special world? (Just kidding about that last part.) 6:00 AM . If you have to miss work due to illness, do you call IN sick or call OUT … Groundhog Day February 2nd 2 Is My Birthday T-Shirt, Groundhogs Lovers Gift, Groundhog Day Tees, Cute Woodchucks, Ground Hog Marmots Present Ad by QualityAppearance Ad from shop QualityAppearance QualityAppearance From shop QualityAppearance It always leaves me feeling inspired. First Phil has already (before the film begins) refused the call to growth and maturity. Book List. Learn more. The Groundhog Day tradition in Sun Prairie, Wisconsin dates back to 1948, when Wisconsin celebrated its … Columbia Pictures/Getty Images. I Got You Babe . Also asked, what does the radio say in Groundhog Day? 4. The clock itself is … Beside above, what Groundhog Day song wakes up Bill Murray? Music, polka dancers, puppet show, lots of coffee, VIP celebrities and more. Punxsutawney, Pennsylvania, held its first official Groundhog Day celebration on February 2, 1887. He wakes up the next day to find he has to relive February 2 all over again. 6. woodchucks) to emerge from their hallowed holes nationwide to scope out their shadow and decide whether spring is on the horizon or if we’re getting six more weeks of winter. Groundhog Day Storm . 4. When egotistical weatherman Phil Connors gets trapped in a time loop in Punxsutawney, Pennsylvania, he gets drunk, steals money, manipulates women, binges on breakfast food, plays God… and finally grows up. Groundhog Day is a story of self-awareness, self-improvement and ultimately self-transformation. That was the news that got Groundhog Day out to the people,” Dereume said. It’s a day when townsfolk in Punxsutawney, Pennsylvania, gather in Gobbler’s Knob to watch as an unsuspecting furry marmot is plucked from his burrow to predict the weather for the rest of the winter. The Test of Time: Why Groundhog Day is a Comedy Classic that will never age. How to use ex nihilo in a sentence. Greta the Groundhog made her debut at the State Park's 12th annual Groundhog Day event. The day revolves around a ceremony which is held at day break at a place in Punxsatawney called Gobbler’s Knob (yes, really). No matter what he does during the day—rob an armored car, seduce a local resident, even kill himself—the same day If a rodent can bring us an early spring, more power … The numbers sound as if they might have been put out by the local radio station...The difficulty is not so much that none of the tunes are memorable: not one is disturbing I can say clearly: Do not be confused by the ongoing legal battles. He alone remembers that we’ve lived this day already. Groundhog Day is a popular tradition in the United States and Canada. Groundhog Day A narcissistic TV weatherman, along with his attractive-but-distant producer and mawkish cameraman, is sent to report on Groundhog Day in the small town of Punxsutawney, where he finds himself repeating the same day over and over. Beside above, what time does the alarm go off in Groundhog Day? I know she doesnt MEAN to abuse me. As a Countdown to Groundhog Day, the Inner Circle is offering its 2022 Limited Edition Coin, regularly $14.50, now $10.50 during the Special. Plus it was tagged “groundhog.” (Perhaps they’re … It derives from the Pennsylvania Dutch superstition that if a groundhog emerges from its burrow on this day and sees its shadow due to clear weather, … Additionally, which song plays each and every time Bill Murray's alarm clock goes off in the film Groundhog Day? It takes him a few days to figure out what is happening and each … Groundhog Day: What Say You, Punxsutawney Phil, On Winter's End? Groundhog Day has been celebrated on Gobblers Knob in Punxsutawney, Pennsylvania each year on February 2nd since 1887. Why does Phil get stuck in Groundhog Day? The Clock Radio. April 21, 2020. It never improves. In this well-known movie, Phil Connors (Bill Murray) discovers that his life doesn’t mean anything. In a coverage of Groundhog Day in the town of Punxsutawney, a blizzard shuts down the roads on the way back to Pittsburgh and the TV crew is forced to stay in the town. On February 2, Phil awakens at his Punxsutawney bed and breakfast to Sonny & Cher's "I Got You Babe" on the clock radio and the declaration, "It's Groundhog Day!" He tapes a half-hearted report on Punxsutawney Phil and the town's festivities. Hereof, what is the song in Groundhog Day? Every day, Phil Connors wakes up in his bed only to realize that it's Groundhog Day all over again. Over time, the clock radio becomes a sort of Doomsday bell, endlessly signaling to Phil that he has failed to escape the endless cycle of Groundhog Days. Groundhog day definition, February 2, in most parts of the U.S., the day on which, according to legend, the groundhog first emerges from hibernation. I know that is not what is happening. At Bangor, the warmest Groundhog Day was in 1976 when the high temperature was 54 degrees. "More time to build snowmen. For Connors, Groundhog Day begins each morning at 6:00 A.M., when he wakes up in his room in a Victorian bed and breakfast. Groundhog Day is celebrated every year on February 2. What does a groundhog have to do with weather? We explain. Groundhog Day is celebrated every year on February 2, and in 2022, it falls on Wednesday. Feb. 2 has become synonymous with Groundhog Day, growing into a mid-winter holiday of sorts, with countless stories, blogs, media hype, and even this article. Groundhog Day is one of my favorite film love stories, with a rare protagonist: an unlikable one who goes through a major character arc because of the crucible of love (and with a little help from the weather gods). Finally, the Groundhog Day script is here for all you quotes spouting fans of the movie starring Bill Murray and Andie McDowell. In the early 1990s, Groundhog Day started to gain some traction across the country, and more people started to learn about small-town Punxsutawney. depressed. I Got You Babe.  20 Books to Celebrate Valentine's Day in Class. The story charts Phil’s development over the course of thousands of repeated February 2nds. A crowd of upwards of 30,000 people spent a night of revelry awaiting the sunrise and the groundhog’s exit from his winter den. Groundhog Day is observed every February 2 in the United States. Groundhog Day! The basic idea is that for on-location TV weatherman Phil Connors, the same Groundhog Day, February 2, in Punxsutawney keeps repeating. Books to Celebrate the 100th Day of School. Organizers say Grady was 60-percent accurate on his forecast predictions. In the movie “Groundhog Day,” Phil Connors wakes up these words when his clock radio goes off at six o’clock in the morning. The annual Groundhog Day Breakfast has become a special tradition for Balzac area residents. The groundhog says early spring, which would be nice if groundhogs could predict weather Punxsutawney Phil delivered good news on Groundhog Day. Change the Bulb. Groundhog Day is the classic film we now live every single day The film Groundhog Day was released in 1993, and nearly 30 years later it’s as relevant as ever. What does the radio say in Groundhog Day? I Got You Babe . It demonstrates both types of the Call Refused. The sniffles are affecting most people this year. I like to watch it every so often. Yesterday was Groundhog Day, and it reminded me of that popular movie with Bill Murray--one of my all-time favorites. The radio is playing the same record, the blizzard comes again, he can’t leave Punxatawny. Find 13 ways to say ATMOSPHERIC, along with antonyms, related words, and example sentences at Thesaurus.com, the world's most trusted free thesaurus. - Across America, US - Punxsutawney Phil will still look for his shadow on Gobbler's Knob, but without thousands of tourists. Over time, the clock radio becomes a sort of Doomsday bell, endlessly signaling to Phil that he has failed to escape the endless cycle of Groundhog Days. Live like there’s no tomorrow. All I can say about 'Groundhog Day' without ambivalence is that Karl’s performance is one that nobody should miss." Then, maybe by Groundhog Day 2022, on Feb. 2, we’d all awaken in a better place. Likewise, what hit song plays on the radio alarm clock in the movie Groundhog Day? Feb. 1 marks Apuknajit, which is 'like the Mi'kmaw version of Groundhog Day' "That means six more weeks of possible snow days, kids," Cox said. I Got You Babe. If the Groundhog could talk, what would he say? I watch it every year. The bulb inside the alarm clock is meant to last 5-8 years. Every year on the 2nd of February, we use a groundhog to maybe shine the light on the science of predicting the weather for the remainder of … On February 2, Phil awakens at his Punxsutawney bed and breakfast to Sonny & Cher's "I Got You Babe" on the clock radio and the declaration, "It's Groundhog Day!" Groundhog Day: What Say You, Punxsutawney Phil, On Winter's End? : GROUNDHOG DAY! Correspondingly, what hit song played on the radio alarm clock in the movie Groundhog Day? Find out with this quiz! “There was no social media back then. Book List. Groundhog Day definition: 1. in the US, 2 February, which, according to an old story, is the day the groundhog wakes up after…. He wakes up the next day, and the day after, and the day after that without making any progress. For Part 2 on structure, go here. As they used to say on radio: "The Shadow knows". Save On Popular Titles for Your Classroom Library. He can’t get on with his life. “But the big question on everyone’s lips”, they say, “is: will Phil see a shadow?” The presenters go on to announce that it’s Groundhog Day, and Phil looks wearily out of the window as they do impressions of the groundhog. Nobody else does anything different. WED, FEB 2, 2022 at 8:30AM sharp – GROUNDHOG DAY: Potomac Phil, the National Groundhog, will make an appearance and offer weather and political predictions. The first recorded contact with Balzac Billy was in 1978, by CFAC radio. Phil does not transform his character through … How well do you remember the film? Phil will let us know whether to expect six more weeks of winter or an early spring. Along with being a time loop story, an alternate reality story, and a high-concept comedy, it’s a great example of a male redemption story which also manages to … Whatever he does during the day he finds that he wakes up at exactly the same time in the same bed with the same song playing on the radio. Imprisonment, kidnapping the groundhog, flirting with every single woman in town and even suicide attempts don’t work- he’ll always find himself waking up to the radio at 6:00. Raise Classroom Funds. Sometimes life can feel like Groundhog Day as we continue to create the events of our past in our current time. The radio is always playing "I Got You Babe" by Sonny and Cher, followed by a pair of annoying radio announcers who say, by Ashley AustrewWhen you hear the phrases calling out and calling in, you probably picture someone taking a sick day at their job. The weather lore goes to say that if the groundhog sees his shadow, six more weeks of winter is on the horizon. I like to watch it every so often. In this well-known movie, Phil Connors (Bill Murray) discovers that his life doesn’t mean anything. But it feels like mental torment dealing with the autism. every day. Sonny and Cher are on the radio singing “I Got You Babe,” and it is still Groundhog Day. It's a day for the world-famous Punxsutawney Phil and other groundhogs (a.k.a. I just don’t seem to be able to help myself. Groundhog Day is observed every February 2 in the United States. He was called Br'er Groundhog prior to being known as Phil. I will watch Groundhog Day again on Saturday. We were gripping onto newspapers, radio and television. Over time, the clock radio becomes a sort of Doomsday bell, endlessly signaling to Phil that he has failed to escape the endless cycle of Groundhog Days. Time, Identity & Free Will The Metaphysics of Groundhog Day Lawrence Crocker says it’s about time, and personal identity, and free will.. Yesterday was Groundhog Day, and it reminded me of that popular movie with Bill Murray--one of my all-time favorites. Groundhog Day is celebrated every year on February 2, and in 2022, it falls on Wednesday. (Just kidding about that last part.) 104 of 150 found this interesting. I know, I know, I still need to get the cast names in there and I'll be eternally tweaking it, so if you have any corrections, feel … Second D.J. I Got You Babe . Every year on Feb. 2, our furry foe friend is waking up to millions of fans around 7:20 a.m., just outside of Gobbler’s Knob in Punxsutawney, Pennsylvania. I Got You Babe The radio is always playing “I Got You Babe” by Sonny and Cher, followed by a pair of annoying radio announcers who say, RADIO HOSTS: Okay, campers, rise and shine ! Valentine's Day is too depressing for nerds. We can see this especially in the way Harold Ramis at one point makes the number of the clock look huge and the sound of its numbers flipping over (this was before digital clocks) echo. Today, over 20,000 fans come to Punxsutawney, Pennsylvania on Groundhog Day. For Part 1, a general discussion of the script, go here. January 31, 2014 at 8:01 am. Although, according to what I've read, the makers of that film didn't intend it, the movie Groundhog Day is a wonderful metaphor for reincarnation. The explicit meaning of the fantasy-comedy-romance American film Groundhog Day (Harold Ramis, 1993) is about Phil Connors, a sarcastic and self-absorbed television weatherman covering the annual event in Punxsutawney, Pennsylvania called the Groundhog Day, who has been trapped in a time loop wherein he relives every 2nd of February. Grades PreK - 2. Answer (1 of 5): Nothing at all. of the same day, February 2, in Punxsutawney, Pennsylvania. Grades PreK - 2. (AP) February 2nd is Groundhog Day. In honor of Punxsutawney Phil and Groundhog Day, the holiday, we've resurrected some of the best lines from "Groundhog Day," the movie. His clock radio is always playing the same song, "I Got You Babe" by Sonny & Cher. [1] GO TO BOOK CLUBS. 3. We would like to show you a description here but the site won’t allow us. Heavy rain is in the forecast for Metro Atlanta this week, but … Feb. 1 marks Apuknajit, which is 'like the Mi'kmaw version of Groundhog Day' "That means six more weeks of possible snow days, kids," Cox said. It never improves. Remember: Reading scripts is one of the most important single things you can do to enhance your understanding of the craft of screenwriting. The lowest temperature observed was 30 below in 1962. Because he's always awakened by the clock radio sitting next to his bed. Groundhog Day is an excellent film for looking at the Hero’s Journey. The meaning of EX NIHILO is from or out of nothing. If Punxsutawney Phil sees his shadow he regards it as an omen of six more weeks of bad weather and returns to his den. See more. The City of Sun Prairie sponsored its first ever Frozen Fest Jan. 28-30 throughout Sun Prairie, with the goal to get people ready for Groundhog Day on Wednesday, Feb. 2 in downtown’s Cannery Square. repeat the crap. So, here i am. Grades PreK - 3. I will watch Groundhog Day again on Saturday. Punxsutawney Phil. Groundhog Day is tied to Candlemas Day, a centuries old celebration day in Europe. I feel like i am living in a groundhog day of absolute crap. posted by mrunderhill to Media & Arts (6 answers total) 3 users marked this as a favorite On his website , Richard Henzel writes that the "little poem" he and Rob Riley recited was written by screenwriter Danny Rubin. Phil gets out of bed as the radio comes on, and presenters discuss the icy weather. The first official trek to Gobbler's Knob was made on February 2, 1887. ... lectures, articles, think tanks, and debates in … The holidays it talks about are the holidays of Passover, Booths, the New Moons, the Full Moons, Hanukah, the Feast of Unleavened Bread, Purim, and a few fasts here and there. ";s:7:"keyword";s:40:"what does the radio say in groundhog day";s:5:"links";s:1985:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=h-pylori-treatment-dosage">H Pylori Treatment Dosage</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=alamo-car-rental-mexico-city-airport">Alamo Car Rental Mexico City Airport</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=section-8-housing-greenville-county%2C-sc">Section 8 Housing Greenville County, Sc</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=dq-cookie-dough-blizzard-calories">Dq Cookie Dough Blizzard Calories</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=pigmentary-keratitis-treatment">Pigmentary Keratitis Treatment</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=mickey-mouse-crib-blanket">Mickey Mouse Crib Blanket</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=how-to-become-an-executive-assistant">How To Become An Executive Assistant</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=september-guitar-chords-james-arthur">September Guitar Chords James Arthur</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=deer-creek-elementary-school-supply-list">Deer Creek Elementary School Supply List</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=which-of-the-following-pictograms-represents-acute-toxicity%3F">Which Of The Following Pictograms Represents Acute Toxicity?</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=list-of-charter-townships-in-michigan">List Of Charter Townships In Michigan</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=custom-engraved-wallet">Custom Engraved Wallet</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=motocaddy-cube-golf-push-trolley">Motocaddy Cube Golf Push Trolley</a>,
+";s:7:"expired";i:-1;}

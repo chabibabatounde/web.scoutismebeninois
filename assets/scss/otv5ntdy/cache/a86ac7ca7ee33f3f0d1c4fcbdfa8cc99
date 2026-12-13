@@ -1,0 +1,366 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:11466:"Duke LifePoint sale to finalize by July 31. "LifePoint Health" is a trade name used to refer to an organization of affiliated entities that own and operate hospitals and other healthcare providers across the country. "We look forward to examining this proposed partnership further in the weeks to come. Now 12 hospitals strong and eying continued growth, Bill Carpenter calls Duke LifePoint joint venture a "remarkable success." Conemaugh Health System and Duke LifePoint joined forces with a shared interested in collaborating with hospitals, healthcare providers, and patients to bring high quality, innovative healthcare services to the communities we serve. If playback doesn't begin shortly, try restarting your device. LifePoint will be the first to deploy this new solution that has been fully customized to meet the specific needs of the patients and communities it serves. Lafayette, La. Expertise. This past August, Marquette nurses delivered a report documenting more than 780 patient care consequences from inadequate or unsafe RN assignments to the state of Michigan. Duke LifePoint Healthcare offers the clinical, quality and operational support and resources hospitals need to thrive and to keep communities healthy and strong. Innovation is a strategic priority and a key driver of our journey to being the leader in community-based healthcare. The relationship grew significantly when the Duke LifePoint Healthcare joint venture partnership was formed in 2011. Novel Renewable Natural Gas Partnership Will Move Duke Toward Carbon Neutrality; Is Health in Durham Connected to Access to Local Parks? LifePoint Health, Inc. is a holding company only. LifePoint Hospitals and Duke University Health System announced last week plans to expand the organizations' joint venture partnership in a national quality initiative. Duke LifePoint Healthcare* is dedicated to strengthening and improving healthcare delivery by building a network of hospitals, physicians and healthcare services that are quality driven, adaptive to change and financially strong.. Duke LifePoint Healthcare is a joint venture between DUHS, one of the country's leading academic medical centers, and LifePoint Health, a leading  In 2012, non-profit Marquette General Hospital was purchased by Duke LifePoint, which is a for-profit partnership between Duke University Health System and LifePoint Health. We believe that Duke LifePoint is the perfect fit. In March 2014, Ron Vickroy, Chairman, Conemaugh Health System Board of Directors, announced that Conemaugh Health System signed a letter of intent to explore a partnership with Duke LifePoint Healthcare. LifePoint owns three hospitals in Western North Carolina in Haywood, Jackson and Swain counties. What it means to be a part of Duke LifePoint Healthcare  Quality. Under Duke Lifepoint leadership, Central Carolina Hospital has invested half-a-million dollars in Central Carolina EMS since 2016 for  US-based Twin County Regional Healthcare has signed a memorandum of understanding to form a partnership to own and operate the hospital with Duke LifePoint Healthcare. The sale of the MedWest hospital trio in Haywood, Jackson and Swain counties will be finalized by the end of July. But what really makes Maria Parham unique is the people who work here, their caring attitude and their desire to serve you and your family. Duke LifePoint is transforming healthcare. our community. While LifePoint has been in the community hospital business since 1999, its partnership with Duke University Medical Center is a new venture. The partnership was created to build a strong network of hospitals and healthcare providers across North Carolina. Our partnership with Duke as a Duke LifePoint Hospital gives us access to industry-best practices, academic clinical expertise and is just one more example of our commitment to Excellence. Partnership between anesthesia providers and proceduralists is essential to ensure patient safety and optimize outcomes. LifePoint will bring the Duke/LifePoint partnership a range of financial and operational resources, including access to capital for ongoing investments in new technology and facility renovations. LifePoint Health, Inc. (NASDAQ: LPNT) today announced results for the fourth quarter and year ended December 31, 2017. Duke LifePoint Healthcare was created following a nearly decade-long collaboration between Duke and LifePoint that This blog began in 2005 - as the ONLY venue I had left to FIGHT what was done to me in public service - by my hometown hospital in Asheboro, N.C. Over 2300 posts later, the blog is now archived. Quality: Its improving the health of our community in our community. Under Duke Lifepoint leadership, Central Carolina Hospital has invested half-a-million dollars in Central Carolina EMS since 2016 for new cardiac monitors, ambulances, and a wheelchair van. In December 2011, Duke and LifePoint began a relationship with the CMS Innovation Center as one of 26 organizations designated as a Hospital Engagement Network. IMPROVE SAFETY: Reduce preventable harms by 40% Founded in 2011, Duke LifePoint Healthcare is an innovative partnership between Duke University Health System Inc., one of the worlds premier academic health systems, and LifePoint Hospitals, a leading healthcare company with hospital campuses in 21 states, that is focused on operating hospitals in communities like ours. Dr. Harry Phillips, chief medical officer for Duke Network Services, expressed his excitement for Duke LifePoint Healthcare's new partnership with Central Carolina Hospital. Fourth Quarter 2017 The followi Works in partnership with senior leadership, medical staff leadership, Director of Quality and in collaboration with Duke LifePoint PSO. Duke LifePoint, WestCare to Form Partnership - Wednesday, October 30th, 2013 Print | Email. A renewed importance of this axiom has emerged in advanced bronchoscopy and interventional pulmonology. Duke LifePoint and Central Carolina Hospital working together in Sanford 4/5/2016. LifePoint Health announces COO David Dill as next CEO. The UP Health System made up of Bell, Marquette and Portage hospitals, and in partnership with LifePoint Hospitals and Duke LifePoint Healthcare, is a system dedicated to providing exceptional healthcare and value to Michigans Upper Peninsula. I am a Pediatrician who did my duty by a patient. Duke LifePoint Healthcare Conemaugh Health System. As a 307-bed specialty care hospital, UPHSM receives patients from across the UP and provides care in 65 specialties and subspecialties. LifePoint Health Senior Vice President and Chief Medical Officer Dr. Christopher Rehm appeared recently on Nashville station WKRN News 2 to talk about the essential connection between nutrition and good health, and how LifePoint is partnering with Second Harvest Food Bank of Middle Tennessee to fight food insecurity in Middle Tennessee. About Duke LifePoint Healthcare. It generates over $3.5 billion in revenue annually and is widely followed by institutional research analysts. It was pioneered two years ago after Duke increasingly found itself on the receiving end of propositions by struggling community hospitals looking for a lifeline. About LifePoint Hospitals. Duke, LifePoint leaders weigh in on hospital partnership 8/28/2013. (Nov. 5, 2019)  LHC Group, Inc. (NASDAQ: LHCG) and LifePoint Health have announced an agreement to further expand their existing joint venture (JV) partnership with the purchase of one home health provider with a location in Wilmington, Ohio, and two hospice providers located in Sierra Vista, Ariz., and Lewiston, Idaho. Duke LifePoint Healthcare announced today it has signed a memorandum of understanding to form a partnership with Twin County Regional Healthcare to  Assisting in and/or coordinating data collection, aggregation, analysis and process/system improvements related to national patient safety goals in partnership with quality staff. Duke LifePoint Healthcare, which owns and operates UP Health System  Marquette, is investing more than $300 million for the construction of the new facility. "Duke LifePoint shares our commitment to our employees and medical staff, to quality healthcare and clinical operations and to the community," he added. Duke LifePoint  a partnership between Duke University and LifePoint Health  purchased Haywood Regional Medical Center in Clyde, Harris Regional Hospital in Sylva and Swain Community Hospital in Bryson City back in 2014,  9 hours ago Founded in 2011, Duke LifePoint Healthcare is an innovative partnership between Duke University Health System Inc., one of the worlds premier academic health systems, and LifePoint Hospitals, a leading healthcare company with hospital campuses in 21 states, that is focused  UP Health System - Marquette (UPHSM) is a federally-designated Regional Referral Center for Michigan's Upper Peninsula. Duke in NC Report- January 2022. LHC Group and LifePoint formed a joint venture to share ownership of home health and hospice providers across LifePoints footprint in January 2017. That Duke LifePoint partnership has been a driving force behind our success. Improvements made Harris Regional Hospital has completed two major renovation and expansion projects since being acquired by Duke LifePoint  a new emergency department and the labor and delivery department. The MPMC board of directors  Conemaugh Well being System is owned by Duke LifePoint Healthcare, a partnership of LifePoint Well being and Duke College Well being System. Wilson Medical Center's proposed partnership with Duke LifePoint will provide the hospital with the renowned expertise and experience of Duke in medicine and the strength in operations and capital that LifePoint brings to the table -- while maintaining its identity as a strong community  LifePoint was founded on a mission of making communities healthier, said Russell Holman, MD, chief medical officer of LifePoint Hospitals. delivery. It does not own or operate hospitals or healthcare providers and does not have any employees. Under Duke Lifepoint leadership, Central Carolina Hospital has invested half-a-million dollars in Central Carolina EMS since 2016 for  Duke Health News 919-660-1306. Duke LifePoints commitment to the WestCare board is that it will be operated to maximize its full potential as serving Jackson, Swain and Graham as its primary service area, Heatherly said. Hopefully this gets Dukes attention, and they live up to their responsibility to our patients. In 2012, non-profit Marquette General Hospital was purchased by Duke LifePoint, which is a for-profit partnership between Duke University Health System and LifePoint Health. Duke LifePoint and Conemaugh Health System's impending merger is compelling evidence the benefits of consolidation -- a growing trend in the industry. The partnership, which would combine TCRHs recognized medical team with Duke LifePoints clinical, quality and hospital management expertise, has the  As we explored our partnering options, Duke LifePoint emerged as a great fit for our hospital." Duke LifePoint Healthcares Leadership Team brings extensive expertise in every aspect of hospital operations, clinical program development and support for quality outcomes and patient safety. The HEN initiative allowed LifePoint and Duke to combine our expertise to significantly advance quality and patient safety performance across all LifePoint hospitals wherever they are located. ";s:7:"keyword";s:26:"duke lifepoint partnership";s:5:"links";s:1746:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=hokuto-apple-tree-for-sale">Hokuto Apple Tree For Sale</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=gemini-2022-horoscope">Gemini 2022 Horoscope</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=santana-full-moon-live">Santana Full Moon Live</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=rooftop-at-exchange-place-yelp">Rooftop At Exchange Place Yelp</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=pizza-making-apprenticeship">Pizza Making Apprenticeship</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=which-statement-factors-into-artificial-but-not-natural-selection%3F">Which Statement Factors Into Artificial But Not Natural Selection?</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=how-to-get-golf-score-of-2000-terraria">How To Get Golf Score Of 2000 Terraria</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=audiocodes-presentation">Audiocodes Presentation</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=gengar-hoodie-with-ears">Gengar Hoodie With Ears</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=self-photo-studio-los-angeles">Self Photo Studio Los Angeles</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=mountain-view-restaurant-atlanta%2C-ny-menu">Mountain View Restaurant Atlanta, Ny Menu</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=sika-tile-adhesive-coverage">Sika Tile Adhesive Coverage</a>,
+";s:7:"expired";i:-1;}

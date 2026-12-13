@@ -1,0 +1,362 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:13943:"Some patients with short bowel syndrome may qualify for an intestinal transplant. Digestion starts in your stomach. Loss of the small intestine is especially problematic if it involves the loss of the lower ileal region and the ilio-cecal valve. For infants, often born too early, when part of their intestines dies. Short bowel syndrome is defined as a malabsorptive disorder because of a physical or functional loss of a portion of the small intestine[2–5]. This results in a loss of surface area for fluid, nutrient, and medication absorption, causing an inability to maintain protein-energy, fluid, electrolyte, or micronutrient balance when ingesting a conventionally … Presenter: Speaker: Brian E. Lacy, MD, PhD, FACG; Moderator: Laurie A. Keefer, PhD Release Date: 7/2/2021 Event: ACG 2021 Virtual Grand Rounds CME Value: 60 … Typically presents as a complication of extensive bowel resection. About 20,000 people in the U.S. have short bowel syndrome. Short Bowel Syndrome in the Adult Patient: A Clinical Approach Nov 16, 2021 3:00pm &dash; Nov 16, 2021 4:00pm. An open approach remains preferable in the setting of If there is chronically thickened small bowel in the setting bleeding with hemodynamic instability where endoscopic of a long-standing bowel obstruction, consideration should De Simone et al. Treatment and prognosis are dependent on … Source: National Institutes of Health. 2021. Short bowel syndrome occurs when half or more of the small intestine is removed. Background Short bowel syndrome is an uncommon malabsorptive condition most frequently caused by massive surgical resection of the small intestine. • Non-tunneled (PICC type) catheters or percutaneous central lines should be used in newborn infants. To diagnose short bowel syndrome, your doctor may recommend blood or stool tests to measure nutrient levels. Content Type: Presentations. However, as many of you know, it is not just the length that matters, but how well the remaining bowel functions. The most common cause of intestinal failure is short bowel syndrome (SBS) defined as <200 cm of functional small intestine. Guideline Short Bowel Syndrome is when a patient has less that 200cm of small bowel remaining. Short bowel syndrome is a disorder characterized by malabsorption of nutrients due to problems involving the small intestine. According to a news release from Saint Louis University (SLU), Dr. Ajay Jain, MD, a researcher from the SLU School of Medicine, recently received a $1,893,750 grant to help study short bowel syndrome (SBS). Loss of two-thirds or more of the small bowel is defined as SBS. The program also helps promote growth and adaptation in the remaining intestine. Welcome to the Hawaii Medical Service Association (HMSA) Photo Library. Short bowel syndrome – experience from a home parenteral nutrition centre Arch Med Sci 4, June / 2021 1141 ods were used in the study: the Kruskal-Wallis test in order to check whether there are statisti-cally significant differences between the types of groups of patients with SBS in the (mean) concen- Short bowel syndrome (SBS) refers to a condition wherein substantial portions of the small intestine are absent, either congenitally or due to resection. The members of the Guidelines Committee who created and evaluated the JSGE “Evidence-based clinical practice guidelines for inflammatory … 1 In cases of SBS-associated intestinal failure (SBS–IF), parenteral support (PS; parenteral nutrition and/or intravenous fluids) is required to ensure sufficient fluids and nutrition to sustain adequate growth in children. Society guideline links: Short bowel syndrome Introduction This topic includes links to society and government-sponsored guidelines from selected countries and regions around the world. • Non-tunneled (PICC type) catheters or percutaneous central lines should be used in newborn infants. List the clinical consequences of short bowel syndrome (SBS). Symptoms depend on the length and function of the remaining small bowel, but diarrhea can be severe, and nutritional deficiencies are common. Wang F, Gerhardt B, Iwansky S, Hobson B, Logan S, Mercer D, Quiros-Tejeira R. Glucocorticoids improve enteral feeding tolerance in pediatric short bowel syndrome with chronic intestinal inflammation. Objectives. October 21, 2021 Explain several nutrition therapy approaches for patients with short bowel syndrome. ACG 2021 Clinical Guideline: Management of Irritable Bowel Syndrome. Three out of 4 people with IBS report continuous or frequent abdominal pain, with pain the primary factor that makes their IBS severe. 2021 Document safe to approve and extend for further three years Alison Smith/Tania Carruthers . SBS is a rare disease that affects the digestive system. 2021 Apr;592 (7852):99-104. doi: 10.1038/s41586-021-03247-2. Irritable bowel syndrome (IBS), referred to previously as spastic or nervous colon, and spastic bowel, is a functional gastrointestinal disorder characterized by a group of symptoms accompanied together that include abdominal pain and changes in the consistency of bowel movements. Following is a list of the most common companies involved with short-term disability benefits. The American College of Gastroenterology wants to help patients understand that short bowel syndrome (SBS) is a treatable condition that can be managed effectively. They are either insurance or claim management companies. However, optimal dosing is a difficult task as current guidelines are based on an intact gastrointestinal tract. Last Update: July 21, 2021. Clinical guidelines for the managment of intestinal failure secondary to pediatric short bowel syndrome October 2021 Archivos Argentinos de Pediatría 119(5):e441-e472 Vasant DH, et al. Content Type: Presentations Objective: Review the first ever ACG guidelines on the diagnosis and management of IBS. According to Lennard-Jones and to Weser, the range extends from 260 to 800 cm. Nutrition support specialists (registered dietitians, nurses, doctors) play a key role in helping manage short bowel syndrome (SBS). More often, short bowel syndrome occurs because much of the small intestine is removed during surgery. December 31, 2021 By gabrielle Posted in: ... Fluid Loss Weight loss Dietary Guidelines Follow … Short bowel syndrome is a condition in which some portion of the small or large intestine has been removed or doesn’t function properly. It reduces the absorption of vitamins and minerals from food. A variety of disorders can lead to … They happen to people who have had a large part of their small intestine removed. Factors that may increase the chances of short bowel syndrome: Crohn disease —most common reason for the removal of the small intestine. For the past 3 decades, patients with severe SBS were managed with home parenteral nutrition (HPN). The small intestine is where most digestion of food and absorption of nutrients occur. The intestine adapts over time to be more efficient at nutrient absorption; the extent of adaptation determines the extent of recovery. Conditions that may require surgical removal of large portions of the small intestine include Crohn's disease, cancer, traumatic injuries and blood clots in the arteries that provide blood to the intestines. Short bowel syndrome is the most common cause of intestinal failure, a condition in which patients don't have enough functional gut mass needed for adequate absorption to meet fluid and nutrient requirements. It connects your stomach to your large intestine (colon). Your meals should be:High in proteins. Examples of protein-rich foods include: Fish Poultry (chicken, turkey) Meat (beef, pork, lamb) Eggs Tofu Dairy products (milk, cheese) Smooth peanut butter and other nut butters, such ...High in refined or low-fiber complex carbohydrates (starches). ...Moderate in fats. ...Low in sugary foods. ... You will now receive email updates from this community. Press Release Short Bowel Syndrome (SBS) Drugs Market Statistics, Development and Growth 2022-2027 Published: Nov. 10, 2021 at 10:06 p.m. Received 23 June 2021 Accepted 2 July 2021 Keywords: Guideline Intestinal failure Home parenteral nutrition Intestinal transplantation Short bowel syndrome Intestinal pseudo-obstruction summary Background: This practical guideline is based on the ESPEN Guidelines on Chronic Intestinal Failure in Adults. You will now receive email updates from this community. The program also helps promote growth and adaptation in the remaining intestine. The severity of malabsorption is determined by length and quality of remaining bowel, necessitating a varying degree of support with enteral and paren-teral nutrition (PN). You can read more about the Inspire community guidelines here. Zorbtive is approved for use in the treatment of short bowel syndrome (SBS) in patients who are on a specialized diet. Congratulations to Our 2021 'Top Doctors'! Irritable bowel syndrome is a problem with how the bowel works. The intestinal rehabilitation program at UC Davis works with patients like Everley to ensure they get the nutrition needed for growth and development. It represents the main cause of … INTRODUCTION. doi:10.1136/gutjnl-2021-324598 3 Guidelines the drug is licensed for IBS with constipation in the USA, it is not yet available for this indication in many countries (recommendation: strong, quality of evidence: high). Premature birth or very low birth weight. Short bowel syndrome is a group of problems. Published online 2021 Apr 22. A few simple guidelines can make a big difference in your health. Key points about short bowel syndrome . In patients with short bowel syndrome, due to absence or non-function, the … Journal of Pediatric Gastroenterologists and Nutrition 2021; 73: 17-22. Short bowel syndrome (SBS) in adults is defined as less than 180 to 200 centimeters of remaining small bowel (normal length 275 to 850 cm) leading to the need for nutritional and fluid supplements. Short bowel syndrome is malabsorption resulting from extensive resection of the small bowel (usually more than two thirds the length of the small intestine). People with short bowel syndrome may have: Gas; Cramps; Diarrhea (loose or watery stools) Fluid Loss; Weight loss; Back to top Dietary Guidelines. The most common Key points Eating small, frequent meals will put less stress on … This acknowledgement comes from an annual peer survey in which thousands of the metro area’s physicians vote on which doctor they would send a friend or member of their family to. After surgery, you will get your nutrients through a vein. Introduction. Intestinal atresias. 14 PRACTICAL GASTROENTEROLOGY • JANUARY 2021 NUTRITION ISSUES IN GASTROENTEROLOGY, SERIES 206 Pediatric Short Bowel Syndrome: Nutritional Care carefully monitored. Last Review Date: December 3, 2021 Zorbtive Description Zorbtive (somatropin) Background Zorbtive (somatropin) is a human growth hormone (hGH) produced by recombinant DNA technology. In your own words, explain what intestinal adaptation is in relation to short bowel syndrome. Short bowel syndrome (SBS) is a malabsorptive state that is caused by either massive resection of the small intestine or by a congenital defect or disease-associated loss of absorption. When the small intestine remnant is too short for adequate fluid and micronutrients absorption, short bowel syndrome is diagnosed. 11 The small bowel is a rich source of enteral hormones, which when disrupted impair the gut-liver axis. Continuing Education Activity. Gut 2021;0:1–27. But most digestion takes place in the small intestine. Short bowel syndrome (SBS) is defined in many ways, but often it refers to a small intestine that has been resected or shortened by 50 percent, or more. Release Date: 7/2/2021. These guidelines aim to help clinicians manage patients who have had an intestinal resection that leaves a short length (about 2 m or less) of small bowel remaining. Necrotizing enterocolitis. 2016;40:725-729. Risk Factors. Event: ACG 2021 Virtual Grand Rounds Definition. Presenter: Speaker: Brian E. Lacy, MD, PhD, FACG; Moderator: Laurie A. Keefer, PhD Release Date: 7/2/2021 Event: ACG 2021 Virtual Grand Rounds CME Value: 60 … Content Type: Presentations Objective: Review the first ever ACG guidelines on the diagnosis and management of IBS. The beneficiary has short bowel syndrome that is severe enough that the beneficiary has net gastrointestinal fluid and electrolyte malabsorption such that on an oral intake of 2.5-3 liters/day, enteral losses exceed 50% of the oral/enteral intake and urine output is less than 1 liter/day Baltimore magazine recognized close to 150 Johns Hopkins physicians as “Top Doctors” of 2021. Short bowel syndrome diet pdf. 2.3 Patients with a short bowel (due to loss of ileum) and a retained functional colon Gradual undernutrition dominates the clinical picture. Mask wearing is still required for all patients and visitors (ages 2+). You can read more about the Inspire community guidelines here. Pain, by definition, is the dominant symptom experienced by patients with irritable bowel syndrome (IBS). Nutrition specialists will tailor the approach used to each person according to their individualized needs and provide detailed dietary guidelines. You can click through for more information. Recent studies have demonstrated that a remaining small-bowel length of <50-100 cm independently predicts the development of IFALD. A. Due to adaptation, nutritional requirements may reduce with time. Epub 2021 Feb 24. Short bowel syndrome is a group of problems. They happen to people who have had a large part of their small intestine removed. You can also use the sample menu, located at the end of this resource. [3373] The small intestine is the tube-shaped organ between the stomach and large intestine, which includes the duodenum, jejunum, and ileum, where most food digestion and nutrient absorption take place. ";s:7:"keyword";s:36:"short bowel syndrome guidelines 2021";s:5:"links";s:1134:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=iphone-12-mini-wallet-case">Iphone 12 Mini Wallet Case</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=aspca-animal-poison-control">Aspca Animal Poison Control</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=how-to-clean-rust-off-safety-razor">How To Clean Rust Off Safety Razor</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=abilene-high-volleyball">Abilene High Volleyball</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=biggest-clone-wars-battles">Biggest Clone Wars Battles</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=tropical-hut-bf-homes-contact-number">Tropical Hut Bf Homes Contact Number</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=owasp-dependency-track-vs-dependency-check">Owasp Dependency Track Vs Dependency Check</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=selling-canvas-prints">Selling Canvas Prints</a>,
+";s:7:"expired";i:-1;}

@@ -1,0 +1,366 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:20171:"Introducing the EVGA GeForce RTX 3050 gaming cards, designed to bring the best ray tracing gaming experience at an irresistible price for gamers and creators. &quot;PLEASE TAKE . AMD has been selling reference-style Radeon RX 6000 Series graphics cards via its Direct store for nearly a year . (99) Total Ratings 99, $719.95 New. Price Match Guarantee. Price Match Guarantee. 1725MHz Boost Clock. EVGA Corporation is an American computer computer hardware company that produces Nvidia-GPU-based video cards as well as Intel-chipset-based motherboards.Since 2010, the company sold other computer components, including gaming laptops, power supplies, All-In-One Liquid Coolers, computer cases and gaming mice.Founded in July 1999, its headquarters are in Brea, California 04G-P4-3968-AR EVGA GeForce GTX 960 FTW 4GB 128-bit GDDR5 PCI Express 3.0 SLI Support FTW ACX 2.0+ Video Graphics Card with ACX 2.0+ Cooler $ 382.95 $ 511.00 Add to Cart Find the perfect image to . Card Dimensions (L x H): 11.23&quot; x 4.38&quot;. Graphics. (4) Price Match Guarantee. B-Stock Products are units which may have small scratches, small dents, or noticeable use. EVGA GT 710 1GB DDR3 64bit Single Slot, Low Profile 01G-P3-2711-KR 4.5 out of 5 stars 1,015 EVGA GeForce 210 1024 MB DDR3 PCI Express 2.0 DVI/HDMI/VGA Graphics Card, 01G-P3-1312-LR 360GB/s Memory Bandwidth. Find low everyday prices and buy online for delivery or in-store pick-up. 04G-P4-2983-KR EVGA GeForce GTX 980 Superclocked ACX 2.0 4GB 256-Bit GDDR5 PCI Express 3.0 x16 DVI/ HDMI/ 3x DisplayPort SLI Support Video Graphics Card. Home &gt; Computer Parts &gt; Graphics Cards &amp; Accessories &gt; Graphics Cards EVGA EVGA NVIDIA GeForce RTX 3080 FTW3 Ultra Gaming Triple-Fan 10GB GDDR6X PCIe 4.0 Graphics Card 0 NEW IN STOCK at Shippable Items Store Buy EVGA 10G-P5-3881-KL in Avnet Americas. 1725MHz Boost Clock. But they didn . 448GB/s Memory Bandwidth. EVGA GeForce RTX 3060 Ti XC GAMING, 08G-P5-3663-KR, 8GB GDDR6, Dual-Fan, Metal Backplate. Find the best EVGA Graphics Card to buy from our top highest rated EVGA Graphics Cards online: EVGA 02G-P3-2713-KR NVIDIA GeForce GT 710 DDR3 SDRAM PCI Express 2.0 2GB Graphic Card - 5.0 star average rating and 1 customer reviews. 6GT/s Texture Fill Rate. 4.5 out of 5 stars. EVGA GeForce RTX 3070 XC3 BLACK GAMING, 08G-P5-3751-KR, 8GB GDDR6, iCX3 Cooling, ARGB LED. . AMD takes a cue from EVGA, starts selling Radeon RX 6000 graphics cards via queue. EVGA Queue 3.0 (Beginning 1/11/2022) EVGA ASSOCIATES PROGRAM; EVGA.com 30 Series Queue System; OPTIMUS SIGNATURE GPU BLOCK - KINGPIN 3090; EVGA Queue Summary (North America) PSA adding a photo to your Post - EVGA made some changes - Post Directions below; NVIDIA GeForce RTX 3060 Graphics Cards With Ampere GA104 GPUs Spotted Most GPUs only report singular measurements for GPU and maybe VRM temperatures. B-Stock Products are units which may have small scratches, small dents, or noticeable use. $489.99. it still ran cooler than the stock GTX 1080 . Introducing the EVGA GeForce RTX 3050 gaming cards, designed to bring the best ray tracing gaming experience at an irresistible price for gamers and creators. $ 748.95 $ 999.00. A Facebook user in the region claims he bought an EVGA RTX 3080 Ti card only to realize the card was among the GPUs that were stolen.. EVGA X570 FTW WIFI. The EVGA GeForce RTX 3060 12GB XC cards are designed for players who are ready to step up to a higher tier of performance. Warranty: 1 Year. A graphics card is a processor that&#x27;s capable of completing multiple calculations at once. HDMI: 1 x HDMI 2.1. ASUS ROG Strix NVIDIA GeForce RTX 3080 Ti OC Edition Gaming Rated . EVGA had a truckload&#x27;s worth of GPUs stolen in October 2021, and no, the stolen goods have shown up on the market. 912GB/s Memory Bandwidth. The PC graphics cards that EVGA lost to thieves last year in California may have ended up for sale in Vietnam. The PC graphics cards that EVGA lost to thieves last year in California may have ended up for sale in Vietnam. Best Buy is the place to watch in the US for graphics card stock, as the official retailer of Nvidia RTX 30-series Founders Edition cards. A Facebook user in the region claims he bought an EVGA RTX 3080 Ti card only to realize the card was among the GPUs that were stolen.. more than the stock RTX . Card Dimensions (L x H): 11.23&quot; x 4.38&quot;. The PC graphics cards that EVGA lost to thieves last year in California may have ended up for sale in Vietnam. 115 1 posted october 13,. 12288MB GDDR6X Memory. Core Clock: 1279 MHz Max Resolution: Analog: 2048 x 1536 Digital: 4096 x 2160 DisplayPort: 3 x DisplayPort 1.2 DVI: 1 x Dual-Link DVI-I Model #: 02G-P4-2966-KR Return Policy: View Return Policy $530.00 - By zando bob june 12, 2017 in graphics cards. EVGA GeForce GTX 970 04G-P4-2974-KR 4GB SC GAMING w/ACX 2.0, Silent Cooling Graphics Card Core Clock: 1165 MHz Max Resolution: Analog: 2048 x 1536 Digital: 4096 x 2160 shipping out to third party retailers instead of supplying the buyers here with their products ive seen best buy get stock twice in the last month. List of All Graphics Card Manufacturers or Graphics Card Brands for NVIDIA and AMD GPUs. A Facebook user in the region claims he bought an EVGA RTX . EVGA is leading the way with a proper queue system for RTX 3080 stock, and that should mean those of you still desperate for a new graphics card will get one, eventually. $ 255.95 $ 342.00. 12288MB GDDR6 Memory. In a quote transcribed by AnandTech, she claimed: $10 Off EVGA GeForce GTX 560 Superclocked. The new EVGA GeForce RTX 3050 brings the performance and efficiency of the NVIDIA Ampere architecture to more gamers than ever before and is the first 50-class desktop GPU to power the latest ray traced games at over 60 fps. B-Stock Products are units which may have small scratches, small dents, or noticeable use. 317.4GT/s Texture Fill Rate. Graphics Card: ZOTAC GAMING GeForce RTX 3080 Ti AMP Holo graphics card, 2x Dual 6-pin to 8-pin adapter, User Manual: Graphics Card: Graphics card; quick setup guide: ZOTAC GAMING GeForce RTX 3080 Ti Trinity OC graphics card, 2x Dual 6-pin to 8-pin adapter, User Manual: Item Dimensions: 5.38 x 2.22 x 5.38 inches: 9.1 x 5.6 x 1.6 inches: 14.9 x 8 . Watercooling RESET Out of Stock. Max Resolution: 7680 x 4320. The EVGA RTX 3080 FTW3 Ultra Gaming is decked out with features including 1800 MHz boost clock speeds, a three fan cooling system, a metal backplate, and even LED lighting for your graphics card to perform in style. B-Stock products are Factory Recertified to meet the performance and reliability of a new product of the same model. Awk16 i was considering b stock as well, risky as you don&#x27;t know what the card went through previously e.g. MSI - AMD Radeon RX 6600 MECH 2X 8G- 8GB GDDR6 - PCI Express 4.0 Gaming Graphics Card. Out of Stock. EVGA GeForce RTX 3090 FTW3 ULTRA 24GB GDDR6X Graphics Card. Mining, heavy work loads, no one can tell it really isn&#x27;t risky at all though. iCX granted users control over the functionality and information related to iCX graphics cards via EVGA&#x27;s Precision X1 software. B-Stock products are Factory Recertified to meet the performance and reliability of a new product of the same model. SKU: 01G-P3-1452-TR | Availability: In Stock. Code.  Awards. User rating, 4 out of 5 stars with 4 reviews. EVGA X17 Gaming Mouse, Wired, Grey, Customizable, 16,000 DPI, 5 Profiles, 10 Buttons, Ergonomic 903-W1-17GR-RX. However, a saved screenshot from Duy Nguyen says he bought the RTX 3080 Ti from a Vietnamese retailer . Fortunately, EVGA has come to the rescue with a way to reserve a GeForce RTX 30 series graphics card that is both fair and, to quote the old Guinness commercials, brilliant! EVGA GeForce RTX 3060 XC GAMING 12GB GDDR6 Graphics Card (12G-P5-3657-KR) 4.6 out of 5 stars. SKU: 06G-P4-3791-KR | Availability: In Stock. With 12GB of GDDR6 memory, high-end performance does not have to be sacrificed to find a card for gaming and everyday use. EVGA XR1 PRO Capture Card. 317.4GT/s Texture Fill Rate. 06G-P4-3791-KR EVGA GeForce GTX Titan Black 6GB 384-Bit GDDR5 PCI Express 3.0 DVI/ HDMI/ DisplayPort Video Graphics Card. drayton95 on 17/01/2022 - 11:34 I have a Gigabyte Laptop and MB, GPU in my PC, the software is absolutely trash IMO: unoptimised, always locks up, RGB has absolutely no integration with any game and doesn . It might take some time . B-Stock Products are units which may have small scratches, small dents, or noticeable use. DisplayPort: 3 x DisplayPort 1.4a. Shop EVGA SC ULTRA GAMING NVIDIA GeForce GTX 1660 Ti 6GB GDDR6 PCI Express 3.0 Graphics Card Black/Gray at Best Buy. It takes the strain from the CPU, so it can perform other functions. 1710MHz Boost Clock. In stock Top rated products. EVGA GeForce GTX 970 04G-P4-2974-KR 4GB SC GAMING w/ACX 2.0, Silent Cooling Graphics Card Core Clock: 1165 MHz Max Resolution: Analog: 2048 x 1536 Digital: 4096 x 2160 It is a queue-based . EVGA 1300 GT Power Supply. Warranty: 1 Year. 25% OFF. Great performance, great features, great cooling on the XC series of graphics cards. EVGA seems to have listened to what the high-end market wants in terms of aesthetics . Our EVGA Graphics Cards range in price from $40.99 to $2,170.99 with an average 4.6 star rating from Staples customers. 19000MHz Memory Clock. A great mid-range card: The EVGA GeForce RTX 3050 XC BLACK is a great graphics card, it&#x27;s just priced too high (but that&#x27;s because it&#x27;s 2022 and the GPU shortage situation). SKU: 04G-P4-2983-KR | Availability: In Stock. Brand EVGA Graphics Coprocessor NVIDIA GeForce RTX 3070 Ti Chipset Brand NVIDIA Graphics RAM Type GDDR6X Graphics Ram Size 8 . GIGABYTE GeForce RTX 3080 Ti Eagle 12G Graphics Card, 3X WINDFORCE Fans, 12GB 384-bit GDDR6X, GV-N308TEAGLE-12GD Video . 10 Jan 2022, 5:29 p.m. EVGA&#x27;s patented iCX revolutionized graphics card cooling from the inside out. 1 use today. Your price for this item is $ 489.99. With at least 9 additional thermal sensors on the graphics card, EVGA iCX3 Technology can track emerging hotspots and direct iCX3 Cooling to beat the heat. Do note that the system had two cards present during the mining test. 8192MB GDDR6 Memory. € 419 ,99 Exc VAT. That fine-grained temperature control is a key selling point for EVGA&#x27;s graphics card. EVGA GeForce GTX 970 04G-P4-2974-KR 4GB SC GAMING w/ACX 2.0, Silent Cooling Graphics Card Core Clock: 1165 MHz Max Resolution: Analog: 2048 x 1536 Digital: 4096 x 2160 EVGA Z690 DARK K|NGP|N / CLASSIFIED. P/N: 24G-P5-3978-KR. B-Stock products are Factory Recertified to meet the performance and . 552GT/s Texture Fill Rate. $699.99 Used. Get the perfect single image. Jan. 10, 2022, 10:59 p.m. OFF. . EVGA SuperNOVA 750 G+, 80 Plus Gold 750W, Fully Modular, FDB Fan, 1 Year Warranty, Power Supply 120-GP-0750-RX. A Facebook user in the region claims he bought an EVGA RTX . EVGA GeForce RTX 3080 XC3 ULTRA GAMING Video Card, 10G-P5-3885-KL, 10GB GDDR6X, iCX3 Cooling, ARGB LED, Metal Backplate, LHR. Find low everyday prices and buy online for delivery or in-store pick-up. AMD CEO Dr. Lisa Su claimed that the company is trying their level best in order to keep prices of their cards down. 14000MHz Memory Clock. DisplayPort: 3 x DisplayPort 1.4a. This is because different manufacturers may have their own board layout, memory capacity . Max Resolution: 7680 x 4320. Home » All Forums » [EVGA Graphics Cards] » EVGA GeForce RTX 30 Series . See Details. EVGA GeForce RTX 3060 XC BLACK GAMING, 12G-P5-3655-RX, 12GB GDDR6, Dual-Fan. However, a saved screenshot from Duy Nguyen says he bought the RTX 3080 Ti from a Vietnamese retailer . EVGA GeForce GTX 960 02G-P4-2966-KR 2GB SSC GAMING w/ACX 2.0+, Whisper Silent Cooling Graphics Card. Find low everyday prices and buy online for delivery or in-store pick-up. Graphics Cards from different brands have different performance, pricing, and availability. 259.9GT/s Texture Fill Rate. All Awards. iCX was designed to detect everything to cool spots and utilized interactive cooling to ensure Peace of Mind Gaming. 3070/3080/3090 FTW3. Stolen EVGA graphics cards have been sold by Vietnamese retailer. EVGA with their faulty fan controller on the 30xx series cards, Asus installing capacitors backwards on the RAM power delivery on new boards. Stolen EVGA graphics cards have been sold by Vietnamese retailer. OUT OF STOCK. Shop EVGA NVIDIA GeForce RTX 3080 Ti FTW3 ULTRA GAMING 12GB GDDR6X PCI Express 4.0 Graphics Card at Best Buy. EVGA GeForce RTX 3080 XC3 ULTRA GAMING Video Card, 10G-P5-3885-KL, 10GB GDDR6X, iCX3 Cooling, ARGB LED, Metal Backplate, LHR. 14000MHz Memory Clock. AUD . 25% OFF. The new EVGA GeForce RTX 3050 brings the performance and efficiency of the NVIDIA Ampere architecture to more gamers than ever before and is the first 50-class desktop GPU to power the . 01G-P3-1452-TR EVGA GeForce GTS 450 (Fermi) 1GB GDDR5 128-Bit PCI Express 2.0 x16 2x DVI/ Mini-HDMI/ HDCP Ready/ SLI Support Video Graphics Card. The original post seems to have been deleted. The FTW3 Ultra in this review is a fully custom-design rendition of the RTX 3080 by EVGA, and is targeted at those who seek a well-rounded RTX 3080 card complete with all the overclocking features and RGB bling characteristic of premium-custom graphics cards. In practical terms, the card is the component in your PC that renders the graphics on your monitor. Show Coupon Code. 8192MB GDDR6 Memory. The PC graphics cards that EVGA lost to thieves last year in California may have ended up for sale in Vietnam. Things will change in . Graphics Cards having the same GPU from different manufacturers or brands may not have the same performance and features. 1725MHz Boost Clock. EVGA Corporation (&quot;EVGA&quot;) warrants that the Product (defined below) delivered hereunder to the original purchaser (&quot;Original Purchaser&quot;) from EVGA.com or an EVGA Authorized Reseller (each an &quot;Authorized Reseller&quot;) will be free from material and workmanship defects that adversely affect the performance of the Product under normal . But they didn . EVGA RTX 3070 Ti 8GB FTW3 ULTRA Gaming LHR Graphics Card + EVGA SuperNOVA 750 G5 Power Supply + EVGA X17 Wired Customizable Gaming Mouse + EVGA Z12 RGB USB 2.0 Gaming Keyboard + Xbox Game Pass For . EVGA Z12 Gaming Keyboard. EVGA has long supported our customers that purchase and enjoy SLI configurations using EVGA graphics cards. The new EVGA GeForce RTX 3050 brings the performance and efficiency of the NVIDIA Ampere architecture to more gamers than ever before and is the first 50-class desktop GPU to power the . Notable board partners such as EVGA and Zotac were shown to have increased the MSRP of their graphics cards by $70-$100. HDMI: 1 x HDMI 2.1. $10. Home &gt; Computer Parts &gt; Graphics Cards &amp; Accessories &gt; Graphics Cards EVGA EVGA NVIDIA GeForce RTX 3080 FTW3 Ultra Gaming Triple-Fan 10GB GDDR6X PCIe 4.0 Graphics Card 0 NEW IN STOCK at Shippable Items Store B-Stock products are Factory Recertified to meet the performance and reliability of a new product of the same model. ASUS Dual NVIDIA GeForce RTX 3060 V2 OC Edition 12GB GDDR6 Gaming Graphics Card (PCIe 4.0, 12GB GDDR6 Memory, HDMI 2.1, DisplayPort 1.4a, 2-Slot Design, Axial-tech Fan Design, 0dB Technology) EVGA GeForce RTX 3060 Ti XC Gaming, 08G-P5-3663-KL, 8GB GDDR6, Metal Backplate, LHR NVIDIA EVGA GEFORCE RTX 3060 XC GAMING, 12G-P5-3657-KR, 12GB GDDR6 Graphics Card - £582. EVGA had a truckload&#x27;s worth of GPUs stolen in October 2021, and no, the stolen goods have shown up on the market. Combined with the next generation of design, cooling, and overclocking utilizing EVGA Precision X1, the EVGA GeForce RTX 3060 Series redefines what it means to be built for gaming and productivity. The original post seems to have been deleted. Warranty: 3 Years. With the full-range of EVGA iCX3 Technology, ARGBW LED, 2.75 Slot width (with a 2-Slot bracket), 3 asynchronous HDB fans, and the strongest power delivery of EVGA&#x27;s regular 30 series lineup, this card sets the bar for performance and cooling. 448GB/s Memory Bandwidth. 8192MB GDDR6 Memory. Sort by : Price - Low to High In Stock. Sale. Our stock ranges from entry level graphics cards up to high performance RTX and Titan graphics card.. EVGA GeForce RTX 3080 Ti XC3 ULTRA HYDRO COPPER GAMING, 12G-P5-3959-KR, 12GB GDDR6X, ARGB LED, Metal Backplate. EVGA&#x27;s GeForce RTX 3060 XC Black Gaming 12G is a dual-slot, two-fan graphics card that measures barely shy of 8 inches long (7.94 inches, to be exact), just over 1.5 inches shorter than Nvidia&#x27;s . View Substitutes &amp; Alternatives along with datasheets, stock, pricing and search for other Graphics Cards products. On Tuesday, EVGA posted about the theft in the company&#x27;s online forums. EVGA XR1 lite Capture Card. Shop EVGA GeForce RTX 3080 XC3 ULTRA GAMING 10GB GDDR6 PCI Express 4.0 Graphics Card at Best Buy. Quantity : EVGA will continue to process as stock is available. It also tends to release cards in dribs and drabs across . 25% OFF. The GPU vendor EVGA says it lost a shipment of sought-after PC graphics cards to a thief in California. EVGA DG-75 Matte Black Mid-Tower, 2 Sides of Tempered Glass, Gaming Case 150-B0-2020-RX. OUT OF STOCK. EVGA with their faulty fan controller on the 30xx series cards, Asus installing capacitors backwards on the RAM power delivery on new boards. Buy EVGA GeForce RTX 3090 FTW3 Ultra Gaming, 24GB GDDR6X, iCX3 Technology, ARGB LED, Metal Backplate, 24G-P5-3987-KR: Graphics Cards - Amazon.com FREE DELIVERY possible on eligible purchases With 11 patents granted and pending. Graphics Cards. The EVGA RTX 3080 FTW3 Ultra Gaming also offers ray tracing capabilities, providing some of the most realistic graphical . EVGA GeForce RTX 30 series FTW3 models set EVGA apart from the rest of the pack. 14 Day Computer Headquarters Warranty. Mwave offers the newest and most powerful Nvidia graphics cards produced with brands such as Asus, Colorful, EVGA, GALAX, Gigabyte, Inno3D, Leadtek, MSI and Nvidia (Founders Edition). Model: Radeon RX 6600 MECH 2X 8G. drayton95 on 17/01/2022 - 11:34 I have a Gigabyte Laptop and MB, GPU in my PC, the software is absolutely trash IMO: unoptimised, always locks up, RGB has absolutely no integration with any game and doesn . EVGA GeForce RTX 3080 Ti XC3 ULTRA HYBRID GAMING, 12G-P5-3958-KR, 12GB GDDR6X, ARGB LED, Metal Backplate . Limit 1 per household. SKU: 6485047. B-Stock Products are units which may have small scratches, small dents, or noticeable use. 3% Off Gaming Keyboard And Mouse. 01G-P3-1378-LA EVGA GeForce GTX 460 FTW EE (External Exhaust) 1GB GDDR5 256-bit PCI Express 2.0 x16 Dual DVI/ Mini-HDMI Video Graphics Card $ 241.95 $ 323.00 Add to Cart EVGA iCX3 Technology leverages patented sensors and micro control processors with asynchronous fans to interactively-cool your graphics card. In the event that a provided replacement breaks SLI, EVGA, in its sole discretion, will either assist the customer via the RMA process to replace the remaining card with a recertified SLI compatible card, or provide a single card to . Evga b stock graphics cards. EVGA GeForce GTX 1060 GAMING, 06G-P4-6161-RX, 6GB GDDR5, ACX 2.0 (Single Fan) Warranty: 1 Year. B-Stock products are Factory Recertified to meet the performance and reliability of a new product of the same model. so confusing this entire process. New unopened EVGA GeForce RTX 3060 12GB XC GAMING GDDR6 Video Graphics Card SPECIFICATIONS * Brand: EVGA * Type: GeForce * Model: RTX 3060 * Version: XC GAMING * PCIe 4.0 x16 * Multi Monitor, VR Ready California residents must pay an 8% Sales Tax. 15000MHz Memory Clock. EVGA GeForce RTX 3070 XC3 BLACK GAMING, 08G-P5-3751-KR, 8GB GDDR6, iCX3 Cooling, ARGB LED. $ 1876.95 $ 2503.00. Price Match Guarantee. The GeForce GTX 1080 is the most powerful graphics card in the world today, and EVGA&#x27;s custom GTX 1080 FTW version makes it better in every way. Introducing the EVGA GeForce RTX 3050 gaming cards, designed to bring the best ray tracing gaming experience at an irresistible price for gamers and creators. ";s:7:"keyword";s:27:"evga graphics card in stock";s:5:"links";s:1782:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=penn-cambria-high-school">Penn Cambria High School</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=fcps-md-covid-quarantine">Fcps Md Covid Quarantine</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=warrior-stance-macros-tbc">Warrior Stance Macros Tbc</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=walsh-university-theology-faculty">Walsh University Theology Faculty</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=why-is-bruno-reluctant-to-leave-berlin">Why Is Bruno Reluctant To Leave Berlin</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=commonwealth-of-virginia-department-of-taxation-letter">Commonwealth Of Virginia Department Of Taxation Letter</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=train-from-manassas-to-florida">Train From Manassas To Florida</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=long-range-marine-weather-forecast">Long Range Marine Weather Forecast</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=certified-veterinary-pharmacy">Certified Veterinary Pharmacy</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=what-is-aftershave-balm-used-for">What Is Aftershave Balm Used For</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=which-is-the-best-definition-of-personality">Which Is The Best Definition Of Personality</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=south-carolina-state-things">South Carolina State Things</a>,
+";s:7:"expired";i:-1;}

@@ -1,7 +1,7 @@
 <?php 
 if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
-if ( ! function_exists('initsession')){
+if ( ! function_exists('initSession')){
 	function initSession($titre, $sessionImage=''){
 	$reponse = array(
 		'titrePage'=>$titre,

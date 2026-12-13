@@ -1,0 +1,362 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:20563:"Dr. Lebel is board certified in Gastroenterology. Dr. Parampal S. Bhullar is an internist in Greenville, South Carolina and is affiliated with multiple hospitals in the area, including Bon Secours St. Francis Health System-Greenville and Prisma . Send a card or flowers. See Reviews &amp; Make an Appointment! With nearly 30,000 team members, 18 acute and specialty hospitals, 2,947 beds and more than 300 outpatient sites with nearly 2,000 physicians, Prisma Health serves more than 1.2 million unique patients annually in its 21-county market area that . He graduated from Fac Francaise de Med de U St Joseph medical school in 1990. Send a Cheer Card. Posting id: 700283471. 35 Medical Ridge Dr. Greenville, SC 29605 Get Directions. About Prisma Health Center For Family Medicine. Available to US-based employees Change location. Our goal is to improve the health of all South Carolinians by enhancing clinical quality, the patient experience and access to affordable care, as well as conducting clinical research and training the next generation of medical professionals. See BBB rating, reviews, complaints, &amp; more. Dr. David I. Gaines is a Gastroenterologist in Greenville, SC. Dr. Angelica M. Soberon is a physiatrist in Greenville, South Carolina and is affiliated with multiple hospitals in the area, including Prisma Health Patewood Hospital and Prisma Health Greenville . Prisma Health Patewood Hospital is certified by the Centers for Medicare &amp; Medicaid Services (CMS). Overview. Prisma Health officials said that despite negotiations . Tel: (864) 573-9441. . Inspire health. Dr. Thelma C. Alleyne is a radiologist in Greenville, South Carolina and is affiliated with multiple hospitals in the area, including Prisma Health Oconee Memorial Hospital and Prisma . Prisma Health Center for Health and Occupational Services (CHOS), 1020 Grove Road Greenville, SC 29605, 864-455-2300; Prisma Health Occupational Health Services Columbia, 1301 Taylor St., Suite 2H, Columbia, SC 29201, 803-296-3500; Prisma Health Occupational Health Services Seneca, 105 Omni Dr., Seneca, SC 29672, 1-833-890-2109 Prisma Health. The site will be used a primary care practice which will care for children and adults with . ﻿. Prisma Health and UnitedHeathcare are in a dispute over contract agreements. I treat patients like I would want my family to be treated and always want to give my best. Prisma Health will assist you in obtaining additional insurance if needed for moonlighting purposes and the premium expense to you may be payroll deducted for 12 months. Meet our Prisma Health Heroes. I had cataract surgery there because of recommendation from doctor friend. Veeral Oza, MD, is a gastroenterologist and interventional endoscopist with Prisma Health in Greenville, South Carolina. Be the difference. From the receptionist to your doctor, the service and care is excellent. South Carolina. 890 West Faris Road, Suite 330 Greenville, SC 29605, 864-455-1270 . I definitely feel they are five stars from the receptionist to the nurses to the Doctors!&quot; Consumers can find the accepted insurance plans on the Prisma Health website: . My dad has received top notch care and at every visit we the family have been welcomed . He graduated from University of South Alabama / College of Medicine medical school in 1997. Dr. Brittiany Gray is a Pediatrician in Greenville, SC. Ms. . Insurance Accepted; Low Cost; Medicaid Accepted; Organization Type: Clinic. Take a virtual tour of The Birthplace at Prisma Health Greenville Memorial Hospital. If admitted, patients receive the highest level of pediatric care in the region at Prisma Health Children&#x27;s Hospital, which includes a Level III (advanced level) neonatal . 1809 Wade Hampton Blvd Ste 120. . Currently, Prisma Health Center For Family Medicine specializes in Aerospace Medicine, Family Medicine, Internal Medicine/Pediatrics, Internal Medicine and Sports Medicine with 10 physicians. Prisma Health Colon And Rectal Surgery 48 CENTENNIAL WAY GREENVILLE, SC 29605 Fax: Website: www.ghs.org Accepting New Patients: No Medicare Accepted: No Medicaid Accepted: No &quot;Prisma Health accepts a number of insurance plans, and the list is readily available on our website. Dr. Azim Surka, MD is a pulmonologist in Greenville, SC. 4 Ratings. Dr. Azim Surka, MD is a Pulmonologist in Greenville, SC. Greenville, SC 29601. Prisma Health Dental Insurance. She then briefly left South Carolina to complete her residency in Obstetrics and Gynecology at the University of Florida in Gainesville, FL. You can reach out to the office of Prisma Health Greenville Memorial Hospital via phone at (864) 455-7000. He is accepting new patients. Dr. Allison Lipsey, MD is a Rheumatology Specialist in Greenville, SC. The center is open Monday through Thursday until 5 p.m. and Fridays from 8:30 a.m. until noon. . Prisma Eye Institute; Greenville Health System . At Prisma Health, we&#x27;re committed to delivering the best possible care and services for our patients and their families. Add to Favorites. . It is located at 905 Verdae Blvd Suite 102, Greenville, South Carolina 29605. This Oak Street Health location can be found at 6119 White Horse Road in Greenville, South Carolina. Prisma Health is affiliated with the Medical University of South Carolina (MUSC) and the University of South Carolina School of Medicine (USCSOM). Prisma Health Pediatrics And Internal Medicine Wade Hampton. Dr. Lebel completed a residency at Medical University of South Carolina. Prisma Health Gynecology Specialists. Insurance. 89% of all reviewers would recommend doctors at this acute care hospital to a friend or family member. I had excellent care.&quot; Ms. Dressler works in Greenville, SC and specializes in Gynecology, Obstetrics &amp; Gynecology and Nurse Practitioner. He currently practices at Lung Center-Patewood and is affiliated with Prisma Health Greenville Memorial Hospital. Prisma Health accepts most major insurance plans. I was told there is another $1180 that is pending with my insurance . Functions as a clinical and community resource, educator and consultant. His practice is focused on knee, shoulder and elbow injuries or problems, including anterior cruciate ligament (ACL) reconstruction, meniscus and cartilage issues, arthritis, rotator cuff repair, tendon tears, labral tears, SLAP injuries, and . Our goal is to improve the health of all South Carolinians by enhancing clinical quality, the patient experience and access to affordable care, as well as conducting clinical research and training the next generation of medical professionals. He received his medical degree from Rush Medical College in Chicago, and completed his gastroenterology and interventional endoscopy training at Ohio State University in Columbus and Yale University in New Haven, Connecticut. United States Phone Number: (864) 522-4888 (Main Phone Number) . Thomas E. Baumgarten, MD, is a fellowship-trained orthopedic surgeon specializing in sports medicine and arthroscopic surgery of the bones and joints. In 2006, Prisma Health became the 97th member to join University HealthSystem Consortium (UHC). BCBS Blue Essentials Exchange Plan. He is affiliated with medical facilities such as Prisma Health Greenville Memorial Hospital and Prisma Health Greer Memorial Hospital. &quot;I really enjoy my job. Be sure to call ahead with Dr. Surka to book an appointment. Interview was more situational questions instead of questions about experience. Inspire health. Greer is a nice smaller hospital to work for. View this and more full-time &amp; part-time jobs in Greenville, SC on Snagajob. Dr. Wayne Gabriel, MD is a Anesthesiology Specialist in Greenville, SC and has over 25 years of experience in the medical field. I&#x27;m confident in my ability and want to be there providing the team with what they need to help each patient.&quot;. 101 Halton Rd. She is accepting new patients and has indicated that she accepts telehealth appointments. . Greenville, SC. Phone:864-797-7350 Fax: ‍864-797-7355 .  I treat patients like I would want my family to be treated and always want to give my best. As South Carolina&#x27;s largest private, non-profit healthcare system, Prisma Health is here to create a better state of health for South Carolinians. Monday. Please visit www.benefitsformyworld.com for detailed information about health insurance and all team member benefits options for 2019. South Carolina. PGY3 residents receive $1,500 educational funds. Contact. Prisma Health Patewood Hospital, as well as other Hospitals,are institutions primarily engaged . Greenville, SC, 29607. . Applications for PGY-1 positions are only accepted through . The health system bought 3.6 acres of land in Fountain Inn for $585,000 in February. About Prisma Health Colon And Rectal Surgery. Prisma Health provides financial assistance to patients with income below federal poverty guidelines. Highly recommend him.&quot; Extended office hours, Monday, 8 a.m.-7 p.m.; Tuesday-Friday, 8 a.m. - 6 p.m.; and weekend hours, Saturday, 8-11 a.m. Prisma Health Pediatrics-Patewood is proud to offer high-quality care to the Greenville community. Allwell Medicare from Absolute Total Care. 7 reviews of Prisma Health Eye Institute - Greenville &quot;I encourage all to visit GHS Eye Institute. 864-455-7000. &quot;Prisma Health accepts a number of insurance plans, and the list is readily available on our website. Dr. Lloyd Hayes, Critical Care Medicine in Greenville, SC. Dr. Dubose originally hails from Lancaster, SC. Our fully accredited residency programs currently include 259 residents in 13 programs. I had cataract surgery there because of recommendation from doctor friend. Map &amp; Directions. Accountabilities. Accepted Health Insurance. Seven years ago applied for coding job was accepted. Liver Cancer Health Health Insurance 25 People Used Show more. Prisma Health . (patient name and room number) Greenville, SC 29605. Serve with compassion. Greenville, SC 29607. . Appointments are required, and you can use telehealth services to discuss problems. He accepts multiple insurance plans. Dr. Surka is board certified in Critical Care Medicine. Prisma Health Corporate Office. Unlike my other rheumatologist, she listens and answers questions in a way that is clear and concise. Doing a market adjustment but cutting how much PTO we get. Payment is due at time of service. Prisma Health Greenville Memorial Hospital is a medicare enrolled Acute Care Hospital in Greenville, South Carolina. It was like they were doing a personality test instead of an interview. GREENVILLE, SC (FOX Carolina) - Prisma Health hospital gave an update regarding their negotiations with UnitedHealthCare Insurance Wednesday. Prisma Health is a not-for-profit health company and the largest healthcare system in South Carolina. Send it to me at davisal@gannett.com or via mail to Angelia Davis, 32 E. Broad St., Greenville, SC 29601. Absolute Total Care Medicaid. Aetna. View Comments. This article originally appeared on Greenville News: . 890 W Faris Rd Ste 310 Greenville, SC 29605. Interview. This group makes an effort to serve and treat patients with warmth and care. (864) 522-5000. This group makes an effort to serve and treat patients with warmth and care. PGY2 residents receive $1,000 educational funds. Services are provided in accordance with accepted standards of professional practice and the policies and procedures. Prisma Health Greenville, SC 3 months ago . The Prisma Health/University of South Carolina School of Medicine Greenville Psychiatry Residency Program offers five first year Categorical positions in psychiatry. I&#x27;m confident in my ability and want to be there providing the team with what they need to help each patient.&quot;. ★★★★★. Job Summary Provides direct patient care, education and support to patients in the physician specialty practice setting. Dr. Leonard Cochrane, Critical Care Medicine in Greenville, SC. Prisma Health is a not-for-profit health company and the largest healthcare system in South Carolina. PGY1 residents receive $500 educational funds. Be sure to call ahead with Dr. Gabriel to book an appointment. She is affiliated with medical facilities such as Prisma Health Greenville Memorial Hospital and Prisma Health Greer Memorial Hospital. I have never had long wait times and in most cases have been in and out in less than an hour.&quot; We accept most insurance plans. Apply online instantly. View Comments. Prisma Health is a not-for-profit health company and the largest healthcare system in South Carolina. We believe that our approach to medical care will provide our patients with an unmatched level of innovative service . Medical Insurance, prescription drug benefits, dental insurance, vision insurance, long-term disability insurance, life insurance, liability insurance, flexible spending accounts, health savings accounts, and retirement savings plan, and additional voluntary benefits information are available by Prisma Health via the website www.benefitsformyworld.com. From the receptionist to your doctor, the service and care is excellent. Contact the gift shop at 864-455-7923. He is affiliated with medical facilities such as Prisma Health Greenville Memorial Hospital and Prisma Health Greer Memorial Hospital. The in the Upstate&#x27;s only dedicated Children&#x27;s Emergency Center treats approximately 28,000 children each year. She completed her undergraduate work at Clemson University and then attended medical school at the Medical University of South Carolina. We accept cash, checks, debit and credit cards. Dr. Patrick W. McLear is a ENT-Otolaryngologist in Greenville, SC. Prisma Health Center for Pediatric and Internal Medicine-West is a Hospital facility at 5 West Main St in Greenville, SC. The CEC is available 24 hours a day, seven days a week. 32 E. Broad St., Greenville, SC 29601. As Prisma is well aware, we have already agreed to the health system&#x27;s requested terms for a new multi-year contract that would keep its Upstate hospitals and physicians in our network after Jan 1, 2022. INSURANCE PLANS ACCEPTED . Greenville location Humana 1025 Woodruff Road, Suite J108 Greenville , SC 29607 Local: 864-968-2307 Toll Free: 1-800-967-1982 Visit the Greenville, South Carolina Humana MarketPoint office for help finding health insurance coverage for your needs. &quot;Prisma is inexplicably spreading inaccurate and misleading information to our members and employers regarding the status of our negotiation. Prisma Health Organization Address: 1350 Cleveland St . Listens well, excellent bedside manners, speaks w/ you and not at you with such a pleasant demeanor. Concerns and feedback. He is affiliated with Prisma Health Greenville Memorial Hospital. Velda Shorter, Certified Surgical Technologist. Prisma Health Center For Family Medicine is a group practice with 1 location. I interviewed at Prisma Health (Greenville, SC) in Jan 2015. Hospital in Greenville, SC. (864) 455-8300. Free courses for BLS, ACLS, PALS, NRP, and ALSO. Extremely helpful and so blessed to have found him! If you have any questions about coverage, please contact your insurer prior to scheduling an appointment. 2.8. Prisma Health Patewood Hospital is a Medicare Certified 72 Bed General Hospital located in Greenville, SC, with service to the surrounding community. If they can not reach an agreement, Prisma Health will be out of network for UnitedHealthcare users beginning in 2022. 3 reviews of Prisma Health Rheumatology Consultants of IMA - Greenville &quot;I have always had excellent service and treatment with Dr. Lipsey. Find Dr. McLear&#x27;s phone number, address, insurance information, hospital affiliations and more. Allegiance-Prisma Health Plan. 7 reviews of Prisma Health Eye Institute - Greenville &quot;I encourage all to visit GHS Eye Institute. Find Dr. Gray&#x27;s address, hospital affiliations and more. Greenville Memorial also has a lot of nice units to work on, but will depend on her specialty. Coverage of AAFP board examination registration fee if boards are taken during residency. He accepts multiple insurance plans. Dr. Fady Nassif, MD is a Critical Care Medicine Specialist in Greenville, SC and has over 32 years of experience in the medical field. Greenville, SC 29605 martha.zolides@prismahealth.org (864) 455-5777 (864) 455-5773 . Our on-site care team specializes in internal medicine, family medicine, senior care, preventive medicine, and geriatric medicine.Connect with our team of nurse practitioners, primary care physicians, and doctors through your choice of an in-person, phone, or video visit. Currently, Prisma Health Colon And Rectal Surgery specializes in Colorectal Surgery, General Surgery and Urology with 0 physician. Apply for a Prisma Health Registered Nurse (RN) - Ambulatory, Riverside Family Practice, FT, Sign-on bonus of $10,000 job in Greenville, SC. Prisma Health Colon And Rectal Surgery is a group practice with 1 location. Prisma Health - Greenville, SC. Book a COVID test with Prisma Health Greenville Memorial Medical Campus, a coronavirus testing site located at 701 Grove Rd, Greenville, SC, 29605. Dr. Joseph Lebel, MD is a gastroenterology specialist in Greenville, SC. and is affiliated with Prisma Health Greenville Memorial Hospital. Be the difference. Please call Prisma Health Center for Pediatric and Internal Medicine-West at (864) 220-7270 to schedule an appointment in Greenville, SC or get more information. Greenville, SC 29609. Oct 25, 2018. Be sure to call ahead with Dr. Lipsey to book an appointment. This acute care hospital has 446 doctor ratings including 277 doctors who are highly-rated. Note: Please contact your insurance provider to confirm participation. Last Updated: 07/22/2021. Prisma Upstate Greenville Memorial Hospital offers Private Insurance. Serve with Compassion. Her special interests include adolescent medicine, preventive medicine . Base pay range $33,000.00/yr - $53,000.00/yr Physicians &amp; Surgeons. 1 review of Internal Medicine - Maxwell Pointe Prisma Health &quot;Dr. McClure is superb! Cheer up a patient. AARP Medicare Complete by United Healthcare. 2 reviews of Prisma Health Cancer Institute &quot;It is awful if you find you or your family in need of these services but feel comfortable knowing that if you if you do this place is this best . 19 employees reported this benefit. Prisma Upstate Greenville Memorial Hospital is an acute care hospital located in Greenville, SC. &quot;I really enjoy my job. Pediatric Endocrinology Opportunity. See Reviews &amp; Make an Appointment! Utilizes advanced nursing knowledge and experience to . I had excellent care.&quot; Actual pay may be different — this range is estimated based on Debt Collector in Greenville, South Carolina, United States at similar companies. Find Dr. Gaines&#x27;s phone number, address, insurance information, hospital affiliations and more. He is accepting new patients and has indicated that he accepts telehealth appointments. Testing requirements, availability, and turnaround times are changing fluidly, so check out the latest details before you schedule your COVID test. Prisma Health is a not-for-profit health company and the largest healthcare system in South Carolina. 701 Grove Rd., Greenville, SC, 29605. Coverage of USMLE or COMLEX Step 3 registration fee. Employer Verified. Prisma Health, the largest not-for-profit healthcare provider in South Carolina, has an opening for a BC/BE Pediatric Endocrinologist to serve as a faculty Pediatric Endocrinologist. Velda Shorter, Certified Surgical Technologist. Dr. Courtney L. McFaddin (Lee) is a dermatologist in Greenville, South Carolina and is affiliated with Prisma Health Greenville Memorial Hospital.She received her medical degree from Medical . . Meet our Prisma Health Heroes. Aetna Medicare PPO. Physician practice patient billing: 864-797-6980 or 1-844-644-3160 (toll-free) With nearly 30,000 team members, 18 acute and specialty hospitals, 2,947 beds and more than 300 outpatient sites with nearly 2,000 physicians, Prisma Health serves more than 1.2 million unique patients annually in its 21-county market area that . 701 Grove Road. It was a much better hospital system to work for when it was Greenville Health System, but there&#x27;s still decent places to work. Prisma Health General Surgery - Faris Road. He currently practices at Gastroenterology Associates P.A. Address to: Prisma Health Greenville Memorial Hospital. Additional Services Internist, Pediatrician. ";s:7:"keyword";s:46:"prisma health greenville sc insurance accepted";s:5:"links";s:1230:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=road-construction-salary-near-prague">Road Construction Salary Near Prague</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=skin-care-hospital-saddar-karachi">Skin Care Hospital Saddar Karachi</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=cost-of-probation-vs-incarceration">Cost Of Probation Vs Incarceration</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=south-philadelphia-string-band-2022-performance">South Philadelphia String Band 2022 Performance</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=symptoms-of-floppy-iris-syndrome">Symptoms Of Floppy Iris Syndrome</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=uw--madison-math-research">Uw--madison Math Research</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=what-are-the-symptoms-of-charge-syndrome">What Are The Symptoms Of Charge Syndrome</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=sources-of-water-in-punjabi-language">Sources Of Water In Punjabi Language</a>,
+";s:7:"expired";i:-1;}

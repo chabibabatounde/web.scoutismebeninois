@@ -1,0 +1,367 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:17963:"Flooding in Edinburgh caused trains in and out of the city to be halted during stormy Sunday weather. Edinburgh has been issued a yellow weather warning today by the Met Office.. Trains in and out of the capital were stopped and social media images showed numerous flooded . ScotRail say their services are running at &quot;reduced speed&quot;, and some journeys may even be revised, for safety reasons. Flooding in Edinburgh caused trains in and out of the city to be halted during stormy Sunday weather. The news comes as Edinburgh basement homes in the same area were badly flooded by dramatic storms in Edinburgh this evening.. A video sent to Edinburgh Live by local Micheal, who was out walking his dog on Royal Crescent in the city&#x27;s New Town, shows water pouring into basement homes.. Following on this morning, two bridges in Annan have . UK News Published: Jul 4, 2021 Last Updated: Jul 4, 2021. As an illustration, parts of southeastern Edinburgh which tend to have poor surface water flooding in combination with low-lying rivers are: Comely Bank, Bonnington, Stockbridge, Roseburn and others. Published: 19:43, 04 July 2021 | Updated: 22 . Rain and flood in Edinburgh, ScotlandNatural disaster on July 4, 2021On Sunday, July 4th, heavy rain hit the city of Edinburgh, Scotland, causing flooding th. 04 July 2021. Emergency services attended some incidents including under one bridge in Chesser . Bring warm clothes! 09/08/2021. Flooding in Edinburgh caused trains in and out of the city to be halted during stormy Sunday weather. Downpours flooded streets in Edinburgh, Scotland, on July 4. Matt Mathers. Severe Weather || Heavy Rainfall and Scary Streets Floods in the Edinburgh, UK.#Edinburgh #Scotland #StockbridgeEdinburgh flood, flood in Edinburgh, Edinbur. Close. The Scottish Environment Protection Agency (SEPA) issued flood alerts on Tuesday and Wednesday. News Weather Scottish weather: SEPA issues flood warnings for parts of Scotland, including Edinburgh and Lothians The Scottish Environment Protection Agency (SEPA) has issued flood alerts and . Kent Travel News. The Knights beat Hagerstown 48-34 during round one. Here is the most recent information on how the flooding is affecting the Capital. Duration: 02:14 7/6/2021. Monday 05 July 2021 12:45. spring application started event; edinburgh winter weather. . — INSUREPAIR ® (@Insurepairltd) July 4, 2021 Edinburgh&#x27;s new £1 billion shopping and leisure centre, St James Quarter, was among those hit by flooding over the weekend during a record downpour for the city. Edinburgh floods: Emergency flood warning as thundersnow and . In the video, water can be seen gushing down the stairs of cellar-level flats, with an eyewitness telling . oktoberfest edinburgh. Menu. News alerts Sign me up for news alerts. 07/12/2021. Edinburgh&#x27;s brand new St James Quarter has flooded as heavy downpours battered the city during a bout of extreme weather. www . As much as 40.6 mm (1.6 inches) of rainfall was reported in one hour in parts of the city.The Royal Botanic Garden Edinburgh was closed on July 5 following flooding there, and the West Princes Street Gardens was closed for at least a day to clean up after the &quot;torrential rain.&quot;Edinburgh resident Olaf Furniss filmed this footage . close. The flooding caused trains in the capital to be stopped and homes, bars and businesses were affected Creepy flooding in Edinburgh, Scotland #Edinburgh #Scotland #hurricane #wind … By Gareth Davies, Breaking News Editor 28 October 2021 • 7:17pm. Jump to By Hannah Brown Tuesday, 10th August 2021, 8:40 am Here is the latest news on how the flooding is. Sean Seddon Monday 5 Jul 2021 1:15 pm. As much as 40.6 mm (1.6 inches) of rainfall was reported in one hour in parts of the city. By PA News . Images on social media showed multiple streets of the Scottish capital awash with rain - and the new St James Quarter which opened last month. Updated Monday, 5th July 2021, 1:23 pm After over 40mm of rainfall was recorded in a single hour in the Capital on Sunday July 4, many Edinburgh streets have been overrun with flash floods and. Up to 20mm of rain could hit Scotland capital on Monday. Trains halted and rain seeps into new shopping centre amid Edinburgh flooding. The capital was hit by torrential rain on Wednesday and Thursday, enforcing a yellow weather forecast from the Scottish Environmental Protection Agency (SEPA). &quot;Footage taken at the new shopping centre shows water leaking through the roof, flooding several floors below on Sunday afternoon when the city was in the grips of a thunderstorm. In the video, water can be seen gushing down the stairs of cellar-level flats, with an eyewitness telling . The other area team at Edinburgh was South Dearborn. Emergency services attended some incidents including . Natural disaster 5 July 2021. As Edinburgh was hit by torrential downpour, here is how the flooding unfolded in the Capital. Last updated 9th Aug 2021. Edinburgh Flooding: Severe rain in Capital with cars stuck and diversions in place Hannah Brown. . Edinburgh was plunged into chaos after a thunderstorm brought flash flooding to parts of the city causing disruption to businesses and travel. Edinburgh 500, Chaguanas this morning (18/08/2021). A weather warning for heavy rain and thunderstorms is in force across much of Scotland after a week of soaring temperatures and sun. Several flood alerts remain in place today (5 July), with more rain and thunderstorms forecast into next week. 2021. MSP Christine Jardine&#x27;s office in Corstorphine has taken on water. — Network Rail Scotland (@NetworkRailSCOT) July 4, 2021 They tweeted: &quot;We&#x27;ve had reports of flooding between Haymarket and Edinburgh. Jump to content . Monday 05 July 2021 12:45. By Councillor Osler - Action on Flooding &quot;Council notes: 1) Notes the torrential rainfall witnessed in July 2021 which resulted in serious localised flooding including areas of Blackhall, Comely Bank, Craigleith, Drylaw, Inverleith, Stockbridge and Warriston. Share. It is based upon an Open Space Audit. UK weather: Edinburgh hit by flash flooding and yellow weather warning in place for Monday. The Scottish Environment Protection Agency (SEPA) has raised flood alerts and warnings across much of Scotland, including Edinburgh and the Lothians. 2021 SuDS Champion Awards. The watchdog warned wetter conditions were expected and urged the public to be prepared. Edinburgh is still under an &quot;alarm&quot; about floods in the middle of another wet morning in the capital after several days of heavy rain. Flooding in Edinburgh 500 this morning (18/08/2021). Flooding in Edinburgh caused trains in and out of the city to be halted during stormy Sunday weather. Streets in Stockbridge in Edinburgh were overcome following torrential . Businesses on Raeburn Place, Stockbridge, Edinburgh clear up after extremely heavy rain caused flooding on Sunday (4 July 2021) The City of Edinburgh Council have offered free sandbags to all residents in the capital, ahead of the thunderstorm forecast for this afternoon. The information comes after the Met Office introduced a yellow warning of thunderstorms across the Capital and the east of Scotland. The flooding caused trains in the capital to be stopped and homes, bars and businesses were affected. 9 August 2021. Monday, 05 July, 2021, 18:16. . Matt Mathers. From highway diversions to weather warnings, right here is all it&#x27;s essential know on the flooding because it occurs. UK News Published: Jul 4, 2021 Last Updated: Jul 4, 2021. Down one at half, SD outscored the Tigers 25-11 in the second half. Flooding at Canonmills. Feb 01, 2021 . Weather warnings have been issued across Scotland, with the borders announcing a major incident and closing schools after water levels began to rise.. lake lemon 39.27n 86.44w 06/19/2021 m4.56 inch monroe in cocorahs 0705 am flash flood edinburgh 39.36n 85.96w 06/19/2021 johnson in public flooding occurring amid heavy rain. Flooding on Edinburgh Blvd and La Clave Street on Wednesday 14th October 2020 as a severe thunderstorm affected parts of West-Central Trinidad, with heavy sh. Heavy rain has caused some localised flooding on roads around Edinburgh. The Met Office warned of deluges causing flooding on Sunday across the length of the mainland with transport links expected to be affected. A torrential downpour caused businesses to flood, while . — nicola (@nicolaawilson) July 4, 2021. Edinburgh and the Lothians has been placed under alert for flooding . Torrential rain and thunderstorms have brought flooding and travel disruption to parts of the UK amid the wet start to August. A yellow weather warning has been issued for Edinburgh as the Capital faces a second day of heavy rains.. Sunday November 14 2021, 12.01am, The Sunday Times Scotland&#x27;s biggest cities, including Edinburgh and Glasgow, are at risk from rising sea levels as global warming intensifies, a leading . Pakistan tells UK to &#x27;engage constructively&#x27; with Taliban to avoid refugee disaster. Flooding in Edinburgh caused trains in and out of the city to be halted during stormy Sunday weather. Is Edinburgh Prone To Flooding? Edinburgh was hit with nearly half of its average July. Footage on social media captured the impact of the extreme weather in Glasgow and Edinburgh. ScotRail say the main routes affected are: Edinburgh to Glasgow Central via Shotts, Edinburgh to Glasgow Queen Street via Falkirk High and . Here is the weather forecast. &quot;One hour of torrential rain and the damage is real . January 31, 2022 by . The Scottish Environmental Protection Agency (SEPA) have issued an alert for Edinburgh while flood warnings have also been put in place throughout Scotland. . no cause they literally spent five years and one billion pound on the new st james centre in edinburgh just for it to flood within like two weeks of it . A yellow weather warning was . Up to 20mm of rain could hit Scotland capital on Monday. Europe is experiencing abnormal climate changes! Trains halted and rain seeps into new shopping centre amid Edinburgh flooding. Open Space 2021 is Edinburgh&#x27;s Strategy to protect, look after and expand the city&#x27;s network of green spaces for the next five years. There is even more bad news, however, as these heavy showers are predicted to last further on into this week, according to Met Office forecasts. Images on social media showed multiple streets of Sunday, August 15 2021 By Caroline Wadham 5 July 2021. The BMW […] 2021. Motorists and rail passengers are facing major disruption due to flooding across the west of Scotland. Rail operators warned of blocked lines and . Two bridges have been washed away in Scotland after a major incident was declared to evacuate 500 properties from flooding. Images on social media showed multiple streets of the Scottish capital awash . 0947 pm tstm wnd dmg 3 nne edinburgh 39.39n 85.94w 06/18/2021 shelby in public tree and limbs down on interstate 65 causing traffic backup. The news comes as Edinburgh basement homes in the same area were badly flooded by dramatic storms in Edinburgh this evening.. A video sent to Edinburgh Live by local Micheal, who was out walking his dog on Royal Crescent in the city&#x27;s New Town, shows water pouring into basement homes.. This interactive flood map will help you to identify the areas most at risk for various flooding types. The Teviot in Hawick rose to . Anatomía y fisiología capilar 4 diciembre, 2020. Scottish Water said the adverse weather was . Following weather warnings from the Met Office, torrential rain and flooding is wreaking havoc across Scotland. Edinburgh weather: Flood alerts issued for Edinburgh and the Lothians as Storm Barra hits Scotland Anna Bryan. national photographic portrait prize 2021; modern broadway musicals; what albums are taylor swift &#x27;re recording. The Strategy should be. Edinburgh clean-up under way after flash flooding yesterday.Part of the &quot;Weather Events (usually extreme) 2018+&quot; series (on this channel), see play list &quot;Wea. Heavy rain is set to continue to pour across the city after localised flooding was spotted yesterday (October 28).. Scotland flooding disruption RECAP as heavy rain and storms cause chaos across country. . Edinburgh was hit with nearly half of its average July rainfall in under an hour yesterday (4 July), as storms caused flooding across the city. Comments. Edinburgh&#x27;s flooding response as half of July&#x27;s rain falls in one hour The City of Edinburgh Council&#x27;s roads and flood prevention teams have been working throughout the night to respond to surface water and flooding as a result of extreme weather on Sunday. The Evening News reported on the floods affecting the new £1 billion Quarter. F. looding in Edinburgh caused trains in and out of the city to be halted during stormy Sunday weather. All-natural calamity 5 July 2021. The City of Edinburgh Council - 26 August 2021 Page 5 of 87 i) Deputation - Greenhill Place Residents The deputation indicated that following the flooding in August, Scottish Water had carried out a survey in their area but the residents were still unaware of the details of the outcome. best gear ratio for 1/8 mile drag racing; best primary schools in renfrewshire; . As much as 40.6 mm (1.6 inches) of rainfall was . Winter weather, in Edinburgh is a crossword puzzle clue that we have spotted 2 times. 0 . She told Forth News: &quot;We had to call out the council because there was flash flooding on St George Road outside our office and it seemed to affect shops along the road as well. Edinburgh flooding: Half of July rain fell in one hour 5 July 2021 A clean up was under way on Monday after 37mm of rain fell in an hour. Europe is experiencing unusual environment adjustments! St James Quarter, Stockbridge and Princes Street among areas of Edinburgh hit by thunderstorms and flooding. Downpours flooded streets in Edinburgh, Scotland, on July 4. Run annually by Susdrain, the awards invite the water industry to nominate someone who they believe has gone &#x27;the extra mile&#x27; to be recognised for their achievements . Experts have urged locals to be safe as torrential downpours soak the city again, with localised flooding in some areas. Downpours flooded streets in Edinburgh, Scotland, on July 4. Share page . Images on social media showed multiple streets of the Scottish capital awash with rain which also crept into homes, bars, businesses - and appeared to seep into a brand new shopping centre. Heavy Rain Leads to Flash Flooding in Central Edinburgh. Weather warnings issued. While it may seem Jul 5, 2021 - Edinburgh St James Quarter Flooding: Due to the heavy rainfall, all the streets, shopping malls, roads were flooded with water. Thundersnow Edinburgh LIVE weather updates as snow and flooding cause chaos on the roads.To keep up to date with all flooding and weather updates follow our dedicated live blog here. By Katharine Hay and Jane Bradley Sunday, 4th July. The […] Flooding in Edinburgh 500 this morning (18/08/2021). Eerie flood in Edinburgh, Scotland#Edinburgh #Scotland #hurricane #wind #wave. &quot;For safety reason, trains between Helensburgh and Edinburgh. Oct 31, 2021. 2) Thanks the efforts of Council officers, the emergency services and local residents who worked to support local communities which . Average Temperature High/Low. Images on social media showed multiple streets of the Scottish capital awash with rain which also crept into homes, bars, businesses - and appeared to seep into a brand new shopping centre. Flooding in Edinburgh caused trains in and out of the city to be halted during stormy Sunday weather. Sewage has spillt out of drains and onto streets after heavy rainfall caused flash flooding across the country. Mon 9 Aug 2021 17.54 EDT. Trains halted and rain seeps into new shopping centre amid Edinburgh flooding. By Katharine Hay Sunday, 4th July 2021, 10:51 pm Footage taken at the new. Pictures: Submitted . UK weather: Edinburgh hit by flash flooding and yellow weather warning in place for Monday. By Anna Bryan Thursday, 28th October 2021, 9:49 am October 28, 2021. A Scottish town has declared a major flooding incident as it evacuated residents and forced schools and medical centres to close . Parts of Edinburgh were left underwater yesterday after a freak storm hit the Scottish capital. The Knights saw Emily Elliott put up 14 points and Natalie Rupp record 10. The Royal Botanic Garden Edinburgh was . Several train services have been cancelled or delayed due to the torrential downpours on Thursday. In the second round, SD fell 45-34 to Southwestern Shelby. Images on social media showed multiple streets of the Scottish capital awash with rain which also crept into homes, bars, businesses - and appeared to seep into a brand new shopping centre.  We are delighted to announce that Senior Planner Julie Waldron has been named 2021 SuDS Champion in the &quot;Experienced SuDS Professional&quot; category. Images on social media showed multiple streets. 4.00 inches rainfall so far Flooding in Robin Crescent. As rain continues to fall in the capital this evening (Friday 4 December), an updated flood alert has been issued . Flooding at Cameron Toll in Edinburgh Flooding is causing major disruption in and around Edinburgh after the city was hit with heavy downpours on Monday. Updated 00:16, 5 Jul 2021 Flooding in Edinburgh caused chaos and trains in and out of the city to be halted during devastating stormy Sunday weather. A sad start to Saturday is clear . Comments. Edinburgh has been affected by flash flooding over the weekend, that has caused major delays on busy roads, and even flooding new super shopping centre St James Quarter just days after opening. flooding between Hillfoot and Bearsden meant services . A clean-up is under way in Edinburgh after storms caused flash flooding across the city. ";s:7:"keyword";s:23:"edinburgh flooding 2021";s:5:"links";s:1985:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=what-to-do-before%2C-during-and-after-a-landslide">What To Do Before, During And After A Landslide</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=electronic-recorder-flute">Electronic Recorder Flute</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=forestry-technician-education-requirements">Forestry Technician Education Requirements</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=chennai-weather-report">Chennai Weather Report</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=mountain-view-castro-street-restaurants">Mountain View Castro Street Restaurants</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=fall-in-love-with-you-tiktok">Fall In Love With You Tiktok</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=is-black-soybean-spaghetti-healthy">Is Black Soybean Spaghetti Healthy</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=2800-capital-square-apartments">2800 Capital Square Apartments</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=royalton-chic-suites-cancun-diamond-club-cost">Royalton Chic Suites Cancun Diamond Club Cost</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=car-dealership-application-form">Car Dealership Application Form</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=grateful-dead-woodstock-recording">Grateful Dead Woodstock Recording</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=crown-colony-apartments---daly-city">Crown Colony Apartments - Daly City</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=hamdard-university-pharm-d-admission-2021">Hamdard University Pharm-d Admission 2021</a>,
+";s:7:"expired";i:-1;}

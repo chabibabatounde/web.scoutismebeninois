@@ -1,0 +1,366 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:15718:"Leisure Lawns Collection was built on the heritage and tradition of quality Amish craftsmanship. We stand behind all of our furniture, knowing you'll be satisfied for years to come. Please enter your email address below to receive a password reset link.     FREE shipping, ad by StateAndMainVintage <img src="https://smhttp-ssl-18323.nexcesscdn.net/pub/media/catalog/product/cache/d04f5920d1605a04380a3b049a0e1c12/a/m/amish-polywood-adirondack-porch-swing-lcc-204.jpg", alt="amish porch swing poly classic mission adirondack"></img> Add to this the fact that poly deck furniture is maintenance free and you will be pleased you chose LuxCraft Poly Furniture.                 BarefootStore Remove the guesswork.  Note: Price is for swing frame only; swing in photo not included, Copyright  2019 Amishfurniturefactory.com. <img src="https://www.poly-lumber-furniture.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/l/l/llc-30-amish-poly-wood-childs-swing_6.jpg", alt="poly amish childs swing"></img>                          Explore the beauty and advantages of American made, Amish built, solid wood furniture!                 From shop amishwares, ad by GravuShed Stainless Steel Fasteners - We use high-quality stainless steel fasteners on all of our poly furniture which are proven to be more resistant to corrosion.                 From shop PATIOANDYARDOASIS, $355.00                                       This country swing has darling curved twig arm rests, a paneled back,     FREE shipping, ad by BestLivingUSA   so you can lay your head back and swing.                 From shop CypressMoonFurniture, $459.99 Dont see this option? Whether you choose Amish swings made of cedar, pine, aspen or polywood, you will have a swing worth keeping for generations. 	UV stabilized - fade proof Pine wood offers excellent value and a high strength to weight ratio. aspects of your furniture using our drop down boxes (shown top right), Select the color, size and other   	Chairs, gliders and swings are reinforced with aluminum angle braces.                                 Original Price $38.00 This unique porch swing is designed for two people and each seat has an individual, contoured back that reaches up with a high profile.                          	No maintenance such as painting, scraping or replacing If you would like to have a perfect porch swing to leave to your children and grandchildren, you need durable products.                  Ad from shop MforMiniatures                     $662.00, Special Price With a wide variety of wood species stains, hardware, and more, theres nothing between you and your dream furniture.                 From shop TotallyAmish, $70.00                                                              (25% off), ad by WildMoonKnots                 From shop AcousticRemedy, ad by amishwares                 Ad from shop KryssysCraftStash  These are third party technologies used for things like interest based Etsy ads. For the best experience on our site, be sure to turn on Javascript in your browser.  <img src="https://www.amishfurniturefactory.com/images/P/4' Classic Swing GRN-01.jpg", alt="swing amish classic poly swings highback vinyl porch"></img>                 Ad from shop WoodPatternExpert Fill out the requested information. Everything from our first phone call to our delivery day experience was 100% satisfactory.                 Ad from shop AmishToyBox                          Our hardwood Amish swings are available in cypress, and pinewood.                 Ad from shop TotallyAmish  Mahogany and Antique Mahogany/Black.                 ChickenNetwork                 Ad from shop InkedWoodworking <img src="https://i.pinimg.com/474x/e4/46/57/e44657f82b55154dc50b28c4b0284eee--outdoor-patio-swing-outdoor-chairs.jpg", alt=""></img> swing itself is framed in the same logs and twigs.                 From shop CSCedarProductsInc, $379.95 For the best experience on our site, be sure to turn on Javascript in your browser. 8:00 am  4:00 pm Saturday                 amishwares Expand your living space into the great outdoors, and enjoy your additional room!                 TractorBunkBeds     FREE shipping, ad by WeathervaneHill Porch Swing, A&L Furniture Co. Marlboro Red Cedar Porch Swing, A&L Furniture Co. Royal English Porch Swing, Hershyway Grandpa Series 5ft. remembering account, browser, and regional preferences, remembering privacy and security settings, personalized search, content, and recommendations, helping sellers understand their audience, showing relevant, targeted ads on and off Etsy. <img src="https://i1.wp.com/www.foreveramishpoly.com/wp-content/uploads/2018/01/amish-made-poly-5-swing.jpg?resize=315%2C420&ssl=1", alt="amish poly swing swings"></img> The Casual Back design from Berlin Gardens combines curved, slatted seat comfort with high back distinction.                 AmishToyBox                                          Ad from shop DutchCrafters LuxCraft Poly Furniture is a great choice for anyone who feels conscious of their duty to minimize damage to the environment because LuxCraft takes advantage of green recycling in their manufacturing process.                 AcousticRemedy Our Amish porch swings are available in two different materials that greatly reduce the effects of wreathing and will significantly extend the life of your Amish swing.                 From shop TheChickenNetwork, $69.99   Try contacting them via Messages to find out! Unlike regular wood, synthetic polyurethane is engineered to withstand the elements and the test of time.                     $529.60. Use the drop down boxes shown top 	Will not crack, splinter, warp or rot                 Lisaspearls Our Amish craftsmen focus on quality, so you can have the peace of mind knowing that your new outdoor furniture will last a lifetime.                 Ad from shop ChickenNetwork                 Ad from shop amishwares  Our quality, Amish-built law swings provide endless enjoyment on warm summer days and cool evenings. The Swings With Stainless Steel Hardware Option, Centerville Amish Heavy Duty 700 Lb Roll Back Treated Porch Swing, Centerville Amish Heavy Duty 700 Lb Mission Treated Porch Swing, LuxCraft Rollback 4ft. Its also home to a whole host of one-of-a-kind items made with love and extraordinary care. Cheaper outdoor swings have very little built in protection against the years of constant UV ray, moisture bombardment and temperature fluctuations. By buying an Amish porch swing rather than an outdoor swing built by other manufacturers, you will feel assured knowing that what you invested in your purchase will be worth the money by buying something that will last through the many years of harsh weather and climate conditions. 	Termite resistant Our pine wood swings are another excellent choice for your outdoor swing. Get all the latest information on New Listings, Sales and Offers. Shop eco-friendly hanging porch swings with adirondack or square backs, along with optional seat cushions and console storage.                 Ad from shop CruzeSwingsandThings                              Find out more in our Cookies & Similar Technologies Policy. The scalloped back on this porch swing stands out as a focal point in your outdoor space, but it also delivers functional benefits. These porch swings are the perfect place to relax after a hard day of work.                             $47.60, $68.00 <img src="https://smhttp-ssl-18323.nexcesscdn.net/pub/media/catalog/product/cache/e40b0692701cf2f26420af0b4bd50991/p/o/poly_double_swing_large_copy.jpg", alt=""></img>                                      Typically, orders of $35 USD or more (within the same shop) qualify for free standard shipping from participating Etsy sellers. Relax outside, watch the birds, and do some of your favorite hobby on                          Looks like you already have an account! This is made from recycled poly resin and bolted together with stainless steel hardware, so its durable in any weather.                          You are at the cabin to enjoy nature and a durable, rustic swing is one Visit our sister store Charleston Amish Furniture. Get it today. 	Will not promote bacterial growth or mildew These swings are heavy duty, all weather swingsmade by the Amish in Ohio and Pennsylvania.                          He began expanding his product line to include more wooden lawn furniture. Celebrate our 17th Anniversary with Huge Discounts, Located near the Lowcountry? <img src="https://smhttp-ssl-18323.nexcesscdn.net/pub/media/catalog/product/cache/e40b0692701cf2f26420af0b4bd50991/a/m/amish-polywood-mission-porch-swing-lcc-205.jpg", alt="amish porch swing mission classic poly outdoor polywood furniture chair pinecraft adirondack salvo theporchswingcompany"></img>                 PracticalGardenPonds                 Ad from shop RockermanofTexas <img src="https://i.ebayimg.com/images/g/ed4AAOSwi-Bem0eh/s-l300.jpg", alt="amish poly"></img> Recycled Plastic Porch Swing, A&L Furniture Co. This poly porch swing's straight lines and high back add sophistication                 CindysPrairieOutpost     FREE shipping, ad by TrendsFromThen  JavaScript seems to be disabled in your browser. Patio swings can come in many shapes and sizes, but all outdoor swings have the capability of providing a place for you to relax when the weather is nice. Regular Price:                                               From shop LoDoDenverVintage, Sale Price $28.50 While we make every effort to provide accurate information, typographical errors in product descriptions, availability or pricing may occur. Swing into country style with this rustic porch swing.     FREE shipping, ad by TheTwistedTreehouses  Farmhouse Furniture. Some Assembly Required. Learn more. wood double swing will make sitting outside your cabin a pleasure.  Etsys 100% renewable electricity commitment includes the electricity used by the data centers that host Etsy.com, the Sell on Etsy app, and the Etsy app, as well as the electricity that powers Etsys global offices and employees working remotely from home in the US. Many sellers on Etsy offer personalized, made-to-order items. <img src="https://smhttp-ssl-18323.nexcesscdn.net/pub/media/catalog/product/cache/e25150f909917745b1d2d88a1bcd5d58/a/m/amish-made-seaaira-adirondack-polywood-porch-swing.jpg", alt="swing"></img> <img src="https://cdn.shopify.com/s/files/1/0277/1763/2135/products/amish-outdoor-furniture-5-ft-classic-swing_431e9b45-7cf4-418c-a58c-114cd069a19b_360x.jpg?v=1619531664", alt="swings"></img>                                                                  $303.99, $379.99  The Wildridge Classic 4' Porch Swing is made in the USA from over 95% recycled poly lumber and marine-quality fasteners.                          There was a problem subscribing you to this newsletter.  Adding an Amish outdoor swing to your home will provide you with a great way to enjoy the outdoors in a relaxed and comfortable way.                  From shop RustysWoodworking, ad by DirectUnderwood Weatherwood/Black, Cherrywood/Black, Aruba Blue/Black, Red/Black,                 From shop RockermanofTexas, $419.95 The POLYWOOD Nautical 48" Swing will sooth your worries away.                 From shop InkedWoodworking, $304.99 Amish craftsmen are just showing that they are aware that the times changed and they are trying to contribute to the conservation of the environment.                 Ad from shop TrendsFromThen <img src="https://www.outdoorpolyfurniture.com/images/products/preview/pwf101-vaf920.jpg", alt="swing frame vinyl amish gardens swings porch outdoorpolyfurniture poly outdoor hover zoom"></img>   Send me exclusive offers, unique gift ideas, and personalized tips for shopping and selling on Etsy.  Captcha failed to load.                                          Ad from shop GravuShed Will not fade or rot out like wood. If you select wood, you get a durable and attractive cypress swing that will stand up to repeated use over the years.                                      This two-person swing has a tall, high back bench shape.                 InkedWoodworking The distinctive design looks timeless and fits into a wide variety of dcor styles.                                 Original Price $25.96                          Quality Assurance - We only use the highest quality products.                  This comfy Amish vinyl swing set for two has high curves on the back, With such a wide range of seating, patio furniture, poly swings and more, in such a great choice of colours, you are sure to find the right product for your outside area. Learn more here. The resulting finished poly vinyl porch swing contains over 90% recycled post consumer waste material, by weight.                 From shop ChickenNetwork, $55.99 Closed on Tuesday and Sunday, Copyright J&L Amish Depot - Website Design, Develoment & SEO by. 	Assembled with stainless steel hardware Traditional English Porch Swing, Porchgate Amish Heavy Duty 700 Lb Rollback Console Treated Porch Swing With Hanging Ropes, Centerville Amish Heavy Duty 700 Lb Roll Back White Porch Swing, Porchgate Amish Made Mission White Porch Swing, Porchgate Amish Heavy Duty 700 Lb Rollback Console Treated Porch Swing, Porchgate Amish Made Haven 5ft.                              FREE shipping, ad by Lisaspearls                                      At Farmhouse Furniture, we give you the freedom to customize our furniture to fit your own style and needs.                                 Original Price $379.99 All our outdoor swings are hand-built by Amish craftsmen in Lancaster, Pennsylvania using high quality, durable synthetic poly wood. Absolutely! As he began offering them for sale at local farmers markets and shops, the customer interest grew.                 Ad from shop BarefootStore Tangerine/Black, Yellow/Black, Lime Green/Black, Blue/Black, Antique                             $28.50, $38.00 Check items to add to the cart orselect all, Regular Price:                           ad by AmishToyBox Try using a different browser or disabling ad blockers. Shipping policies vary, but many of our sellers offer free shipping when you purchase from them. Our American made long-lasting furniture will be with you for years to come, sturdy enough to hold your kids and grandkids as the years go by.     FREE shipping, ad by PracticalGardenPonds                                      The material used, called Polyvinylethylene is derived from post consumer plastic bottles such as milk jugs and water bottles.  The poly lumber lets you relax                 CypressMoonFurniture In 2020 alone, purchases on Etsy generated nearly $4 billion in income for small businesses. <img src="https://smhttp-ssl-18323.nexcesscdn.net/pub/media/catalog/product/cache/e25150f909917745b1d2d88a1bcd5d58/a/m/amish-polywood-mission-porch-swing-lcc-205.jpg", alt="swings amish polywood"></img> Eastampton Township, NJ 08060  Thank you! <img src="https://smhttp-ssl-18323.nexcesscdn.net/pub/media/catalog/product/cache/e40b0692701cf2f26420af0b4bd50991/a/m/amish-polywood-classic-porch-swing-lcc-202.jpg", alt="swing amish poly outdoor porch classic jack frame 70z wl bronze"></img>                 CreativityU Yes!                 From shop PracticalGardenPonds, $519.00 Recycled Plastic Porch Swing, SimplyPoly Amish Made Classic Recycled Plastic Porch Swing, Liquid error (message-modal line 32): Could not find asset snippets/icon-close.liquid.                                       Our Amish artisans use methods they learned from the generations before them to craft our furniture. So many of us shared dreams and built memories in our porch swings. ";s:7:"keyword";s:34:"non hardening pipe thread compound";s:5:"links";s:1700:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=educational-placemats-for-toddlers">Educational Placemats For Toddlers</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=okada-japanese-restaurant">Okada Japanese Restaurant</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=amsterdam-pure-pilsner">Amsterdam Pure Pilsner</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=boots-and-hearts-2022-canada">Boots And Hearts 2022 Canada</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=football-sponsorship-proposal">Football Sponsorship Proposal</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=racks-evia-contact-number">Racks Evia Contact Number</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=threat-intelligence-lifecycle-gartner">Threat Intelligence Lifecycle Gartner</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=fsu-jacksonville-state-time">Fsu Jacksonville State Time</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=child-model-requirements">Child Model Requirements</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=dictionary-skills-lesson-plans-middle-school">Dictionary Skills Lesson Plans Middle School</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=choroidal-nevus-cancer">Choroidal Nevus Cancer</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=disciplinary-segregation-definition">Disciplinary Segregation Definition</a>,
+";s:7:"expired";i:-1;}

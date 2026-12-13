@@ -1,0 +1,367 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:13010:"or your federal cognizant agency. (expanded skillset). Cognizant&#x27;s Ethics &amp; Compliance Be.Cognizant page Cognizant&#x27;s Global Corporate Policies A Message from Brian Team, Each day provides opportunities to show that we are truthful, ethical, and principled. Delta base is the difference in prevailing wage base hourly rate established by the DIR and employee&#x27;s actual hourly rate for non-prevailing wage work. These notifications may involve promises regarding the selection process. Deploy process as defined in the process handbook. Log in; Entries feed; Comments feed; WordPress.org; Pages. The supervisor approves travel . The Cognizant Employees (CE&#x27;s) are the users and are responsible . The Standards align with Cognizant&#x27;s Code of Ethics. To reset your password, submit your username or your email address below. Search by email address. THIS STATEMENT OF WORK is made this 19th day of May 2008 (&quot;Effective Date&quot;) by and between The Prudential Insurance Company of America (&quot;Prudential&quot;) and Cognizant Technology Solutions U.S. Forgotten password. Featuring 694 new and updated case-based questions, organized into seven core areas of process design, this Self-Assessment will help you identify areas in which Employee handbook . However, an employee can be held liable for the complete cost of damage to a government-owned or leased vehicle resulting from gross negligence of the employee. Home Media CTS Employee Handbook 07012015 CTS Employee Handbook 07012015. Then DGEG took over the whole area of 46,000 square metres and built up the biggest . If we can find you in the database, an email will be sent to your email address, with instructions how to get access again. • Human Resource Policies are established by an organization, to support administrative functions, performance management, employee relations and resource planning. BBH BBH&#x27;s role is to provide tools &amp; resources to support mentoring relationships. For Hourly Agent &amp; Non-Agent Employees your benefits . Supported 3500+ employees at all levels, including executive leadership. All the tools you need to an in-depth Employee handbook Self-Assessment. About Cognizant Cognizant (Nasdaq-100: CTSH) is one of the world&#x27;s leading professional services companies . Associate - Projects. and employees in every country—and every Accenture entity. False. Deploy process as defined in the process handbook. Answer. An employee&#x27;s own health issues, as well as the medical needs of their family, can impact productivity. Cognizant (Nasdaq-100: CTSH) is one of the world&#x27;s leading professional services . Uses foundation program for training of fresh graduates. Mentoring Guidelines y Mentoring partnerships should contribute to the department&#x27;s business strategy and objectives. Employers and employees can also access this full set of instructions at any time by clicking the Instructions button at the top of each page when completing the form on a computer that is connected to the Internet. All previously issued handbooks and any inconsistent policy statements or memoranda are superseded. Learn about Cognizant Technology Solutions , including insurance benefits, retirement benefits, and vacation policy. an organization&#x27;s employees must need access to information that is . Otherwise you risk making HR mistakes that can be easily avoided with proper consultation. As the CSO, DSS will advise and assist your facility during . 3.4. Continuously sharpen your technical skills, your problem-solving abilities and your entrepreneurial spirit. Sector Commanders, Commanding Officers (COs), Officers-in-Charge (OINCs), and supervisors can request CISM services by consulting with the cognizant Employee Assistance 18 • Employees on off-unit incident assignments are responsible to submit the original . Some of the things GHP Family Member Services can help you with: • Request for a new identification card • Adding a new baby or other family member to your insurance • Changing your address or telephone number • Choosing a primary or specialty care practitioner • Changing your primary care . Overall Benefits and Compensations. Here are 10 types of leaves you need to accommodate within your leave policy: 1. Cognizant Technology Solutions, the US-based IT company with a large employee presence in India, ended the year 2021 with record numbers. Search by username. Check your employee handbook to see whether there&#x27;s a paragraph on job abandonment policy and voluntary termination. Self-Inspection Handbook for NISP Contractors. This Employee Handbook contains the employment policies and practices of the Company in effect at the time of publication. With nearly $13.5 billion in annual revenue and more than 260,000 employees worldwide, Cognizant during the past two decades has grown into one of the largest companies in the world. Employee Status : Full Time Employee. Disbursement should take between 3-5 days. 6. E. Designates Cognizant Employee of Accountable Property 1 . The information in this Handbook should be helpful in familiarizing employees with the Company. Employee - Up to $600* Family - Up to $1,200* The employer contribution amounts are prorated by quarter if hired in 2020: Q1 - $300/$600 Q2 - $200/$400 Q3 - $100/$200 Q4 - $0/$0 *In order to receive the full employer HSA contribution, employees must complete two wellbeing activities: 1) complete the Cigna Health Assessment on Username. Lives in Teaneck, NJ, USA A Cognizant is listed on the NASDAQ-100 and is listed under the CTSH. Companies with international operations must be cognizant of the fact that the mourning process is subject to cultural factors . Cognizant Employee (CE) is an OSMRE employee assigned personal property for use in the performance of their duties. What Cognizant Technology Solutions employees are saying. Travel : No. covers employees who are not embraced by the union&#x27;s constitution but the modern approach is to include the Executive/management terms in a separate section; thus the executives/management personnel will have all the terms and conditions of all employees but the non-exempt employees will only have access . If you determine you will need an allocation methodology for direct costs, please contact your EPA Grant Specialist for assistance. One Cognizant Employee Benefits Contractors and employees fulfill different roles and have distinct legal definitions. It is simply a guide to Employee - Up to $600* Family - Up to $1,200* The employer contribution amounts are prorated by quarter if hired in 2020: Q1 - $300/$600 Q2 - $200/$400 Q3 - $100/$200 Q4 - $0/$0 *In order to receive the full employer HSA contribution, employees must complete two wellbeing activities: 1) complete the Cigna Health Assessment on E. Designates Cognizant Employee of Accountable Property XIII-1 F. Randomly Selects Property Inventory Lists for Reinventory and Recertification XIII-1 G. Approval to Use Non-Government Property on a Government Site XIII-1 H. Government Furnished Property XIII-1. Forgotten password. Ranked among the top providers for data and AI services, Cognizant can help you make smarter, faster business decisions. i have learned and grown lot as an individual working here, new knowledge processes, etc. The Handbook prescribes separate specific procedures depending upon type of property, condition, serviceability, and repairability. In addition, third parties, such as consultants, agents and suppliers, are required to comply with the Code of Business Ethics when acting on Accenture&#x27;s behalf. Cleared employees means all employees of industrial or commercial contractors, licensees, certificate holders, or grantees of an agency, as well as all employees of subcontractors and personal services contractor personnel, and who are granted favorable eligibility determinations for access to classified information by a CSA or are being . Prepare release notes and ensure application documents are updated to reflect the changes made. The CE&#x27;s responsibilities include: (a) The proper and reasonable care, use, safekeeping, and return of Government property; . Cognizant, as a preferred vendor proposed an automation solution with a modular approach for case initiation and duplicate search steps, which reduced human. Dozens of acquisitions have fueled its expansion but also revealed its requirement for a comprehensive travel risk management program. Employers and employees may choose to complete any or all sections of the form on paper or using a computer, or a combination of both. If the firearm is unassigned, the records will reflect &quot;not assigned,&quot; and the physical location of the firearm, including office name and city (for example, District II, Muskogee gun safe). I got selected for an interview by a Client serviced by Cognizant. its employees, the public at large, and the Federal Government. Post-conference Proceedings, National Youth Participation Conference Ryan Hartwig may be one of the most important figures in American history. You will need to familiarize yourself with this handbook in preparation for the call. Please send completed agreements to Cognizant, LLC by fax or mail to: Fax: (845) 603-6442 Mail: P.O. G. Approval to Use Non-Government Property on a Government Site 1 . Training overview It has a workforce of 1,60,000 employees. The visa applications might have been denied. Cognizant Communications License Agreement. 3. Search by username. Cognizant Toronto, Ontario, Canada 3 minutes ago Be among the first 25 applicants See who Cognizant has hired for this role Apply on company website Save . 2. Read Book Cognizant Technical Interview Questions And Answers For answers for job seekers. The Eisenbahnmuseum Bochum-Dahlhausen is a railway museum situated south of the city of Bochum in the state of North Rhine-Westphalia, Germany. (4) The Cognizant Employees (CE&#x27;s) are employees who use Government property on a day-to-day basis. About Cognizant. It was founded by DGEG, the German Railway History Company in 1977 and is based in a locomotive depot that was built between 1916 and 1918 and ceased operation in 1969. 21 What Cognizant &amp; Infosys Is Doing. H. Government Furnished Property 1 I. Cognizant Employee (CE) is responsible for: 1) operating motor vehicles in a safe and prudent manner, and exercising a reasonable degree of care, skill, and judgement in the performance of their duties; 4/03/20 &quot;Cognizant agency&quot; means the Federal agency responsible for reviewing, negotiating, and approving cost allocation plans or indirect cost proposals developed under this Circular on behalf of all Federal agencies. Question 51. 3 c. The driver&#x27;s supervisor reviews the entire package, completes and signs block 82 of . reported) per the BLM Manual Handbook 1112-1 for Safety and Health Management. CE responsibilities are provided in Chapter 5 of thHandbook. Converting a contractor to an employee can protect the employer from penalties, provide a better experience for the employee, and make it simpler for both . 20 . F. Randomly Selects Property Inventory Lists for Reinventory and Recertification 1 . DSS is delegated security administration responsibilities and is the Cognizant Security Office (CSO) on behalf of the Department of Defense (DoD). Emergency Firefighter Time Report, OF-288, to their home unit through their supervisor . The Cognizant Security Office (CSO) for the DoD is Director of National Intelligence (DNI). STATEMENT OF WORK . Beware of Fraudulent Offers. B. I hereby certify that the equipment listed above has been sanitized in accordance with Appendix A of the NISTSP800-88, and pages 160-167 and pages 281 to 284 of the DOI Information Technology Security Policy Handbook. AND supports the employee in his/her career development and encourages time and effort spent on mentoring. It is the employee, operator, or . Corporation has applied for 73,722 LC and LCA from fiscal year 2019 to 2021.  Username. sign as Accountable Officer, the driver will sign as Cognizant Employee, and the supervisor will sign as Custodial Property Officer. Cognizant is committed to working with reputable business partners who share our dedication to ethical business conduct and policies. The OSMRE employee is responsible for the security of those assigned assets. While contractor designations may be appropriate for some business relationships, companies cannot simply pay people as contractors because it&#x27;s easier. This Handbook is intended to provide employees with a general understanding of some of the Company&#x27;s personnel policies. cognizant employee Senior Process Executive (Current Employee) - Farmington Hills, MI - March 4, 2019 this job definitely has room for growth and advancement. . hazard, exempt employee working in a non-exempt position). However, Client HR denied to proceed further as there is a non poaching agreement between the Client and Cognizant. ";s:7:"keyword";s:27:"cognizant employee handbook";s:5:"links";s:1821:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=repeater-radio-mixcloud">Repeater Radio Mixcloud</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=13-colonies-new-york-geography">13 Colonies New York Geography</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=pleasant-house-pub-chicago">Pleasant House Pub Chicago</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=random-german-postcode">Random German Postcode</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=wildlife-sanctuary-in-haryana">Wildlife Sanctuary In Haryana</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=large-ranches-for-sale-in-nebraska">Large Ranches For Sale In Nebraska</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=acrylic-material-for-sale">Acrylic Material For Sale</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=sunt-latin-conjugation">Sunt Latin Conjugation</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=how-many-golden-zebras-are-left">How Many Golden Zebras Are Left</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=patrick-toney-coaching-career">Patrick Toney Coaching Career</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=current-weather-berlin%2C-md">Current Weather-berlin, Md</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=glow-in-the-dark-contacts-without-blacklight">Glow In The Dark Contacts Without Blacklight</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=lebron-james-stats-vs-nuggets">Lebron James Stats Vs Nuggets</a>,
+";s:7:"expired";i:-1;}

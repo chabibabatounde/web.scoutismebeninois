@@ -1,0 +1,367 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:21314:"The pair is listed as the show&#x27;s executive . Starting in February, he and his wife, Teyana Taylor, will be starring in their own reality show, &quot;Teyana and Iman.&quot; @TeyanaTaylor &amp; @ImanShumpert represent Black Love in an all new series. The network announced that the couple is set to star in a new reality series titled, &quot;Iman &amp; Teyana We Got Love,&quot; which will offer &quot;an unfiltered. Live. Meet the Shumperts. Well, Deadline is reporting that VH1 landed the future show, which premieres in February 2018. We&#x27;ve seen her from the age of fifteen on My Super Sweet 16 to her own reality show, Teyana &amp; Iman . View in iTunes. Iman, a free agent with the Brooklyn Nets, and his wife, Teyana, are expected to star in a reality television series later this year. Teyana Taylor Plans Coco&#x27;s Baby . Instagram. News, the loving couple has secured their own reality show with the network titled We Got Love: Iman &amp; Teyana.. Teyana Taylor&#x27;s health scare leads to surgery, Iman takes the kids bowling in Chicago and Junie&#x27;s sweet personality shines as she offers to take care . Congrats to Teyana Taylor &amp; Iman Shumpert the have a new realty show on the way. The couple posted a teaser of their new show on social media last night giving us a glimpse of what&#x27;s coming. November 10, 2021. Teyana Taylor and Iman Shumpert are set to star in their own series, We Got Love Iman &amp; Teyana for E! The Sexiest Couple on Earth is getting their own reality TV series on VH1. According to E! Teyana Taylor is in a pretty enviable relationship with Iman Shumpert, which will be the focus of her new VH1 reality show. Teyana Taylor and Iman Shumpert are the coolest couple around and we&#x27;re thrilled to share that they&#x27;re coming back to our screens. The contract earned Teyana her first reality-show appearance. The Tonight Show . Teyana Taylor may have put music on pause, but she&#x27;s pressing ahead full steam with other ventures - one of which is a brand new reality series on E! 21 min Aug 11, 2021 TV-14. Multihyphenate Teyana Taylor opened up about her health in season one of her new reality show on E!, We Got Love Love Teyana &amp; Iman.After the birth of her second child, she developed lumps in her . Twitter . Here&#x27;s hoping marital bliss prevails over reality-show drama. Via LoveBScott The couple is set to give &quot;an unfiltered behind-the-scenes look at their lives juggling music, fashion, business and family&quot; with new series &#x27;We Got Love Iman &amp; Teyana&#x27; set for E! Throughout the years there have been some very famous reality show couples. Teyana Taylor and Iman Shumpert To Star in New Reality Show Nailah Spencer May 15, 2021 The Shumpert&#x27;s are coming to a screen near you soon! The New York-born songwriter got married to NBA star Iman Shumpert back in 2016, and their marriage created a lot of positive responses from fans. The one-minute clip features the couple showing their affection while bonding with their daughter. [ via ][ via ] The couple have a new show called &quot;We Got Love Iman &amp; Teyana&quot;, premiering this fall on E! Full details about the show have yet to be released but sources claim that filming for the show is allegedly taking place in Atlanta.  The show gives insight into the couple&#x27;s world as parents, celebrities, and successful businesspeople. Teyana Taylor and Iman Shumpert&#x27;s Reality Show Renewed by E! E! By Richy Rosario. As We Got Love: Teyana and Iman begins to air on E!, viewers may be wondering how tall the musician is compared to her husband. Rue joined her older sister at home after her parents gave birth to her in the family&#x27;s bathroom on . What is Teyana Taylor&#x27;s reality show? Taylor and her husband, the basketball player Iman Shumpert, are starring in an upcoming reality TV series about their lives. Boss Black woman, fitness queen and R&amp;B songstress Teyana Taylor is no stranger to the screen. Sure, with a reality show, multiple film projects and national solo tour on the horizon, it&#x27;s easy to say Teyana Taylor is on the verge — but the truth is, the singer-songwriter, actress, dancer, choreographer, director and model has actually been here all along. 00:54. time this fall, thanks to Shumpert being cast for Dancing With The Stars and the couple&#x27;s reality show, We Got Love Teyana &amp; Iman was renewed by E! Lamar and Khloe would be one that pops into my head. 00:04. USA. EXCLUSIVE: Teyana Taylor Filming New Reality Show In Atlanta theJasmineBRAND EXCLUSIVELY reports that Teyana Taylor is allegedly shooting a new reality show with her husband, Iman Shumpert, and family! CLIP 09/02/21. Teyana Taylor does not appreciate misleading headlines. At &quot;The Last Rose Petal…. &quot;My baby, Rue, she took her first crawl on. Entertainment, Friendship, Iman Shumpert, Love, TV, Teyana Taylor, family, reality, relationships S1 E1 21 min TV-14 Full Episode Reality and Game Show Primetime E! TheJasmineBrand reports the reality show was a rating hit for E! TheJasmineBrand reports the reality show was a rating hit for E! &quot;The game is changing,&quot; the NBA player says. Full story below. Performer 2 Credits. The songstress came for TMZ for pitting her against Travis Scott. 16 facts you need to know about &#x27;Wake Up Love&#x27; singer Teyana Taylor Here&#x27;s everything you need to know about the much loved couples highly anticipated show. Stars Iman Shumpert Teyana Taylor Japan See production, box office &amp; company info Add to Watchlist 1 Critic review Episodes 6 Browse episodes Top-rated 1 Season 2018 Teyana even revealed that being on the family reality show is to capture her daughters&#x27; childhoods. Teyana Taylor and Iman Shumpert are bringing their family life to your living room television screens in their new VH1 series, Teyana . You know Iman Shumpert as a basketball star who helped the Cleveland Cavaliers to the 2016 NBC Championship. Taylor has appeared on runways during Fashion Week and has also landed high-profile features, such as on Kanye West&#x27;s My Beautiful Dark Twisted Fantasy. And you&#x27;ve seen their relationship documented on the VH1 reality show Teyana &amp; Iman.. Now, E! &amp; Tiny ended its run on VH1 after six seasons and 100 episodes, the cable network is betting […] Teyana Taylor and Iman Shumpert will get plenty of T.V. The mother to be of her second child talked about her highly anticipated album called &quot;The Album&quot;, she discusses why she named the album that and what each song represents on her album. That&#x27;s right, Cleveland Cavaliers&#x27; own Iman Shumpert and his wife R&amp;B singer/model Teyana Taylor come to the small screen . that follows the life of Teyana Taylor, 30, and her husband, professional basketball player Iman Shumpert, 31. Following the release of her standout 2020 LP The Album, Taylor and. Reality shows involving celebrity personalities have graced our TV screens since the dawn of television. With 8-30 minute episodes, the show will offer an intimate look inside the . Known as one of the more flamboyant personalities in the NBA, Cleveland Cavaliers guard Iman Shumpert has always had passions outside of the game of basketball. Deadline writes: Five months after T.I. The series premiered earlier this summer in June. She&#x27;s headlining her Last Rose Petal Tour, which she briefly paused in Los Angeles on Monday, November 8.During the show, she helped a fan who was in distress. 00:58. Farewell&quot; tour&#x27;s stop in Los Angeles last night, Teyana Taylor put on quite the show, giving her fans something to remember. She stars in the VH1 reality television show Teyana and Iman, alongside her husband, NBA player Iman Shumpert. &quot;I have a dance fitness program called Fade2Fit where we make live videos of ourselves dancing,&quot; she told The Cut. Reality Cast Member . According to E!News, the loving couple has secured their own reality show with the network titled We Got Love: Iman &amp; Teyana.The show is described as &quot;an unfiltered behind-the-scenes look at their lives juggling music, fashion, business and family.&quot; Teyana Taylor And Iman Shumpert Star In New VH1 Reality Show. TheJasmineBrand is reporting the reality show was a rating . &quot;We Got Love: Teyana &amp; Iman&quot; is an authentically and unfiltered new docu-series that follows pop-culture powerhouses Teyana, Iman, and their daughters Junie B, Baby Rue and their tight-knit entourage of family and friends. Many have been speculating for sometime if Teyana Taylor would be getting her own reality show. is revisiting the couple and their kids in a new docuseries, and we&#x27;ve got all the intel on that . But thanks to a deal with BET, our drought will end soon! Last week, television network E! Shump and his wife, Teyana Taylor, will return with. Since then, the former pro athlete has been pretty busy. The show follows them as they try to form a deep bond, get closer to each other, […] EPISODE 1. Teyana Taylor and her husband Iman Shumpert are returning to reality TV. Sources said, &quot;This really is Teyana&#x27;s year. &quot;Usually my lens is on everybody else. Teyana and Iman is scheduled to start airing this February, giving fans of the couple and in-depth look into their marriage and bringing up of their young daughter Junie. Teyana Taylor and Iman Shumpert try to talk about their VH1 show while watching Baby Junie.#TeyanaAndIman #VH1Subscribe to VH1: http://on.vh1.com/subscribeT. We Got Love Teyana &amp; Iman follows the power couple through business and parenthood. This isn&#x27;t Teyana and Iman&#x27;s first foray into reality […] Apparently a killer cardio dance program. announced. Sep 15, 2021. Along with co-starring in his own reality show with his wife, Teyana Taylor, with whom he shares two children, Iman joined the Season 30 cast of Dancing With the Stars. 2021. Teyana Taylor and Iman Shumpert will be starring in an upcoming reality series about their lives. Teyana Taylor and Iman Shumpert will get plenty of T.V. Stars Teyana Taylor Iman Shumpert Courtney Gilbert See production, box office &amp; company info 1 User review Episodes 8 Browse episodes 1 Season 2021 Videos 7 Clip 1:15 Power couple, Teyana Taylor and Iman Shumpert, face big transitions in their lives as they take on the joys and challenges of growing an empire and a family. The power couple made their debut as a producer with their self-titled reality show. It came almost as an immediate response as the couple debuted their reality show, Teyana &amp; Iman, in 2018. Teyana has now put an end to her merry-go-round and settled down with her current beau, Shumpert. The couple have a new show called &quot; We Got Love Iman &amp; Teyana &quot;, premiering this fall on E! In a report posted on Thursday, May 13, E! 25 August 2021, 16:02 Here&#x27;s everything you need to know about Teyana Taylor and Iman Shumpert&#x27;s upcoming family reality show - &quot;We Got Love&quot;. 2007. &quot;My baby, Rue, she took her first crawl on camera. So what does Teyana do to look so fit? According to Celebrity Net Worth . VH1 announced Tuesday it has greenlighted Teyana &amp; Iman, an unscripted series starring Teyana Taylor and Iman Shumpert.The series . A New Reality Show. Musician and actress Teyana Taylor and NBA star Iman Shumpert have announced their upcoming reality show - &#x27;We Got Love&#x27;. You know Teyana Taylor as a singer, songwriter, dancer, music video director, and actress. Documentary Reality-TV Follows the life of Teyana Taylor and Iman Shumpert together with their family and friends, and their major goals and ambitions. Now, Taylor is headed in another direction and according to The Jasmine Brand just landed a reality television show. The Jasmine Brand exclusively shared, back in 2018, that the multi-faceted artist was preparing for a second season of her reality show. 2007. Teyana Taylor &amp; Husband Iman Shumpert Land New Reality Show &quot;We Got Love Iman &amp; Teyana&quot; May 14, 2021 by Kellie Williams Teyana Taylor &amp; Iman Shumpert Teyana Taylor and her husband Iman Shumpert are returning to reality TV. Teyana Taylor and Iman Shumpert&#x27;s Reality Shows. And, based on their social media posts, we believe this is Taylor&#x27;s final relationship. Reality &amp; Nonfiction. Teyana Taylor and Iman Shumpert have landed their own reality show and its coming next year.. Teyana already dabbles into acting and gained, even more, fame for herself when she appeared in Kanye West&#x27;s &quot;Fade&quot; video. And Junie, her first day back to school,&quot; Teyana told Maxim in June 2021. . time this fall, thanks to Shumpert being cast for Dancing With The Stars and the couple&#x27;s reality show, We Got Love Teyana &amp; Iman just got renewed for E! Teyana Taylor and Iman Shumpert reality show &quot;Teyana &amp; Iman&quot; is set for a March premiere on VH1. Teyana Taylor and husband Iman Shumpert landed a new reality show, coming to VH1 early 2018. On the last season of their show We Got Love Teyana &amp; Iman, which premiered on E!Network . Taylor announced today, along with her NBA hubby Iman Shumpert, that she&#x27;s going to star in her own reality TV series. &quot;When I look at reality shows, it don&#x27;t look like reality to me,&quot; said the Cleveland Cavaliers . time this fall, thanks to Shumpert being cast for Dancing With The Stars and the couple&#x27;s reality show, We Got Love Teyana &amp; Iman was renewed by E! It&#x27;s been two years entirely too long since we&#x27;ve gotten to see Teyana Taylor and her family on the small screen. Teyana Taylor and Iman Shumpert are headed to E! In a promo clip, which features the couple&#x27;s two-year-old daughter Junie, Shumpert reveals why he decided to do a docu-series. Teyana Taylor and Iman Shumpert are set to star in their own series, We Got Love Iman &amp; Teyana for E! Also available on the nbc app. In this series, Iman stars alongside his wife Teyana Taylor and their kids, Iman Tayla (Junie) and Rue Rose Shumpert. Teyana Taylor and Iman Shumpert are about to enter our living rooms thanks to a new reality show on VH1 titled Teyana &amp; Iman, which will chronicle the life of the newlyweds, who began dating in 2014. Reality-TV As Teyana and Iman take on the music, sports and fashion worlds, the success in their careers is only rivaled by their passion for one another and their daughter Junie. Iman Shumpert Wants a Son! Teyana &amp; Iman will follow newlyweds Taylor and Shumpert at New York Fashion Week, raising their daughter Junie, and spending time together as a family. Teyana Taylor and Iman Shumpert are headed back to reality television. Whether it be rapping, acting, or modeling, the 27-year-old Shumpert has never limited himself to one category of celebrity. Check out clips of Teyana Taylor and Iman Shumpert&#x27;s 2018 reality show below and let us know if you&#x27;ll be tuning in to watch these two navigate their day-to-day lives. Check out the series description below: This refreshingly authentic and completely unfiltered new docu-series follows Teyana Taylor and Iman Shumpert as they take the world by storm, all while juggling music, fashion, business . This show is a very easy watch since it&#x27;s not trying to be anything . Watch a mashup of the best family party moments! Now add Iman Shumpert and Teyana Taylor to the list. We Got Love Teyana &amp; Iman follows the power couple through business and parenthood. $12.99. In February 2007, she made a grand entry in a giant &#x27;Barbie&#x27; doll box in the fourth season of &#x27;My Super Sweet Sixteen.&#x27; The &#x27;MTV&#x27; series featured lavish birthday parties of rich teenagers. This series is an unfiltered look at Iman and Teyana&#x27;s lives in Atlanta, GA. announced a number of new shows, one of which was their upcoming show, We Got Love Iman &amp; Teyana.The shows title is taken from the last track of Taylor&#x27;s most recent album, &quot;We Got Love.&quot; The cut went viral for her dance moves which she performed in a workout outfit while showing off her killer body. Teyana Taylor and Iman Shumpert&#x27;s Reality Show Renewed by E! Moments ago, E!&#x27;s parent . My Super Sweet Remix. Teyana and her husband are the stars of E!&#x27;s We Got Love Teyana &amp; Iman, which premiered on June 20, 2021. The creative family has been public about their open parenting styles during their time on reality TV. Teyana Taylor and her husband, NBA player Iman Shumpert, are bringing their family to VH1 in &quot;Teyana &amp; Iman,&quot; a new reality series based on their marriage.. &quot;We combine dance and sport to make . Iman Shumpert and his wife Teyana Taylor are getting their own reality TV series (Media Punch/REX USA). Teyana Taylor Gave A Fashion Tribute To Janet Jackson At The 2017 MTV VMA&#x27;s Iman Shumpert , teyana taylor , Teyana Taylor reality show More from Hello Beautiful View in iTunes. Teyana Taylor and Iman Shumpert will get plenty of T.V. During Wednesday&#x27;s episode of Taylor and husband Iman Shumpert&#x27;s reality series, We Got Love Teyana &amp; Iman, the 30-year-old singer underwent emergency surgery in Miami after discovering lumps in . Teyana Taylor and Iman Shumpert announced that their VH1 series, Teyana &amp; Iman, will hit our tv screens on March 26th. Teyana Taylor Says This Is One Perk About Starring In Her Family&#x27;s New Reality Show &quot;It feels good for the lens to be on me and my family so I can look back and know I did a good job as a mom . &#x27;We Got Love Teyana &amp; Iman&#x27; is a family-friendly reality series on E! Shawn Grant September 15, 2021 Iman Shumpert won&#x27;t only be seen on ABC this fall. My Super Sweet 16. CC. Teyana Taylor and Iman Shumpert&#x27;s Red Carpet Style Teyana even revealed that being on the family reality show is to capture her daughters&#x27; childhoods. The series will air on E! Here&#x27;s hoping marital bliss prevails over reality-show drama. It touches upon their busy lives, close knit family, and everything in between. Description. Iman Shumpert had numerous NBA contracts to build his net worth, on top of the money he made thanks to his reality TV show on VH1 with his wife, Teyana Taylor. The details on the series are slim but the show is expected to be &quot;an unfiltered behind-the . The singer and Shumpert have been married since 2016 and share two children - Iman Jr and Rue. R&amp;B singer Teyana Taylor stopped by the Quick Silva Show with Dominique Da Diva. Iman&#x27;s wife, Teyana, got candid about her thoughts on the DWTS judges and revealed where her husband gets his dance moves from in an exclusive red carpet interview with . and will follow her as well as her husband Iman Shumpert and baby girl Junie. News , the reality television show follows Taylor, Shumpert, and their two daughters as they navigate balancing work and family life from their home in Atlanta, Georgia. EPISODE 2. Teyana Taylor and Iman Shumpert are bringing their family life to your living room television screens in their new VH1 series, Teyana &amp; Iman, Deadline reports. She recently confirmed the rumors on social media. VH1 announced Tuesday it has greenlighted Teyana &amp; Iman, an unscripted series starring Teyana Taylor and Iman Shumpert.The series . In the summer of 2021, Taylor allowed cameras inside of her home to film the first season of her brand new reality television show, &quot;We Got Love Teyana and Iman.&quot; According to E! The public is really getting to see what insiders have seen all these years. $12.99. &#x27;Teyana and Iman&#x27; is a reality show that features two popular celebrities, Iman Shumpert and Teyana Taylor who have recently tied the knot. Following this, Taylor was featured in Jay-Z&#x27;s music video &#x27;Blue Magic.&#x27; Teyana Taylor and Iman Shumpert became the parents of two kids, Iman Tayla and Rue Rose, last year. Teyana Taylor &amp; Iman Shumpert Reality Show Hits VH1 Next Year (UPDATE) By Jessica Bennett | November 15, 2017 UPDATE: It appears Teyana Taylor and Iman Shumpert have locked down a deal with VH1 for. Teyana &amp; Iman will follow newlyweds Taylor and Shumpert at New York Fashion Week, raising their daughter Junie, and spending time together as a family. ️ Catch #TeyanaAndIman MONDAY February 19 at 10/9c on VH1! Musician and actress Teyana Taylor and NBA star Iman. Teyana Taylor Workouts. calls the show a &quot;refreshingly authentic and completely unfiltered new docu-series.&quot; Teyana Taylor and Iman Shumpert are headed back to reality television. &quot;We&#x27;re just sort of figuring it out,&quot; Iman says in the show&#x27;s trailer. See Teyana Taylor full list of movies and tv shows from their career. The singer-songwriter is letting fans into the reality of her life, by starring in her own show alongside her family, which includes daughter Junie.. From the Shumperts&#x27; annual Easter celebration, to growing an empire and family while Teyana retires from music, it . The &quot;We Got Love&quot; stars surely know how to throw a good family event! The details on the series are slim but the show is expected to be &quot;an unfiltered. The newlywed . The pair is listed as the show&#x27;s executive . ";s:7:"keyword";s:26:"teyana taylor reality show";s:5:"links";s:1859:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=nyc-marathon-charity-minimum">Nyc Marathon Charity Minimum</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=unvaccinated-definition-oxford">Unvaccinated Definition Oxford</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=mens-rfid-slim-wallet">Mens Rfid Slim Wallet</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=uncle-tics-girlfriend">Uncle Tics Girlfriend</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=star-wars-iphone-12-cases">Star Wars Iphone 12 Cases</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=rooftop-at-exchange-place-yelp">Rooftop At Exchange Place Yelp</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=is-hypochlorous-acid-safe-for-cats">Is Hypochlorous Acid Safe For Cats</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=houses-for-sale-by-owner-in-blackstone%2C-va">Houses For Sale By Owner In Blackstone, Va</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=smart-caller-daily-themed-crossword">Smart Caller Daily Themed Crossword</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=do-doctors-charge-for-follow-up-visits">Do Doctors Charge For Follow Up Visits</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=infant-sweatshirt-wholesale">Infant Sweatshirt Wholesale</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=empire-mini-gs-for-sale-cheap">Empire Mini Gs For Sale Cheap</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=cumberland-elementary-schools">Cumberland Elementary Schools</a>,
+";s:7:"expired";i:-1;}

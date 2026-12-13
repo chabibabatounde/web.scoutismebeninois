@@ -1,0 +1,362 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:15125:"Most organisms are capable of producing more offspring than typically survive. Studies, courses, subjects, and textbooks for your search: Press . A. Studies, courses, subjects, and textbooks for your search: Press . So, to say Natural Selection is survival of the fittest where the fittest means more genetic fitness is a false tautology. A new plant species is introduced to Daphne Major and produces small, thin seeds. Most organisms are capable of producing more offspring than typically survive. The life of an oak barrel is between two and three years, depending on many factors. Magastos ba ang mga family planning methods? Domestication is the act of separating a small group of organisms (wolves, in this case) from the main population, and select for their desired traits through breeding. Natural Reflections Women&#x27;s Pants at up to 90% off retail price! Most organisms are capable of producing more offspring than typically survive. Domestication is the act of separating a small group of organisms (wolves, in this case) from the main population, and select for their desired traits through breeding. Most mutations have no apparent impact, thos. Certain characteristics of a species appeal to humans, who may attempt to cultivate those characteristics in future . This is usually from a change in DNA that leads to a tiny change in the species&#x27; genome. This document contains Explanations statement figuring out factors into artificial and natural selection. c. Phenotypic variation exists within populations. Assignment #2 Worth 0.5 points each 1) Which statement factors into artificial but not natural selection? Which statement factors into artificial but not natural selection? Match the term with the item that best describes it: vestigial structures, natural selection, gene pool, gene flow, balancing selection, artificial selection a. fertile individuals move into or out. Which statement factors into artificial but not natural selection? C. Phenotypic variation of a species has variable appeal to humans interested in that species. Disease resistance as a whole, not just malaria, is a strong natural selection factor for human beings. It&#x27;s all about getting […] This mechanism is what he called Natural Selection.. As time passed, more and more information about natural selection and its different . Which statement factors into artificial but not natural selection? A new plant species is introduced to Daphne Major and produces small, thin seeds. I caught some of an interview on RN yesterday morning with an erudite bioscience type, who made some very nice distinctions about what does and does not constitute evolution, including the provocative statement that in the West, humans have virtually stopped . A new plant species is introduced to Daphne Major and produces small, thin seeds. However, he gets most of the credit simply because he was the first to publish a mechanism for how evolution happened. First, natural selection is not all-powerful; it does not produce perfection. Which statement factors into artificial but not natural selection: phenotypic variation of a species has variable appeal to humans interested in that species 12. D. Phenotypic variation can influence reproductive . answer choices . A new plant species is introduced to Daphne Major and produces small, thin seeds. This document contains Explanations statement figuring out factors into artificial and natural selection. Most organisms are capable of producing more offspring than typically survive B. Posted by: Answer: I assume yo An example of artificial selection - Dog breeding. Natural vs Artificial Selection By tigtog on 2009-02-06 • ( 27). Phenotypic variation of a species has variable appeal to humans interested in that species. D. Phenotypic variation can influence reproductive . Difference Between Artificial Intelligence and Human Intelligence Artificial intelligence (AI) and human intelligence delve into cognitive functions such as memory, problem-solvin The idea of natural selection is based on the fact that: . C. Phenotypic variation exists within populations. C. Phenotypic variation exists within populations. This process is called artificial selection because people (instead of nature) select which organisms get to reproduce. 1. Home › Culture › media › Natural vs Artificial Selection. b) The origin of genetic variation is. Phenotypie variation can influence reproductive success Phenotypic variation within a species is due in part to inherited characteristics Phenotypic variation exists within populations. Which statement factors into artificial but not natural selection? Chapter 21 . A) Most organisms Sexual selection is a mode of natural selection in which members of one biological sex choose mates of the other sex to mate with (intersexual selection), and compete with members of the same sex for access to members of the opposite sex (intrasexual selection). B. Phenotypic variation of a species has variable appeal to humans interested in that species. Which of the following best describes a difference between artificial and natural selection? First, natural selection is not all-powerful; it does not produce perfection. What is the false statement? Most organisms are capable of producing more offspring than typically survive. This versatile coat boasts 650-fill power goose d Chapter 21 Review Questions.docx - 1 2 3 4 5 6 7 8 10 11 12 13 14 15 16 17 18 19 21 22 23 24 25 27 29 31 33 35 37 38 39 Light moths were able to produce. Relation between nutrient supply and crop growth 1 9-11 20 5. Answer (1 of 10): The concept for small evolutionary changes within species is fully supported by evolution via beneficial DNA mutations through natural selection. This document contains Explanations statement figuring out factors into artificial and natural selection. These are considered the components of the evolutionary mechanism of natural selection. British scientist Charles Darwin (1809-1882) was not the first scientist to explain evolution or recognize that species change over time. There are four main factors that must be present in order for Natural Selection to happen in any given environment. A. A. A. There are four principles at work in evolution—variation, inheritance, selection and time. Which statement factors into artificial but not natural selection? Which statement factors into artificial but not natural selection? b. Phenotypic variation of a species has variable appeal to humans interested in that species. These two forms of selection mean that some individuals have greater reproductive success than others within a population, for . a) most organisms are capable of producing more offspring than typically survive b) phenotypic variation of a species has a variable appeal to humans interested in that species c) phenotypic variation exists within populations d) phenotypic variation can influence reproductive . There are four main factors that must be present in order for Natural Selection to happen in any given environment. Most organisms are capable of producing more offspring than typically survive. a. most organisms are capable of producing more offspring than typically survive b. phenotypic variation of a species has variable appeal to humans interested in that species c. phenotypic variation exists within populations d. phenotypic variation can influence reproductive success C. Phenotypic variation exists within populations. Most organisms are capable of producing more offspring than typically survive. A. * Many resources add &#x27;adaptation&#x27; to their discussion of the evolutionary principles or mechanisms of natural selection and so use the VISTA framework. Most mutations have no apparent impact, thos. C. Phenotypic variation exists within populations. Phentoypic variation of a species has variable appeal to humans interested in that species. For example, the way SARS-CoV-2 evolved in bats allowed it to become the type of pathogen particularly capable of wreaking havoc on the human population. Before jumping into what all Natural Selection is (and isn&#x27;t, for that matter), it is important to know what factors must be present in order for Natural Selection to work in the first place. Natural selection is the mechanism that causes evolutionary change, helping organisms adapt to their environment. 1. Which statement factors into artificial but not natural selection? Because natural selection can produce amazing adaptations, it&#x27;s tempting to think of it as an all-powerful force, urging organisms on, constantly pushing them in the direction of progress — but this is not what natural selection is like at all. Which statement factors into artificial but not natural selection? A. Around 30,000 to 40,000 years ago, humans began domesticating wolves. C. Phenotypic variation exists within populations. Which statement factors into artificial but not natural selection? Which statement factors into artificial but not natural selection? • The neo-scholastic ethicians consider the natural order as designed by God. a. Most organisms are capable of producing more offspring than typically survive. Phentoypic variation of a species has variable appeal to humans interested in that species. What kind of pathogens would retain its ability to cause infections after being tested with powerful proteolytic chemicals that would destroy all protein across material? Assignment #2 Worth 0.5 points each 1) Which statement factors into artificial but not natural selection? Natural selection, genetic drift, and gene flow are the mechanisms that cause changes in allele frequencies over time. Which statement factors into artificial but not natural selection? Charles Darwin and Alfred Wallace published simultaneous papers in the subject in 1858, and Darwin subsequently published many additional works on evolution and natural selection. 6. C. Phenotypic variation exists within populations. His research interests are in data mining and social network analysis with emphasis on understanding and managing information diffusion in networks. Choose 1 answer : Natural selection leads to greater fitness over timewhile artificial selection has no sometimes a damaging) effect on fitness B Natural selection leads to lower fitness over time, while artificial selection improves fitness the selected group . An example of artificial selection - Dog breeding. d. Phenotypic variation can influence reproductive . Phenotypie variation can influence reproductive success Phenotypic variation within a species is due in part to inherited characteristics Phenotypic variation exists within populations. Artificial selection works the same way as natural selection, except that with natural selection it is nature, not human interference, that makes these decisions. Each of the following statements about the divergence of Brassica oleracea lineages into different food plants is true except for one. Variation B. Phenotypic variation of a species has variable appeal to humans interested in that species. It takes commitment and practice to use natural family We have a huge selection of fermentation tanks available both in stock and for custom design &amp; order! Phenotypic variation of a species has variable appeal to humans interested in that species. Because natural selection can produce amazing adaptations, it&#x27;s tempting to think of it as an all-powerful force, urging organisms on, constantly pushing them in the direction of progress — but this is not what natural selection is like at all. B. Phenotypic variation of a species has variable appeal to humans interested in that species. B. Phenotypic variation of a species has variable appeal to humans interested in that species. Answer (1 of 10): The concept for small evolutionary changes within species is fully supported by evolution via beneficial DNA mutations through natural selection. Artificial selection works the same way as natural selection, except that with natural selection it is nature, not human interference, that makes these decisions. Artificial selection is the identification by humans of desirable traits in plants and animals, and the steps taken to enhance and perpetuate those traits in future generations. This document contains Explanations statement figuring out factors into artificial and natural selection. B. Phenotypic variation of a species has variable appeal to humans interested in that species. Before jumping into what all Natural Selection is (and isn&#x27;t, for that matter), it is important to know what factors must be present in order for Natural Selection to work in the first place. When one or more of these forces are acting in a population, the population . The divergence resulted from &quot;artificial selection&quot; by humans over at least two thousand years. View assignment#2 (1).docx from BIOLOGY 10804 at Roxbury Community College. D. Phenotypic variation can influence reproductive . Anemia and the different kinds of anemia (i.e., micro and macrocytic). Which statement factors into artificial but not natural selection?  View assignment#2 (1).docx from BIOLOGY 10804 at Roxbury Community College. Most organisms are capable of producing more offspring than typically survive. Lippincott Williams &amp; Wilkins Risk Factors Aff Around 30,000 to 40,000 years ago, humans began domesticating wolves. All of the following statements are true about mutations EXCEPT: a) Mutations are almost always random with respect to the needs of the organism. Nowadays, these domesticated animals are what we call dogs! B. Phenotypic variation of a species has variable appeal to humans interested in that species. Which statement factors into artificial but not natural selection? A. Which statement factors into artificial but not natural selection? Which statement factors into artificial but not natural selection? C. Long before Darwin and Wallace, people were using selection to change the features of plants and animals. It&#x27;s all about getting […] 4.6 out of 5 stars with 416 ratings. D. Phenotypic variation can influence reproductive . Nowadays, these domesticated animals are what we call dogs! Which statement factors into artificial but not natural selection? A. Farmers and breeders allowed only the plants and animals with desirable characteristics to reproduce, causing the evolution of farm stock. Natural selection is the mechanism that causes evolutionary change, helping organisms adapt to their environment. This is usually from a change in DNA that leads to a tiny change in the species&#x27; genome. This makes stainless steel aging perfect for those wishing to preserve the natural flavor of their wine. natural reflections jacket. Artificial selection is the identification by humans of desirable traits in plants and animals, and the steps taken to enhance and perpetuate those traits in future generations. : a viroid A) Most organisms Charles Darwin and Alfred Wallace published simultaneous papers in the subject in 1858, and Darwin subsequently published many additional works on evolution and natural selection. ";s:7:"keyword";s:66:"which statement factors into artificial but not natural selection?";s:5:"links";s:1096:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=mama-cozzi-frozen-pizza">Mama Cozzi Frozen Pizza</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=mortal-kombat-logo-blue">Mortal Kombat Logo Blue</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=small-bowel-resection-diet">Small Bowel Resection Diet</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=keto-tuna-cakes-with-pork-rinds">Keto Tuna Cakes With Pork Rinds</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=gemini-2022-horoscope">Gemini 2022 Horoscope</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=flood-house-list-karnataka-2021">Flood House List Karnataka 2021</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=the-sudden-appearance-of-hope-pdf">The Sudden Appearance Of Hope Pdf</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=black-rock-hot-springs-covid">Black Rock Hot Springs Covid</a>,
+";s:7:"expired";i:-1;}

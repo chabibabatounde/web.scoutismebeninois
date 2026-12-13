@@ -1,0 +1,366 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:11899:"Contact your local DMV if you believe the placard was indeed fake. A disabled person placard allows individuals who have obtained one to park in specially marked parking spaces, as well as have additional parking benefits. Do you have to pay for parking if you have a handicap placard in California? Permanent disability parking placards are blue and are valid for four years, expiring on the applicant&#x27;s birthday. Questions regarding Handicap License Plates may be addressed by email or by phone at (402) 471-3918. You can choose to go to the local DMV office to get your application, or you can print the document online. There is no fee for a placard person with a permanent disability, and a $5 fee (per placard) if issued to a person with a temporary disability. The California Department of Motor Vehicles (DMV) issues the Application for Disabled Person Placard or License Plates (Form REF 195) once every four years. If you need a temporary placard, the fee is $6. The Application for Handicapped License Plates cannot be used to renew a Handicapped Parking Permit. Make an appointment and bring your completed application to a DMV office near you, or send by mail. To get these cards, you do not have to pay any fee. 3. But a person can generally use a parking placard as either a driver or a passenger.This means placard holders can use them in another car as long as they are in the car at the time of use.. A handicap placard hangs from a car&#x27;s rearview mirror and . It may take you up to 2 hours to apply for a parking permit: If you apply by mail, then a meeting is required. Handicapped Placards. • A . You must pay any meter or garage parking charges. New: Disabled Paid Parking Exemption Permit (DPPEP) Information - effective July 1, 2021 Due to COVID-19, the submittal process of obtaining a Disability Parking Permit for Temporary (red) and Long Term (blue) placards and special license plates has changed for each county. There is no fee for a permanent parking placards and license plates, but there is a $6 fee for a temporary parking placards. Electronic Reporting Form. The first step in the process is to get the application form. Provide the permit number, and ask the DMV to authenticate it. To get a DP Placard, you will need to do the following: Fill out and sign an Application for Disabled Person Placard or Plates (REG 195). Renewing placards. You can submit your application in person at your local DMV office or by mailing it to: DMV Placard PO Box 932345 Sacramento, CA 94232-3450 There is no fee for a permanent parking placards and license plates, but there is a $6 fee for a temporary parking placards. How do I get a disabled parking permit? Residents of California who have a permanent (non-removable) parking placard or license plates and plan to travel to another state in a different vehicle can apply for a 30-day travel parking placard. In many states you also do not need a walking disability for approval. They are not linked to a vehicle. Using disabled parking. Medical certification completed ON the application by one of the following: Physician or surgeon. A red handicap placard, which is valid for up to six months, is for a person who has a temporary disability that is expected to improve.  You have lost a lower extremity or both hands, and you appear in-person at a DMV office and submit a completed Application for Disabled Person Placard or Plates (REG 195). Travelers with a disability placard issued in California may use their parking placard in any other US state. California residents who have a permanent (non-removable) parking placard or license plates and will be traveling to other states in another vehicle can apply for a travel parking placard that is valid for 30 … Emirates ID + copy. Handicapped plates and placards do not waive parking fees. W ith a California disabled parking placard or plate, you are entitled to park in any marked disabled parking space (marked with blue curbs or the international wheelchair symbol), in short-term &quot;green curb&quot; spaces for an unlimited time, in spaces designated for residents or merchants, and at metered spaces for free. The Center for Autism . For handicap drivers and other disabled individuals who require special handicap tags for easy-access parking spots due to disability, MVD Express is your friendly and fast one-stop shop. I lost my parking placard. Look up handicap placards on your state&#x27;s DMV website. Disabled Veteran license plates are available to veterans with a 100% service-connected disability. Make an appointment and bring your completed application to a DMV office near you, or send by mail. Each state provides an application, accessible online, for parking placards. A qualifying disability is defined as blindness or any condition that significantly limits a person&#x27;s . But having a handicap parking permit can allow you greater freedom to live your life. Provide the permit number, and ask the DMV to authenticate it. The fee for Disabled License Plates is the regular registration . Disability placards Look up handicap placards on your state&#x27;s DMV website. Proof of Dubai citizenship, or a residence visa from Dubai, or a registered vehicle in Dubai, or a proof that the customer resides in Dubai. Have a licensed physician (or surgeon, optometrist, etc.) The First Step to Obtain a Handicapped Placard Before you go to the DMV and take a number, you must first visit your doctor to get a written recommendation for why you require a handicapped placard. A vehicle that is altered to accommodate a disabled individual. For additonal information regarding out of state placard requirements, please contact the Park Pass Sales Office at (800) 777-0369 ext. Physician&#x27;s assistant. Learn how to use your placard, plate, decal or tab and identification card, where you can park, and how to report disabled parking abuse. In New York, for example, the New York DMV&#x27;s application for a Parking Permit or License Plates for Persons with Severe Disabilities reads that a person can apply under these conditions: Through Customer Happiness Centres Copy of the passport for residents. You can get the Application for Disabled Person Placard or Plates (Form REF 195) by going to your local California Department of Motor Vehicles (DMV) Office or printing the document online. A holder of a passenger vehicle disability plate is entitled to a temporary disabled placard. Do I Need An Appointment To Get A Handicap Placard? For more information about reserved parking for people with disabilities, read the DMV brochure, Parking for People With Disabilities.Who is eligible for vehicle plates for disabled persons or a parking permit for disabled persons?The NY State Vehicle and Traffic Law defines the permanent disabilities that qualify. Renewing placards. Download the Application for Persons with Disabilities Parking Placard and/or License Plate (Form VTR-214) Have your doctor or health care provider complete the Disability Statement section of the application. There is no fee for a permanent parking placards and license plates, but there is a $6 fee for a temporary parking placards. California residents may apply for CA disability placards provided they meet the eligibility requirements set forth by the state Department of Motor Vehicles (DMV). In order to obtain a placard, Form MV-145A (PDF), &quot;Persons with Disability Parking Placard Application&quot; must be completed by the person with a disability, a health care provider, or a police officer and returned to PennDOT. When applying for handicapped parking placards, a handicapped placard application must be completed by a medical physician. How do I return a handicap placard in California? Disabled persons parking spaces are governed by the State of California and citations are issued to vehicles not displaying the proper placard. Surrender the placard (if it is damaged). State laws throughout the United States say that handicap permit holders are the only people that can legally use them. But AAA cannot help with the medical. Contact your local DMV if you believe the placard was indeed fake. There is no fee for a placard issued to a person with a permanent disability, and a $5 fee (per placard) if issued to a person with a temporary disability. Complete the Part A of the application form - Permanent and Temporary. are the parent or legal guardian of a person who is permanently disabled and incapable of operating a motor vehicle. The placard should not be hung from the rearview mirror when the vehicle is being operated.. With a California disabled parking placard or plate, you are entitled to park in any marked disabled parking space (marked with blue curbs or the international wheelchair symbol), in short-term &quot;green curb&quot; spaces for an unlimited time, in spaces designated for residents or merchants, and at metered spaces for free. Copy of the residence visa for residents. They might expedite processing; call your local AAA office. Permanent Disability Parking Placards. May be used in any vehicle that the disabled person is operating or in which the disabled person is a passenger. Please click on the link of the county you reside in to learn […] How can I get a handicap placard? Getting Your Placard To get a placard, the DMV advises that you place your order by mail or fax.To do so, mail your completed application to the address on the form OR fax it to (775) 684-4797. Then the second step is to fill out the form and return it. The first step is to have a consultation with a California-licensed medical professional. How do I renew my handicap placard in Texas? This can be done via video link using a telemedicine online clinic. No crossing out, writing over sections. Is valid up to 180 days. There is a flat tax fee of $6 for holders of permanent meters and license plates. Disability license plates and placards permit vehicles to park in parking spaces marked with the international symbol of access for persons with disabilities. Individuals must apply using Form RG-007A; businesses must apply using Form RG-007B. How do I get a new one? The temporarily disabled person&#x27;s parking permit/placard: Is red in color. How do I return a handicap placard in California? Handicapped Placards. Q. Hiya Honk. When applying for handicapped parking placards, a handicapped placard application must be completed by a medical physician. Placards must be displayed from the vehicle&#x27;s rearview mirror and plates replace the license plates on the back of the vehicle. If you need to renew your Handicapped Parking Permit, please refer to the section on Handicapped Parking Permits. Disability plates may be issued to: A person with a disability that limits or impairs the ability to walk. Getting a Plate or Placard. As part of the application process, the individual&#x27;s disability must be certified by a healthcare provider. Is issued at no charge. Understanding the regulations for obtaining a handicap placard in California will help. If the placard is authentic, the DMV will have a record of the number in the system. You can get a handicap parking permit in San Diego by having a video consultation with a California medical professional on the Dr. Handicap online clinic. Fees Associated With Placards and Permits. Cannot be renewed more than 6 times consecutively. may be issued topersons with a permanent or temporary disability. And, do it correctly. Get a handicapped parking application from the DMV office or online. Surrender the placard (if it is damaged). Individuals must apply and qualify, as indicated in the table below, for a placard or plate at an NCDMV license plate agency. These do carry a fee exemption. There is no fee for a placard issued to a person with a permanent disability, and a $5 fee (per placard) if issued to a person with a temporary disability. ";s:7:"keyword";s:45:"how do i get a handicap placard in california";s:5:"links";s:1744:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=are-roper-brand-boots-good-quality">Are Roper Brand Boots Good Quality</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=oatey-plumbers-putty-on-stainless-steel">Oatey Plumbers Putty On Stainless Steel</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=secret-sauce-mcdonald%27s">Secret Sauce Mcdonald's</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=how-do-i-make-a-complaint-to-hardee%27s">How Do I Make A Complaint To Hardee's</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=connor-vanover-marfan">Connor Vanover Marfan</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=michigan-dnr-volunteer-opportunities">Michigan Dnr Volunteer Opportunities</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=the-sock-exchange-website">The Sock Exchange Website</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=woodstock-ny-christmas-eve-2021">Woodstock Ny Christmas Eve 2021</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=camelback-mountain-death-2021">Camelback Mountain Death 2021</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=call-block-memory-full-on-panasonic-phone">Call Block Memory Full On Panasonic Phone</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=synonyms-for-mass-incarceration">Synonyms For Mass Incarceration</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=mickey-mouse-crib-blanket">Mickey Mouse Crib Blanket</a>,
+";s:7:"expired";i:-1;}

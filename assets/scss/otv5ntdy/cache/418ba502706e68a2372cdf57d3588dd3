@@ -1,0 +1,367 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:18119:"For Veterinary Staff. The ASPCA Animal Poison Control Center (APCC) is your best resource for any animal poison-related emergency, 24 hours a day, 365 days a year. In 2008, the animal poison control center handled approximately 5,500 cases of pet exposure to chemical hazards. The ASPCA Animal Poison Control Center (APCC) is staffed by veterinary toxicology experts who are available 24 hours a day, 365 days a year, who are specialized in helping pet parents and their furry friends when emergency situations involving potentially toxic substances arise. Information in the app comes from the expert veterinary staff at the ASPCA&#x27;s . The ASPCA pages including the following topics: Poison Safety Tips. 512 talking about this. Urbana IL 61802. Get complete history of the animal and the exposure data. ASPCA Animal Poison Control Center on Apple Podcasts. Animal Poison Control. In addition to Animal Poison Control Center, which charges callers a $60 fee, ASPCA has another enterprise; ASPCA&#x27;s Animal Product Safety Service (APSS) for pet product makers. If you think your pet may have ingested a potentially poisonous substance, call (888) 426-4435 Before sharing the answer, they&#x27;ll ask for your credit card information. Use salt as an emetic agent. Specialties: The ASPCA Animal Poison Control Center (APCC) is dedicated to helping animals exposed to potentially hazardous substances by providing 24-hour veterinary diagnostic and treatment recommendations. Use salt as an emetic agent. The ASPCA is a non-for-profit organization, so the only way the Animal Poison Control Center can stay open is by charging that fee. (888) 426-4435 Website. For more . ASPCA Animal Poison Control Center Phone Number: (888) 426-4435. If you have any reason to suspect your pet has ingested something toxic, please contact your veterinarian or the ASPCA Animal Poison Control Center&#x27;s 24-hour hotline at (888) 426-4435 (external link). If your dog, cat, or other pet is poisoned, call 800-213-6680. Message and data rates may apply. Fax (919) 928-5881 ASPCA Animal Poison Control Center. 72 talking about this. Pet Resort &amp; Spa (919) 323-8877. . Text STOP to opt-out, HELP for more info. Get back up to 90% on vet bills with ASPCA Pet Health Insurance Quick Quote 1-888-716-1203. The ASPCA Animal Poison Control Center is dedicated to giving you tools that can educate your clients and serve as valuable resources for you and your staff. Uncover why ASPCA Animal Poison Control Center is the best company for you. While she analyzed the dog&#x27;s condition and symptoms, her assistant spoke by telephone with a toxicologist at the ASPCA&#x27;s Animal Poison Control Center (APCC). Don&#x27;t. Bathe a seizuring animal. For more . Annville-Cleona Veterinary Associates 1259 E Main St Annville, PA 17003 (717)867-2662. www.a-cvet.com. Keep the ASPCA APCC phone number handy in your clinic. We no longer ship these materials but they are available here for download. ASPCA Animal Poison Control Center App. ASPCA Animal Poison Control Center (APCC) You can help your clients handle a pet poison emergency by telling them about the ASPCA Animal Poison Control Center (APCC). The ASPCA Animal Poison Control Center is your best resource for any animal poison-related emergency, 24 hours a day, 365 days a year. ASPCA Animal Poison Control Center | 36 followers on LinkedIn. The ASPCA were the pioneers in animal poison control and they provide a fantastic and valuable service. Both options are free, expert, and confidential. 1 In 104 dogs experiencing adverse effects, sedation and lethargy were reported in 43% of the dogs. AnTox is an online, direct-entry medical records system that . Twenty five percent of those calls were in regards to human medications that were accidentally ingested. The effects of ingesting toxic plants and chemicals (cleaning solutions, drugs, cigarettes, etc.) Toxicology &amp; Poison Control. The ASPCA Animal Poison Control Center (APCC) is your best resource for any animal poison-related emergency, 24 hours a day, 365 days a year. ASPCA Animal Poison Control Center. Pet Poison Control - American College of Veterinary Pharmacists. Get the inside scoop on jobs, salaries, top office locations, and CEO insights. The ASPCA Animal Poison Control Center (APCC) runs 24/7/365 to help your animal by providing the most useful veterinary. ASPCA Animal Poison Control Center (APCC) ©1994 Melissa Kaplan . Poisoning from e-cigarettes is a relatively new threat to animals. The ASPCA Animal Poison Control Center (APCC) in Urbana provides toxicology educational programs, consulting services, review of case data as an alternative to traditional animal research, and a 24-hour veterinary diagnostic and treatment hotline. From rescue to recovery to adoption, the ASPCA is there for animals every step of the way. How to Treat Rodenticide Poisoning in Horses. We pride ourselves in not just. The ASPCA Animal Poison Control Center (APCC) is your best resource for any animal poison-related emergency, 24 hours a day, 365 days a year!. The effects of ingesting toxic plants and chemicals (cleaning solutions, drugs, cigarettes, etc.) You&#x27;ll also find an ASPCA Animal Poison Control Center (APCC) magnet, so you can keep APCC&#x27;s information handy should you need to call us about your pet. Lilies from the Lilium and Hemerocallis genera have been linked to acute kidney injury in cats after ingestion; and even a sniff of a small amount of pollen is enough to lead to concerns, as Callie&#x27;s owners found out one Friday morning: https://bit.ly/2TwprPI. Summer internships are available for ANSC students with interest in veterinary toxicology and animal welfare. 24/7 Animal Poison Control Center for both Pet Owners and Veterinarians. ×. This means that the ASPCA&#x27;s Product Safety Service has a close alliance with the very corporations whose products have made pets sick. The ASPCA Animal Poison Control Center (APCC) is your best resource for any animal poison-related emergency, 24 hours a day, 365 days a year. Pet Poison Control storey 2021-06-07T15:49:38-05:00. If you think your pet may have ingested a potentially poisonous substance, call (888) 426-4435. ASPCA Animal Poison Control Center (ASPCA-APCC) - 1.888.426.4435. 795 talking about this. The ASPCA&#x27;s Animal Poison Control Center shares important tips for recognizing and treating battery poisoning in pets. ASPCA ANIMAL POISON CONTROL CENTER College of Veterinary Medicine University of Illinois 888-426-4435. The ASPCA Animal Poison Control Center (APCC) runs 24/7/365 to help your animal by providing the most useful veterinary. Contact Poison Control right away if you suspect a poisoning. In 2020, the APCC helped over 370,500 animals. Now imagine that this harrowing experience ends with a sigh of relief when your veterinarian assures you that Henry will be fine. Poison control system was estimated at $136 million in 2011, and with healthcare inflation likely. ASPCA Animal Poison Control Center. Get back up to 90% on vet bills with ASPCA Pet Health Insurance Quick Quote 1-888-716-1203. I realized it a couple hours after work when he threw up 2 of the packets and a bunch of iron. Treat the patient not the poison. They have grouped the hundreds of thousands of exposures they assisted with into the . The ASPCA Animal Poison Control Center (APCC) has developed a sophisticated veterinary database system, AnTox™. 1-800-213-6680 ($39.00 per incident includes initial consultation &amp; follow-up calls) will vary based on the size of the animal, what it or how much it ate and drank . We are your best resource for any animal poison-related emergency, 24/7/365. Reviews from ASPCA Animal Poison Control Center employees about ASPCA Animal Poison Control Center culture, salaries, benefits, work-life balance, management, job security, and more. Focusing on dogs, cats, horses, and birds, the ASPCA Animal Poison Control Center&#x27;s (APCC) free mobile app helps owners quickly identify over 300 potential everyday hazards, providing crucial information about the severity of the problem and critical next steps. Last year, the ASPCA Animal Poison Control Center (APCC) in Urbana, IL, answered more than 167,000 phone calls about pets exposed to possibly poisonous substances. Pet Resources ASPCA Animal Poison Control Center. A consultation fee may apply. This is usually done with poison 1080. 24/7 ANIMAL POISON CONTROL CENTER: (855) 764-7661 Call Now In this section, you&#x27;ll find a wealth of resources from the ASPCA Animal Poison Control Center and from shelter medicine veterinarians—all specially designed for shelter and private-practice veterinarians. The ASPCA Animal Poison Control Center (APCC) runs 24/7/365 to help your animal by providing the most useful veterinary. AnTox is a comprehensive clinical animal toxicology data collection and retrieval system that helps identify and characterize toxic effects of substances in animals. The toll-free telephone is (888) 426-4435 . ASPCA Animal Poison Control Center Phone Number : (888) 426-4435. Case distribution was analyzed by species, sex, age, weight, seasonality, treatment intervention and final outcome. ×. The ASPCA Animal Poison Control Center reported 417 incidences involving single-agent trazodone exposures in 379 dogs from 2009 to 2013. Don&#x27;t. Bathe a seizuring animal. Available 24 Hours a Day. By providing my mobile number, I agree to receive periodic text messages from the ASPCA. Keep the ASPCA APCC phone number handy in your clinic. Find out what works well at ASPCA Animal Poison Control Center from the people who know best. Veterinary Resource. Information in the app comes from the expert veterinary staff at the ASPCA&#x27;s . How to Treat Rodenticide Poisoning in Horses. Web View The ASPCA established the APCC to help pet parents and veterinarians with poison-related emergencies. 1717 South Philo Rd, Ste 36 Urbana, IL 61802 (888) 426-4435. 4,504 Followers, 135 Following, 145 Posts - See Instagram photos and videos from ASPCA Animal Poison Control (@aspca_apcc) The ASPCA National Animal Poison Control Center is the largest poison control hotline for animals in North America and is open 24 hours a day, seven days a week. The ASPCA Poison Control Center offers recommendations for rodenticides ingested by horses. ASPCA Animal Poison Control Center (APCC) ©1994 Melissa Kaplan . If you think your pet may have ingested a potentially. Order Online Tickets. The APCC is an income-producing business. We do not imply that Snopes, APCC or ASPCA would generate a story for any form of quid pro quo, only that it is a serious lapse in disclosure. Help is available online with web POISON CONTROL ® or by phone at 1-800-222-1222. Nearly 25,000 of cases involved exposure to one of the top pet toxins — human . The ASPCA owns the Animal Poison Control Center. (Always stabilize the animal first.) Top 10 Pet Toxins of 2020. The ASPCA Animal Poison Control Center is manned 24 hours a day, seven days a week. Call 911 right away if the individual collapses, has a seizure, has trouble breathing, or can&#x27;t be awakened. The center is committed to protecting and improving the lives of animals through toxicology educational programs and non-traditional research. Ataxia was reported in 16% and vomiting in 14%.  Stabilize the animal before attempting decontamination procedures. The ASPCA National Animal Poison Control Center. Your clients can call them at 1-888-426-4435 any . The ASPCA Animal Poison Control Center (APCC) is a resource every pet parent should know about. ASPCA National Animal Poison Control Center. A consultation fee may apply. ASPCA Animal Poison Control Center Phone Number: (888) 426-4435. If you think that your pet may have ingested a potentially poisonous substance, call (888) 426-4435. The ASPCA Animal Poison Control Center (APCC) is your best resource for any animal poison-related emergency, 24 hours a day, 365 days a year. ASPCA Poison Contral Page. We recommend that if you ever suspect that your pet has ingested . ASPCA Animal Poison Control Center Phone Number: (888) 426-4435. A fee may apply. We are pleased to announce that the animal poisons centre has teamed up with aspca animal poisons control centre (us) and veteducation for the 2020 toxicology symposium. 1-888-4ANI-HELP. Also, under that fee, the pet owner, any treating veterinarians, or anybody really can call back with any questions or concerns at no additional charge. Treat the patient not the poison. Medical professionals will appreciate the suggested actions to take, toxin . Poisons household products. Focusing on dogs, cats, horses, and birds, the ASPCA Animal Poison Control Center&#x27;s (APCC) free mobile app helps owners quickly identify over 300 potential everyday hazards, providing crucial information about the severity of the problem and critical next steps. Veterinary Resource. As more smokers indulge in vaping, the ASPCA Animal Poison Control Center and Pet Poison Helpline report a growing number of cases of pets being sickened by e-cigarettes and their components. Their trained experts are just a phone call away if they suspect their pet has ingested or been exposed to something poisonous. 16,631 talking about this. Five-hundred and ten cases of ethylene glycol (EG) exposures in animals were compiled by the ASPCA National Animal Poison Control Center from July 1995 through December 1997. 1717 Philo Rd Ste 36. 1-888-4ANI-HELP. The organization&#x27;s number is 1-888-426-4435, and it charges a $65 consultation fee as of early 2015. The ASPCA® is not an insurer and is not engaged in the business of insurance. 1717 South Philo Rd, Ste 36 Urbana, IL 61802 (888) 426-4435. ASPCA Animal Poison Control Center Phone Number: (888) 426-4435. ASPCA&#x27;s Animal Poison Control hotline Today my dog, Chopper, decided it would be a great idea to eat a couple of those HotHands hand-warmers while I was at work. The ASPCA Poison Control Center offers recommendations for rodenticides ingested by horses. The ASPCA-APCC is staffed by board-certified veterinary toxicologists and specialist technicians with access to the largest veterinary-related toxin database available. This free app can be used by the general public as well as veterinarians to get basic information about the toxicity of various foods, plants, medications, and indoor and outdoor hazards in dogs, cats, horses, and birds. Get complete history of the animal and the exposure data. The ASPCA Animal Poison Control Center (APCC) runs 24/7/365 to help your animal by providing the most useful veterinary. 2401 Reliance Avenue Apex, NC 27539. 72 talking about this. (Always stabilize the animal first.) You can call their pet poison control hotline at 1-888-426-4435 any hour of the day or night, and any day of the year including weekends and holidays. Compare pay for popular roles and read about the team&#x27;s work-life balance. If you think your pet may have ingested a potentially poisonous substance, call (888) 426-4435. 1-888-426-4435 ($65.00 consultation fee) 1-888-299-2973 (for no additional charge follow-up calls) Pet Poison Helpline. When you call, have the following information available: your name, address and telephone number; the type of poison and the amount the pet was exposed to; the product container or packaging available for reference . The ASPCA&#x27;s Animal Poison Control Center shares important tips for recognizing and treating battery poisoning in pets. Make Reservations. The Animal Poison . Stabilize the animal before attempting decontamination procedures. 400 talking about this. The APCC is staffed by board-certified veterinary toxicologists and professionals specially . Menu &amp; Reservations. Each year the ASPCA Animal Poison Control Center (APCC) compiles its data from the calls they receive about pets exposed to toxins and releases the Top 10 categories of potential poisons. The aspca animal poison control center (apcc) has provided the following guide for knowing which cleaning products, human medications and cosmetic items to keep out of. A consultation fee may apply. Lifesaving information is clearly detailed on top toxins, medication, people and pet food, indoor and . Dogs and … Tickets. Products are underwritten by United States Fire Insurance Company (NAIC #21113. The National Animal Poison Control Center of the ASPCA (American Society for the Prevention of Cruelty to Animals) can be reached by calling 1-888-4ANI-HELP (1-888-426-4435). 28 episodes. 180,000 calls were answered by the ASPCA Animal Poison Control Center in 2013 about suspected pet poisonings. In 1996 the ASPCA acquired the Animal Poison Control Center (APCC) call center. Summer internships are available for ANSC students with interest in veterinary toxicology and animal welfare. If you think your pet may have ingested a potentially poisonous substance, call (888) 426-4435. Get help online or Call 1-800-222-1222. The ASPCA Animal Poison Control Center (APCC) in Urbana provides toxicology educational programs, consulting services, review of case data as an alternative to traditional animal research, and a 24-hour veterinary diagnostic and treatment hotline. The ASPCA Animal Poison Control Center (APCC) runs 24/7/365 to help your animal by providing the most useful veterinary. Morristown, NJ), produced and administered by C&amp;F Insurance Agency, Inc. (NPN # 3974227), a Crum &amp; Forster company. ASPCA ANIMAL POISON CONTROL CENTER College of Veterinary Medicine University of Illinois 888-426-4435. The ASPCA just announced its list of the Ten Most Common Pet Toxins of 2010. 14 Reviews. will vary based on the size of the animal, what it or how much it ate and drank . ASPCA Animal Poison Control Center is a research company based out of 1717 PHILO RD, Urbana, Illinois, United States. Plants that are poisonous to pets. The Center consults with animal owners, veterinarians, and others about poisoning exposures and other toxicology issues. Available 24 Hours a Day. Established in 1978. Hospital Office (919) 303-3456. ";s:7:"keyword";s:27:"aspca animal poison control";s:5:"links";s:1925:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=how-to-schedule-annual-physical-exam-kaiser">How To Schedule Annual Physical Exam Kaiser</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=side-effects-of-pilocarpine-eye-drops">Side Effects Of Pilocarpine Eye Drops</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=cumberland-elementary-schools">Cumberland Elementary Schools</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=old-point-comfort-marina-rates">Old Point Comfort Marina Rates</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=the-photographer-book-summary">The Photographer Book Summary</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=pontiac-trans-sport-van-for-sale-near-london">Pontiac Trans Sport Van For Sale Near London</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=star-wars-visions-displate">Star Wars Visions Displate</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=google-map-of-western-pennsylvania">Google Map Of Western Pennsylvania</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=comptroller-of-currency-nominee">Comptroller Of Currency Nominee</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=cleveland-clinic-executive-team">Cleveland Clinic Executive Team</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=preventive-screening-checklist">Preventive Screening Checklist</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=how-to-cook-with-herbs-and-spices">How To Cook With Herbs And Spices</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=water-polo-risk-assessment">Water Polo Risk Assessment</a>,
+";s:7:"expired";i:-1;}

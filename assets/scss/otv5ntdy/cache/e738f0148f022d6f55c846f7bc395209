@@ -1,0 +1,366 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:13059:"Nightlife. Bruderhof Communities. Bruderhof Communities In Pa is categorized under Games Toys and Children&#x27;&#x27;s Vehicles Manufacturers (SIC code 3944). My path to Rwanda was an unusual one in the first place: I grew up in the Bruderhof communities in Pennsylvania and England. (Official Page) Love your neighbor, share everything: this is what Jesus wants for all people. Martin Lutz. Menzenschwand can be easily reached from Freiburg, Zurich or Basel in about an hour. Our communities have events open to the public all the time. Phone number (724) 329-1100. Bruderhof Communities In New York Website (845) 778-7561 80 Coleman Rd Walden, NY 12586 5. While some people confuse them with more reclusive groups such as the Amish, they run a publishing house and welcome visitors as well. 75 were here. Could&#x27;ve been better. They plan to refurbish the Hiwassee campus, and in time, operate a Christian community of families, an elementary school, and a workshop. If you are interested in visiting us for a stay of several days or longer, at one of our locations in the United States (NY, PA, NC, or FL), England, Germany, Australia, or Paraguay, please fill out the form below and we&#x27;ll get back to you about making arrangements. It was 1982. This value is 71.6% higher than average parcel value in Hunter. We are a fellowship of families and singles, practicing radical discipleship in the spirit of the first church in Jerusalem. Location. While in Harlan, Francine Wareham, This West Virginia community is a forty-five minute drive from our Pennsylvania-based New Meadow Run and Spring Valley communities. Not good. Home; Members; SHOP; Spiritual Direction. Bruderhof | 64 followers on LinkedIn. Archives &amp; Manuscripts Collection Guides Search within In 1995, the group expanded, buying a former sports college in Nonington, Kent. In that tradition, the Bruderhof, an international, intentional Christian community movement, published Foundations of Our Faith and Calling in 2012. We try to love our neighbor and share everything. With the rise of Hitler the community fled, going first to England and then to Paraguay. (724) 329-1100. In 2018, Harlan had hosted a youth group from Bellvale Bruderhof, so we were familiar with the strong work ethic and hands-on skills that are associated with members of the Bruderhof communities. Great. 76 were here. The Website and its entire contents, features and functionality (including but not limited to all information, software, text, displays, images, video and audio, and the design, selection and arrangement thereof), are owned by the Bruderhof, its licensors or other providers of such material and are protected by United States and international . Images from British photojournalist Danny Burrows bring the stories to life. RR 213 Rifton, NY 12471. Church Communities International | 10 followers on LinkedIn. The Darvell commune in Robertsbridge is one of two Bruderhof communities in the UK As older men gathered around her to pray, Samantha, remembers feeling scared and confused. Visit the Bruderhof We love hosting guests at our communities. This book examines part of the development of the Bruderhof community, which emerged in Germany in 1920. The Darvell Bruderhof community was established in Robertsbridge in 1971 after the group purchased land previously used as a tuberculosis hospital. As of April 2021, there are a total of 18 Bruderhof communities in the United States. Browse Nearby. Bruderhof youth festival readied . Mennonite Heritage Center Bus Tour Bruderhof Community at Spring Valley September 15 &amp; 16, 2015. Bruderhof Communities. With the several thousand members, there surely isn&#x27;t a way that everyone agrees, and sometimes it happens that someone will speak up and say so. Total value of the parcel on Platte Clove Rd, Hunter estimated by assessor is $158,500. The majority of its associate degree graduates went on to complete bachelor&#x27;s degrees elsewhere. 75 were here. The community was forced to flee in 1937 after refusing to join the Nazi Party, and many members moved to England. Bruderhof members SIMEON BEN-ELIEZER and JAMIEN ALEXANDER report in from Ecuador, where they are on a six-month-long assignment with Heifer International. Welcome to the Bruderhof. (Official Page) Love your neighbor, share everything: this is what Jesus wants for all people. 76 were here. Map &amp; Directions. We are a fellowship of families and singles, practicing radical discipleship in the spirit of the first church in Jerusalem. What is Spiritual Direction? Another Life is Possible | The Bruderhof is an intentional Christian community of more than 2,700 people living in twenty-three settlements on four continents. FARMINGTON -- The children were preparing for a crusade yesterday at the New Meadow Run Bruderhof community, a crusade that included thatching a Native American longhouse, building a Tibetan yurt, rehearsing music and painting signs. (New Meadow Run Bruderhof, photo by Darius Clement. I believe the Bruderhof&#x27;s publishing house itself uses American English.SONORAMA 20:05, 27 July 2019 (UTC) 0. They have several locations throughout the world, including several in NYS in Ulster, Orange and Greene Counties. The parcel is owned by Bruderhof Communities In Ny , Inc. Some events are recurring - many locations have weekly dinners or Bible studies. . Not good. (Official Page) Love your neighbor, share everything: this is what Jesus wants for all people. Restaurants. Home; Members; SHOP; Spiritual Direction. The college closed on May 10, 2019 due to financial issues. Catholic Worker Communities, 175 locations, mainly in USA A Window into a Christian Community at 100 Years. Restaurants. Get directions, reviews and information for Bruderhof Communities in NY in High Falls, NY. The Bruderhof are an intentional Christian Community of more than 2700 people living in twenty-three settlements on four continents. This included sharing goods. Bruderhof Communities (Church Communities International) a Christian community movement with branches in the United States, England, Germany, and Australia. Could&#x27;ve been better. We gladly renounce private property and share everything in common. Posts about Bruderhof written by lutzmart. The Bruderhof is an intentional Christian community with locations worldwide. 5 star rating. This time it&#x27;s a stunning mural at the County&#x27;s new vaccination location in Goshen. The rolling hills that immediately surround Darvell include woods and hedge-lined fields, usually grazed by sheep and cows. Improve this answer. 0. Heifer is a charity that empowers communities and families to turn hunger and poverty into hope and prosperity. Community members sought to model their life on the New Testament. Setting: Situated in the picturesque Laurel Highlands of southwest PA, New Meadow Run is just 60 miles south of Pittsburgh PA on National Pike/Hwy 40. Recent Post by Page. (Official Page) Love your neighbor, share everything: this is what Jesus wants for all people. I suspect most editors of the English-language wiki about the Bruderhof are based in America. You could be the first review for Bruderhof Communities. &quot;Sometimes on Epiphany, the young children catch sight of three kings on noble steeds riding through the community. Bruderhof | 64 followers on LinkedIn. Also in 2005, the Bruderhof opened a community in Armidale, New South Wales, Australia. The Bruderhof is a Christian communal organization in the Anabaptist tradition, with a hundred-year history in Europe and the US. Schedule Spiritual Direction Appointment In 2005, the Bruderhof opened a community in Inverell, New South Wales, Australia, where they operate the sign-writing business Danthonia Designs. Phone number (845) 658-7700. Since 2016, some members now live in a small Bruderhof community in Peckham, South-East London. Also in 2005, the Bruderhof opened a community in Armidale, New South Wales, Australia. Today at 11:41 AM. Events. This value has been taken from Hunter public records. The Bruderhof opened a community in Elsmore, New South Wales, Australia in 1999. OK. 4 star rating. In my late teens, with no idea what I wanted to do with my life, I took a job outside the community that led me eventually to help in a Ugandan organization assisting street children. Browse Nearby. Not good. 5 star rating. . etcatholic.org. Add Hours. Plough. As part of our discipleship, individual members and families willingly relocate among settlements if there is a need. 103 members. By Steve Levin, Post-Gazette Staff Writer . Be the first to review! 5,566 Followers, 75 Following, 1,539 Posts - See Instagram photos and videos from Bruderhof (@bruderhofcommunities) The. 2y. In this case, pictures are worth more than thousands of words. Bruderhof members do not live as monks and nuns but are a congregation of families, children, and single people who live on their community locations worldwide. Over time, the community grew, and now has over 3000 members in 29 different locations. The Bruderhof (the name means &quot;the place of brothers&quot; in German) is a network of communities that originated in Germany in the 1920s. Bruderhof Community Website (518) 589-5103 2255 Platte Clove Rd Elka Park, NY 12427 4. Spring Vly Farmington, PA 15437. Bruderhof Communities The Bruderhof is an intentional Christian community; we live in twenty-three settlements on four continents. Location. The Bruderhof Christian movement is based around common ownership and was founded in Germany in 1920 by protestant theologian Eberhard Arnold. Setting: 5 star rating. Share. (Official Page) Love your neighbor, share everything: this is what Jesus wants for all people. The Bruderhof is a movement of about 2,500 pacifistic Christians banded together in six communes in the United States -- in New York, Pennsylvania and Connecticut -- and two in England. We are similar to our other large Bruderhof settlements in that we include a lively mix of families and singles, young and old. Phone number (724) 329-1100. Duke University Libraries. The community consists of about 3,000 members spread across 23 locations in five different countries. Home Bruderhof believes that another life is possible. 1 star rating. 2 star rating. 0. ﻿. (Official Page) Love your neighbor, share everything: this is what Jesus wants for all people. Good. They were founded in 1920, by the Protestant theologian Eberhard Arnold, his wife Emmy and sister-in-law Else von Hollander in Germany, as a response to the . Beliefs and practice 2 star rating. to RSVP, call us at 212-283-5693, email to . Beliefs and practice The Darvell Bruderhof community was established in Robertsbridge in 1971 after the group purchased land previously used as a tuberculosis hospital. OK. 4 star rating. 1 star rating. Shopping . 80 were here. We are an intentional Christian community of more than 3,000 people living in twenty-nine settlements on five continents. &quot;Society Of Brethren&quot; &quot;Bruderhof&quot; Place Names in North America and Europe 1997.  (Official Page) Love your neighbor, share everything: this is what Jesus wants for all people. Join the Harlem House Bruderhof Community every Wednesday evening at 6:45pm for Barbeque and Games on our Stoop and every Thursday, for dinner and discussion of faith, discipleship, current events, and more. filled with intriguing accounts by Bruderhof members and engaging photographs of them. 0 reviews that are not currently recommended. Church Communities International, also known as the Bruderhof, is an international Christian community. Get Directions. Photojournalist Danny Burrows spent the best part of a year traveling to Bruderhof locations in England, Germany, the United States, and Australia. We gladly renounce private property and share everything in common. OK. 4 star rating. What is Spiritual Direction? the fact that the Bruderhof communities were Covid-free, SWAP felt good about hosting their young people. And some are one-time occurrences such as retreats or conferences. 3 star rating. Nightlife. In 1990, the Spring Valley Bruderhof was founded adjacent to the New Meadow Run Bruderhof in Farmington, Pennsylvania. You could be the first review for Bruderhof Communities. In 1995, the group expanded, buying a former sports college in Nonington, Kent. Good. The age of this building is 61 years. Some are seasonal - from Christmas carol sings to harvest festivals. In 2005, the Bruderhof opened a community in Inverell, New South Wales, Australia, where they operate the sign-writing business Danthonia Designs. An account of the Bruderhof community&#x27;s faith and the scriptural basis for its members&#x27; beliefs and practices.. From the New Testament onward, Christians have testified to their faith through the written word. 75 were here. Christian community aquires Hiwassee College, establishes new home in Madisonville By Dan McWilliams The Bruderhof Christian community, which has some 3,000-plus people in 27 settlements wor…. ";s:7:"keyword";s:31:"bruderhof communities locations";s:5:"links";s:1730:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=rikiya-katsukame-height">Rikiya Katsukame Height</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=why-was-the-quiet-zone-established">Why Was The Quiet Zone Established</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=dapper-verification-code">Dapper Verification Code</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=possum-merino-sweater">Possum Merino Sweater</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=groupon-peppermill-reno">Groupon Peppermill Reno</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=names-that-mean-empathy">Names That Mean Empathy</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=michael-kors-jet-set-travel-black-multi">Michael Kors Jet Set Travel Black Multi</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=national-parks-summer-jobs">National Parks Summer Jobs</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=youngest-person-to-attend-met-gala">Youngest Person To Attend Met Gala</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=weight-bearing-exercises-for-flaccid-upper-extremity-pdf">Weight Bearing Exercises For Flaccid Upper Extremity Pdf</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=oversized-scarf-designer">Oversized Scarf Designer</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=he%27s-too-dangerous-to-be-left-alive-gif">He's Too Dangerous To Be Left Alive Gif</a>,
+";s:7:"expired";i:-1;}

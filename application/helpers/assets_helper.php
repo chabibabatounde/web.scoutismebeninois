@@ -6,6 +6,13 @@ if ( ! function_exists('css_url')){
 		return urlDeBase() . 'assets/css/' . $nom . '.css';
 	}
 }
+
+if ( ! function_exists('alabri_url')){
+	function alabri_url($lib){
+		return urlDeBase() . 'assets/mediatheque/abrismaltraitance/' . $lib ;
+	}
+}
+
 if ( ! function_exists('js_url')){
 	function js_url($nom){
 		return urlDeBase() . 'assets/js/' . $nom . '.js';

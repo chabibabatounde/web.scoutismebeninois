@@ -1,0 +1,368 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:19975:"GauchoMart.com23120 SW 115th Ave Miami FL 33170(305) 859-1571 M-F 9AM-4PM ESTadmin @ gauchomart.com. DO NOT USE FABRIC SOFTENER, Conair Chrome Custom Cut, Home Haircutting Kit, 21, Conair Chrome Custom Cut, Home Haircutting Kit, 21 Piece Kit, CVS Health Rapid White Tooth Whitening Kit, Fresh, CVS Health Rapid White Tooth Whitening Kit, Fresh Mint. 				Homepage  For the best experience on our site, be sure to turn on Javascript in your browser. Only [caracteres] characters left to earn your CoINNs. Apple and the Apple logo are trademarks of Apple Inc., registered in the U.S. and other countries. Great discounts on the best brands. More information, Automatic translation It is essential that lenses are clean, and especially that they are properly maintained. Receive exclusive offers and news that will brighten up your day! If lens are heavily soiled, rinse under water before application of cleaning spray. Advisory: A dirty cloth can scratch lenses- for best results machine wash cloth occasionally. Glasses, phone screens & lenses, laptop screens, camera lenses. ZEISS Lens Cleaning Kit with travel pouch, ZEISS 2 oz Lens Cleaning Kit: Water, Proprietary detergents and preservatives. My old cleaner left my glasses very clean, the water ran off easily, and left no streaks. Here's a breakdown of Instacart delivery cost: When an item you want is out-of-stock at the store, your shopper will follow your replacement preferences. Lightly spray ZEISS Lens Cleaning Spray onto the microfiber cloth and clean both sides of lenses. In the Instacart app or website, you can report: The price for this product is set by the individual retailers and varies among them. In order to give you a better service Tradeinn uses cookies. item 2 Zeiss Lens Care Pack - 2 - 8 Ounce Bottles of Lens Cleaner 2 Microfiber Clean item 3 Zeiss Lens Care Pack - 2 - 8 Ounce Bottles of Lens Cleaner 2 Microfiber Clean item 4 Zeiss Lens Care Pack - 2 - 8 Ounce Bottles of Lens Cleaner 2 Microfiber Clean item 5 Zeiss Lens Care Pack - 2 - 8 Ounce Bottles of Lens Cleaner 2 Microfiber Clean item 6 Zeiss Lens Care Pack - 2 - 8 Ounce Bottles of Lens Cleaner 2 Microfiber Clean item 7 Zeiss Lens Care Pack - 2 - 8 Ounce Bottles of Lens Cleaner 2 Microfiber Clean 4.9 out of 5 stars based on 101 product ratings, 4.5 out of 5 stars based on 115 product ratings, 4.8 out of 5 stars based on 273 product ratings, 4.0 out of 5 stars based on 20 product ratings, 5.0 out of 5 stars based on 14 product ratings, 5.0 out of 5 stars based on 19 product ratings, 4.6 out of 5 stars based on 59 product ratings. Find the latest reductions and discover all our sales on Accessories products at amazing discount prices! Please review the product labeling and consult with your doctor with any health or medical questions. I even used it on my golf cart windshield. This four 8oz bottle pack was the best value I could find at this time. Something went wrong. Your question may be answered by our experts, sellers, manufacturers or customers who bought this product. ZEISS Lens Cleaning Solution Kit (8 fl., oz. By continuing to browse the site you are agreeing to our use of cookies. Cleans cameras, binoculars, sunglasses, eyeglasses, rifle scopes - any type of quality glass lenses. Find the best deals. We accept Visa, Mastercard, Discover and American Express. It's simple. Zeiss Lens Cleaning Solution Refills. 2 pk.). Each retailer has a pricing policy that can be found on that retailer's page. www.vision.zeiss.com. We make it visible. For any issues with an order, please contact us. Contains: Premium Microfiber Cloth 6 x 7 inches (15 x 18 cm), 2 oz (60 ml) Zeiss Spray Lens Cleaner. Keep glasses free of dirt, smudges and dust with Zeiss Lens Cleaning Kit.  The mild formula of this camera lens cleaning kit allows you to clean your glasses without damaging the lens or leaving behind residue or streaks. There's no aggressive cleaning substance used in these lens cleaning wipes, so your lenses aren't at risk of suffering damage to the optical coating or surface. <img src="https://images-na.ssl-images-amazon.com/images/I/616sihb8CCL._SX425_.jpg", alt=""></img> Product pages contain information provided by third-party sellers and other content providers. Use on your spectacles. The lowest-priced brand-new, unused, unopened, undamaged item in its original packaging (where packaging is applicable).Packaging should be the same as what is found in a retail store, unless the item is handmade or was packaged by the manufacturer in non-retail packaging, such as an unprinted box or plastic bag.See details for additional description. Your account will remain active for 45 days. Click on the following link to get more information about: Technical questions about this product (0), Write a review about this product and earn  CoINNs. item 1 ZEISS Lens Cleaning Solution Kit (8 fl., oz. You can track your order's progress and communicate with your shopper every step of the way using the Instacart app or website. Using the Instacart app or website, shop for products from your store of choice near you. While we strive to obtain accurate product information, we cannot guarantee or ensure the accuracy, completeness or timeliness of any product information. Keep out of reach of Children. Apply Zeiss Lens Cleaner to both sides of the glasses and wipe dry with the microfiber cloth. Pay in 3 interest-free instalments. The cloth and spray may be used on a wide variety of surfaces including: prescription eye and sun glasses, binoculars and scopes, safety and sports goggles, CDs, DVDs and many other glass and plastic surfaces. <img src="http://zeiss-campus.magnet.fsu.edu/articles/basics/images/microscopecarefigure5.jpg", alt="zeiss microscope clean microscopy use oil immersion maintenance care optics basics proper campus fsu magnet edu articles"></img> Zeiss cleaning products allow you to remove even the smallest dirt gently but effectively. <img src="https://i.ebayimg.com/images/g/RM8AAOSwblBfNQom/s-l400.jpg", alt=""></img> Cleaner works well on eyeglasses, tv flat screens, computers. Target does not represent or warrant that this information is accurate or complete. Gently brush away any surface dust. If an order never came, or you get someone else's order, you can reach out to Instacart Care. I don't know what changed but I may have to throw it all away and try something different. Learn more about how to place an order here. ), Skip to the beginning of the images gallery. Despite our best efforts to make sure that information is accurate, we dont guarantee it, and images, descriptions, specifications, or other attributes may be incomplete, out of date, unreliable or miscategorized. Assortment of Zeiss Lens Care Kits. 							 Product functionality  This Lens Cleaning Kit from ZEISS is a complete solution for cleaning valuable optics such as camera lenses, eyeglasses, binoculars, telescopes or spotting scopes.Includes:.1 oz Bottle of Cleaning Fluid.Microfiber Cloth.10 x Pre-Moistened Cleaning Wipes.Retractable Cleaning Brush.Air Blaster.Fabric Travel Case. The delivery date gives you an indication of how long it will take to receive the item. It acts very differently from the old cleaner and leaves dirty streaks. Prescription Eyeglass Lenses. If contact occurs rinse thouroughly with water. Cleaning Kit  This practical belt bag made from high-quality material contains everything you need to care for your lens equipment. Zeiss lens cleaner safely and quickly cleans all lenses, including eyewear with no glare coating. Made in China. Not for use on Contact Lenses. I've been using Zeiss lens cleaner on my glasses for many years and needed to replenish my supply. Copyright 2009 - 2022 by waveinn. All our devices are 100% tested to be functionally good as new. USA: 1-800-358-8258. They are suitable not only for camera lenses, filters and spectacle lenses, but also for binoculars and LCD displays such as those on your laptop or smartphone. Find out the Zeiss Lens Cleaning Kit in stock and at the best price. If contact occurs, rinse eyes thoroughly with water. Back to previous page | ZEISS 2 Oz Lens Cleaning Kit; Directions for cleaning eyeglasses: For best results use in combination with a clean microfiber cloth. Zeiss lens cleaning wipes don't contain aggressive cleaning substances that could lead to potential damage of the optical surface, coating or lens. This Lens Cleaning Kit from ZEISS is a complete solution for cleaning valuable optics such as camera lenses, eyeglasses, binoculars, telescopes or spotting scopes. - New- Sealed box- Original accessories- Full manufacturers warranty, - New- Open / Damaged or Repacked box- Essential accessories- Full manufacturers warranty, - New- Manufacturers sealed box- No accessories- Full manufacturers warranty, - Factory remanufactured as new - Manufacturers sealed box- No signs of use- Original accessories- Full manufacturers warranty, - Factory remanufactured - Manufacturers sealed box- Minimal signs of use possible- Essential accessories- Full manufacturers warranty, - Ex Demo- Retail opened box- Minimal signs of use possible- Essential accessories- 1 Year pickup and return warranty, - Ex Demo- Retail opened box (brown box)- Normal signs of use - Essential accessories- 1 Year pickup and return warranty, - A+ Grade refurbished- Approved Selection box- Minimal signs of use- Essential accessories- 1 Year pickup and return warranty, - A Grade refurbished- Brown box- Normal signs of use- Essential accessories- 1 Year pickup and return warranty, - B Grade refurbished- Brown box or Bulk packed- Heavy signs of use- Essential accessories- 1 Month carry in warranty, Buy this product and earn  28 CoINNs / $ 0.28. 				Hunt  Ingredients:Deionized water, 2-butoxyethanol, proprietary detergents and preservatives. Fair price for a good product. Zeiss Lens Cleaner allows you to clean just about every kind of lens in a gentle, yet thorough manner. <img src="https://i.ebayimg.com/images/g/FscAAOSwIXxf60Hs/s-l400.jpg", alt=""></img> <img src="https://i.ebayimg.com/images/g/a28AAOSwgTpgzkOx/s-l300.jpg", alt="zeiss"></img> TRADEINN RETAIL SERVICES, S.L. Use dry cloth for quick, convenient lens cleaning or, for a more through cleaning, use with Zeiss Lens Cleaner. Once you place your order, Instacart will connect you with a personal shopper in your area to shop and deliver your order. Zeiss cleaning wipes offer a quick and safe way for you to clean your lenses.  Keep out of reach of children.  Copyright  1995-2022 eBay Inc. All Rights Reserved. Lightly spray ZEISS Lens Cleaner onto the microfiber cloth and clean both sides of the lenses. Please do not use the `Remember me` option if using a computer with public access or that is used by more than one person. 							Shipping and returns. JavaScript seems to be disabled in your browser. If the item details above arent accurate or complete, we want to know about it. Explore our home, garden & DIY catalogue. undefined out of 5 stars with undefined reviews. Try these other fine products from Zeiss: Lens Cleaning Wipes. The kit contains one ZEISS solution spray and a microfiber cloth to remove various contaminants from your optics and electronics to help keep them clean and bright. Also have a look on our Hunt sales and choose our best offers. This product is safe for coated lenses. Remember cloths can scratch when overly dirty - for best results, machine wash occasionally. Opps! The small 8bottles can easily be carried with you while taking a trip or going on vacation. Select The Zeiss lens cleaner pack contains two individually packed 8-ouncebottles of cleaning liquid along with a microfiber cloths that are specially designed for the purpose of cleaning the lens, plus 10 ZEISS lens cleaning wipes. Avoid contact with the eyes.  The above item details were provided by the Target Plus Partner. Cleans my eye glasses and telescope lenses. Current slide {CURRENT_SLIDE} of {TOTAL_SLIDES}- Best Selling in Cleaning Equipment & Kits, Current slide {CURRENT_SLIDE} of {TOTAL_SLIDES}- You may also like, {"modules":["unloadOptimization","bandwidthDetection"],"unloadOptimization":{"browsers":{"Firefox":true,"Chrome":true}},"bandwidthDetection":{"url":"https://ir.ebaystatic.com/cr/v/c1/thirtysevens.jpg","maxViews":4,"imgSize":37,"expiry":300000,"timeout":250}}. Your feedback is important to us, your review about this product will be revised by our experts and will be published within 5 working days. <img src="https://cdn1.skinsafeproducts.com/photo/UckF8DMXIGc4DXIf-jx7Jw/small_1477177011.jpeg?1477177011", alt="zeiss wipes lens cleaning moistened count pre ingredients"></img> See how a store is chosen for you. Shop Contact Cleaning Solution at Andronico's Community Markets. We dont guarantee the accuracy of nutritional labels or any other information on product packaging. 							Accessories compatibility Copyright  1996-2022 Gaucho Enterprises Corp. All rights reserved.  Its based on the preparation time, the delivery service selected on the Shopping Basket page and when we receive cleared payment.   Also came with four hi quality micro fiber cleaning rags. Direction for Eyeglass cleaning: Unfold microfiber cloth and gently brush away surface dust and smudges. 4. Perfect for all glass and plastic spectacles, Only customers who purchase this product from bigbasket can rate and review, Copyright   Supermarket Grocery Supplies Pvt Ltd. For best results use in combination with a clean microfiber cloth. Current slide {CURRENT_SLIDE} of {TOTAL_SLIDES}- Top picked items. 							Product availability Caution: Avoid Contact with Eyes. You need to sign into your account to leave a review. Terms & Conditions | Affiliate programs | Cookies policy | Privacy policy | Legal notice | Privacy policy social networks. The store will not work correctly in the case when cookies are disabled. We use cookies to make your experience better. You can use Zeiss lens cleaning wipes at home, in the office or on the go. Carefully read and follow all package directions. Gaucho Enterprises, Corp. and related sites assumes no liability for inaccuracies or misstatements about products. 							Physical characteristics / Size / Color / Measurements Please. The cloth and spray may be used on a wide variety of surfaces including: prescription eye and sun glasses, binoculars and scopes, safety and sports goggles, CDs, DVDs and many other glass and plastic surfaces. It can be used on both sunglasses and eyeglasses. ZEISS has over 170 years of experience in the field of optics. 				Accessories. Lens Care with Microfiber Cloth: The non-abrasive, super absorbent cloth easily lifts dirt, dust and skin oils off any lens without scratching. *Customer reviews and ratings solely reflect the views and opinions of the individual contributors and are not created or endorsed by CVS Pharmacy. This lens cleaner spray from Zeiss has been formulated specially for the safe cleaning and protection of various lens types against smudges and dirt. Zeiss Microfiber Cleaning Clothes and Eyeglass Pouches. Precautions: Not for use on contact lenses. We recommend that you do not rely solely on the information presented. <img src="https://i.ebayimg.com/images/g/EC8AAOSwajFeztN7/s-l300.png", alt="2oz zeiss"></img> 2 pk. To comply with the new e-Privacy directive, we need to ask for your consent to set the cookies. This will save you time, money, and energy! The grade refers only to the aesthetic appearance of the product. You can also use these lens cleaning wipes for cleaning the screens of your laptop, monitor or tablets. Contactless delivery is available with our "Leave at my door" option. All this to ensure you get the cheapest deal every time at waveinn.  Can: 1-800-268-6489. CIF/VAT ES-B-17527524, C/ Pirineus, 9,  17460 Celr (Girona), Spain.  Only registered users can write reviews. Using the Instacart app or website, select a store of your choice near you that offers pickup, select Pickup, and then select your preferred pickup location from which you'd like to place your order. Your question will be answered by email, please make sure you provide a correct email address. For eyewear, apply cleaner to both sides of the lens and gently dry with the microfiber; for small areas, apply the cleaner directly to the microfiber cloth then clean the surface area. It includes air blower, dust brush, lens cleaning solution (30 ml), microfibre cloth (18 x 18 cm), and 10 moist cleaning wipes. To comply with the new e-Privacy directive, we need to ask for your consent to set the cookies. <img src="https://cdn.shopify.com/s/files/1/0061/7116/4790/products/AntifogKit-1_300x300.jpg?v=1619721963", alt=""></img> Ive tried several other value brands, some in bulk & others in ready to use spray bottles and this is the best performing lens cleaner Ive used.  							Original description available here. From finger prints and grains of sand to the smallest particles of dust, dirty or scratched lenses compromise picture quality. Learn more about instructions for specific items or replacements here. Gently brush away any surface dust with microfiber cloth. Do not use fabric softener. On occasion, manufacturers may modify their items and update their labels. The new cleaner does none of that. The microfiber cloth included in the pack gives an optimal cleansing when used with the cleaning solution. Keep glasses free of dirt, smudges and dust with Zeiss Lens Cleaning Kit. Select the `Remember me on this computer` option if you wish to be automatically logged on to the computer in future. Please click on each retailer to see that retailer's price for this product.   It can also be used for cleaning no-glare coated eyewear as well. Keep writing. Please not some coating are fragile and may wear off regardless of cleaning regimen used.  If you experience any of the following issues, you're eligible for a refund or credit: damaged/missing items, poor item replacements, late arrival or unprofessional service. This lens cleaner spray is a professional cleaning solution that's formulated to clean lenses in a gentle and thorough manner. You can access, rectify and delete your data, as well as exercise other rights by consulting the additional and detailed information on data protection in our Privacy Policy. Please make sure that your review focus on the product and your experience with it, this will help other customers make more confident decisions. Before you buy, use or consume a product, you should always review nutritional, ingredient and allergen information and any warnings or instructions. Direction for binoculars, scopes, googles, cameras lenses, mobile phones and tablets: Gently brush away dust with the microfiber cloth, spray on the cloth to moisten, and then wipe away the smudges. Prices, promotions, styles and availability may vary by store & online. Zeiss lens cleaner safely and quickly cleans all lenses, including eyewear with no glare coating. App Store is a service mark of Apple Inc. Android, Google Play and the Google Play logo are trademarks of Google LLC.  I have read and accept the conditions contained in the Privacy Policy on processing of my data to manage my query or request.  See our price match guarantee. ZEISS Cleaning Solution Kit is ideal for safely and quickly cleaning of all lenses.  We make it visible. Learn more. Computers, electronics and more to keep up to date with the latest technology. If you have a specific question about this item, you may consult the item's label, contact the manufacturer directly or call Target Guest Services at 1-800-591-3869. This four pack of lens cleaner goes a long way around the house and office. For the best experience on our site, be sure to turn on Javascript in your browser. Tradeinn Retail Services as the data controller will process your data in order to respond to your query or request. View cart for details. If something isn't right, you've got options. Spray contains isopropyl alcohol. ";s:7:"keyword";s:30:"what is a simulacrum titanfall";s:5:"links";s:2012:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=alchemy-equipment-singapore">Alchemy Equipment Singapore</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=aspca-animal-poison-control">Aspca Animal Poison Control</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=bioshock-infinite-protecting-flagship-core">Bioshock Infinite Protecting Flagship Core</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=famous-kitchen-utensils-brands">Famous Kitchen Utensils Brands</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=lcps-teacher-calendar-2021-22">Lcps Teacher Calendar 2021-22</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=commercial-agents-los-angeles">Commercial Agents Los Angeles</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=lee-county-school-district-transportation">Lee County School District Transportation</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=good-neighbor-pharmacy-insurance">Good Neighbor Pharmacy Insurance</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=stage-fight-choreography">Stage Fight Choreography</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=thailand-seismic-zone-map">Thailand Seismic Zone Map</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=arizona-religion-statistics">Arizona Religion Statistics</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=paypal-pre-authorization-refund">Paypal Pre Authorization Refund</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=christ-our-life-teacher-resources">Christ Our Life Teacher Resources</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=olivia-rodrigo-met-gala-2020">Olivia Rodrigo Met Gala 2020</a>,
+";s:7:"expired";i:-1;}

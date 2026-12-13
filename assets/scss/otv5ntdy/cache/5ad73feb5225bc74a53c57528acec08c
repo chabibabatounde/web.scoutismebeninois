@@ -1,0 +1,366 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:21137:"WARSAW — The Wyoming County Health Department will be hosting the &quot;2nd Dose COVID-19 Vaccination Clinics&quot; next week. mdiefenbach@batavianews.com. November 5, 2021 - Laramie County Canvassing Board certifies 6th Penny Election results. Special press release regarding the need for personal protective equipment. RIVERTON OFFICE: There will be no walk-ins Monday and Wednesday; the office will only be open for immunization records and scheduling appointments. St George, UT 84770-7063. The Los Angeles County Department of Public Health (Public Health) confirms 2,551 new cases of COVID-19. In other matters, for those who have. A limited number of free at-home COVID-19 test kits are now available in the community. Welcome to the State of Wyoming Department of Agriculture&#x27;s website. COVID Update: Genesee County nears 10,000 total cases; GLOW region at 802 active cases. Carbon County Public Health has released a schedule for COVID-19 vaccination clinics for individuals aged 70 years and older. The Wyoming Department of Health offers more than one way for eligible families to apply for healthcare coverage. Gabrielle &quot;Gabby&quot; Petito was originally from Blue Point, Suffolk County, Long Island, New York, United States. Genesee County is getting close to 10,000 COVID-19 cases, with an increase of over 200 cases over the last three days, county health officials said Thursday. (Release) - If your new year&#x27;s resolution is to search for savings and tighten your personal or family budget, great opportunities await in the Federal Health Insurance Marketplace. On Monday, the Florida Department of Health in Lee County placed a red-topped sign just steps from the water and sent out a press release after samples . &quot;This will . #GETVACCINATED ### January 19, 2022. Health officials have shut down New Chopstix Asian Bistro on CY Avenue in Casper after allegations of mislabeling its menu. A nurse enters a person&#x27;s life most often because they are sick and need help instead of by their own choice. Emergency Use Authorization for the Pfizer-BioNTech COVID-19 Vaccine for Children 5 to 11. At this time, eight . Concern for Missing Adult Male (Located) 01/03/22. 2019 News Releases. WARSAW — Free COVID-19 rapid testing will be available weekly by appointment at the Wyoming County Health Department. From cities to rural towns, stay informed on where COVID-19 is spreading to understand how it could affect families, commerce, and travel. The Kenosha County Sheriff&#x27;s Department on Tuesday identified the inmate who died early Saturday morning as Reighnn T. Post-McNab, 25, of Kenosha. Dec 17, 2021. Public Health offices in Afton and Kemmerer have received permission from the Wyoming Department of Health to begin scheduling children in this age group to receive Pfizer pediatric COVID-19 vaccine. The clinics are only for second dose administration, county officials said in a news release. Specifically, Wyoming County has the 8 th highest suicide rate in New York State, and the highest in the Rochester-Finger Lakes Region. Community Development Authority Department of Education Department of Health University of Wyoming Community Colleges. The clinics will take place at the Wyoming County Health Department on 5362 Mungers Mill Rd. November 18, 2021. To receive more information and updates on COVID-19 in Lincoln County, WY, please visit Lincoln County Public Health and Star Valley Health. ‎The Dean Morgan Junior 01/03/22. 01/04/22. Wyoming Community Hospital Foundation; Volunteerism; Photo Gallery; 2021 Board of Managers&#x27; Monthly Meeting Schedule. Campbell County Health is proud to announce that it will use the majority of $2.9 million in additional CARE Acts funding for an . 01/02/22. The Laramie County Health Department will be closed Monday, January 17 for the Martin Luther King, Jr. Day Holiday. If you are interested in having your child or children vaccinated, please contact the offices to set up an appointment: 885-9598 (Afton) or 877 . The Pfizer vaccine is for anybody at least 5 years old. Wyoming County COVID-19 Vaccination Update: Our clinics will now require pre-registration.. CLICK ON THE GREEN UNDERLINED TEXT TO REGISTER. WASHINGTON — The Department of Veterans Affairs (VA) will begin COVID-19 vaccinations this week at 128 additional sites using the Moderna and Pfizer COVID-19 vaccines.. On December 18, the U.S. Food and Drug Administration (FDA) issued an Emergency Use Authorization . The normal 2pm press release is also planned for this afternoon with an update to todays events and information. Additional Dose of the COVID-19 Vaccine for Those Who Are Immunocompromised Expected. Posted December 14 2021 | Sweetwater Board of County Commissioners Meeting December 21, 2021 The next meeting of the Sweetwater Board of County Commissioners will be held on Tuesday, December 21, 2021 at 8:30 am. Details are emerging on the crash as we . The Wyoming County Health Department&#x27;s mission is to ensure the optimal health of the community through promotion of physical and mental health and prevention of disease, injury and disability through ongoing dedication to excellence and values in the provision of community based services. WARSAW — The Wyoming County Health Department will be hosting the &quot;2nd Dose COVID-19 Vaccination Clinics&quot; next week. county health officials said in a news release. . January 20, 2022: Statement From New York State Department of Health Commissioner Dr. Mary T. Bassett; January 19, 2022: New York State Department of Health Announces New Study and New Data Website On COVID-19 Reinfection; January 15, 2022: HERO Act Designation Extension; January 14, 2022: Pediatric COVID-19 Report Update USDA, DOI, and FEMA Jointly Establish New Wildland Fire Mitigation and Management Commission. By MALLORY DIEFENBACH. Further, we are asking everyone to wear a mask while in the facility. Home Page - Wyoming Department of Health. The deadline to apply for assistance from FEMA and for low-interest disaster loans from the U.S. Small Business Administration (SBA) is Jan. 5, 2022. Wyoming County is at an extremely high risk level for unvaccinated people because there was an average of 153 daily cases per 100,000 people reported in the past two weeks and the test positivity . Petito&#x27;s father, Joseph Petito, and stepfather, Jim Schmidt, both sp Traffic Stop Leads to the Arrest of Two Males in Silver Spring Central Business District. only $1. ALBANY, N.Y. (August 8, 2019) - The New York State Department of Health, working closely with the Wyoming County Health Department, has confirmed five cases of measles within a local Mennonite community.The state and county health departments areworking to determine whether . The plan creates a pathway to ease restrictions, recover businesses, and resume some activities. Department of Health Provides Update on COVID-19, 835 Positives Bring Statewide Total to 131,991. Summit County Health Department. The first clinic is scheduled from 8:30 to 10:30 a.m. Jan. 8 at the health department, 1 . But there are […] (Salt Lake City) - The Utah Department of Health (UDOH) today announced changes to the state&#x27;s risk assessment process used to prioritize access to COVID-19 medical …. Governor Mark Gordon has unveiled a plan to transition Wyoming to a new phase of COVID-19 response. The good news: We&#x27;ve been warned. Staff Directory. Genesee County — From Monday to Thursday, Genesee County reported 109 new cases (0 home tests) for a total of 9,676, according to the county&#x27;s COVID-19 dashboard. &quot;While this requirement is a county-wide legal order, slowing . 2021 News Releases. Updated Dec 31, 2021. Phone: (435) 986-2540. Booster* Vaccinations: Pfizer Booster Friday 1/28/2022 This Registration is for a booster with Pfizer for those 12 years and older . If you are looking for a vaccination location, go to www.alleganyco.com, see the Allegany County Department of Health Facebook page, visit www.vaccines.gov, or call the Allegany County Department of Health at (585) 268-9250 for more information. Department of Health Provides Update on COVID-19, 835 Positives Bring Statewide Total to 131,991 Harrisburg, PA - The Pennsylvania Department of Health today confirmed as of 12:00 a.m., August 28, that there are 835 additional positive cases of COVID-19, … Those interested must have an appointment. The clinics are only for second dose administration, county officials said in a news release. The Health Department releases the following inform WYOMING NEWS BRIEFS for Monday, Jan. 10, 2022 . UDOH announces changes to risk assessment process for accessing scarce COVID-19 treatments. View Our Twitter Feed. CDC Endorses Booster Dose of Pfizer-BioNTech COVID-19 Vaccine for Certain Populations. Email notifications are automatically generated and may point to a release that has been submitted but is not yet posted. Read More. Post-McNab was found unresponsive in his jail . Email Department. COVID press release for January 6th. according to a press release. Daily Wyoming coronavirus update: 2,504 new cases, 2,823 new recoveries The state&#x27;s number of total active cases is 8,136. Dec 20, 2021. Clickable Map. New Jersey homeowners, renters and businesses who had property damage or loss caused by remnants of Hurricane Ida from Sept. 1-3, 2021, have until Wednesday to apply for federal disaster assistance. View Our Facebook Page. The Casper-Natrona County Health Department published the order Wednesday evening alongside a press release highlighting its scope. Mission Statement; Administration; Our History; Employee Recognition; Department Contacts; Get Involved. The Wyoming County Health Department reports that 61 people have recovered, and five people have died. The following is a press release directly from the Wyoming Department of Health: Wyoming&#x27;s Coronavirus Total Up to Three. Mine Safety and Health Administration 201 12th St S Suite 401 Arlington, VA 22202-5450 www.msha.gov TTY 202-693-9400 This is a 20-fold increase in a month, with 124 new COVID-19 cases reported on June 21. U.S. Department of Labor Fines Pennsylvania Construction Company $208,560 for Exposing Employees to Trenching Hazards. The department also contracts with three adult community corrections centers (Casper, Cheyenne, and Gillette). Dec. 21, 2020, 10:15:00 AM Printable Version Need Viewer Software? The career services coordinator will work directly with students to provide access to oneon-one career counseling . No-Cost Rapid PCR Testing for COVID-19 Now Available in Teton County, WY by Curative. Wyoming County; Yates County; Revised: February 2020. Read the full article December 27, 2021 620 S 400 E Ste 400. November 1, 2021 - Laramie County Clerk update on voting in the 1% specific purpose sales and use tax (6th penny) election as of Mon., Nov. 1 (last day of early voting). To search for a teacher, enter &quot;teacher&quot; in the position field. 650 Round Valley Dr. thudachko January 21, 2022 featured-news. . The Wyoming Department of Health (WDH) has been notified of the third known case of coronavirus disease 2019 (COVID-19) among state residents. York County. New York State provided the Wyoming County Emergency Management Office. of Public Health. &quot;Health care is expensive and to have insurance you dont want that to de-rail you if you go to the hospital for whatever reason,&quot; said Dasa Robertson, navigator, Enroll Wyoming. Visit Website. There are 74 positive cases of COVID-19 in Wyoming County, as of May 11. SALT LAKE CITY (ABC4) — The Utah Department of Health is now encouraging people to do their own contact tracing. Time is limited before the open enrollment period ends on Saturday, Jan. 15 . Health department shuts down restaurant. Department of Transportation Game and Fish State Parks and Cultural Resources Travel and Tourism Travel Resources. 2219 Carey AvenueCheyenne, WY 82002-0100(307) 777-7321(307) 777-6593 (fax)Email Us1-800-877-9975 (State relay) To voice a concern or complaint about WDA programs, please call the WDA hotline at 888-413-0114. In The News; News Releases; Patient Stories . News. Apply for Medicaid or Kid Care CHIP. According to the New York State Department of Health (NYSDOH), 22 individuals died by suicide in Wyoming County from 2015 to 2017, representing a rate of 18 deaths per 100,000 people. State Health Improvement Plan Moves to Strategy Selection. VIRGINIA BEACH HEALTH DEPARTMENT TO HOST A FREE COVID-19 VACCINATION CLINIC ON SATURDAY, JUNE 26, 2021 (6/25/21) VDH Adds New Variant of Concern to the COVID-19 Variants of Concern Dashboard (6/22/21) Virginia Department of Health Releases Update to COVIDWISE App (6/22/21) One Additional COVID -19 Death in Allegany County Golf legend Tiger Woods was involved in a serious one-car accident in California this morning. March 5, 2019. USDA Announces Additional Farm Service Agency and Rural Development State Directors. Follow new cases found each day and the number of cases and deaths in Wyoming County, New York.This page will be updated with the most recent data as frequently as possible. An outside investigation into the Aug. 12 domestic violence incident between Gabby Petito and Brian Laundrie in Moab, Utah, found &quot;unintentional mistakes&quot; - and issued a number of . (Wyoming News Now) - If you are looking for more affordable health care insurance, Enroll Wyoming may be able to help. All staff, patients, and visitors are screened prior to entering the facility for influenza-like symptoms. County Health Department Phone Numbers; . USDA Seeks Nominations for Membership on Food Safety Advisory Committee. Wyoming County announces &#x27;2nd Dose Vaccination Clinics&#x27; Image courtesy the Georgia Dept. Mission Statement To preserve and enhance the health of the people of Laramie County and to assure conditions to which people can be healthy. News from the Wyoming Department of Health FOR IMMEDIATE RELEASE Wednesday, August 4, 2021 Contact: Kim Deti Phone: 307-777-6420 COVID-19 Status Changing in Wyoming Due to Delta Variant Wyoming&#x27;s fight against COVID-19 appears to be entering a new, concerning phase due to the Delta variant, according to the Wyoming Department of Health (WDH). Department of Health . Goshen County was organized in 1913 and includes the incorporated city of Torrington, and towns of Lingle, Fort Laramie, Yoder and LaGrange. CHEYENNE, Wyo. Montgomery County Police Investigating Fatal Collision. Pfizer Booster Tuesday 2/1/2022 This Registration is for a booster with Pfizer for those 12 years and older. Geisinger Health Plan Kids (Children&#x27;s Health Insurance Program) and Geisinger Health Plan Family (Medical Assistance) are offered by Geisinger Health Plan in conjunction with the Pennsylvania Department of Human Services (DHS). The Department of Health and Welfare (DHW) will hold a media briefing about COVID-19 in Idaho at 2:30 p.m. (MT) Tuesday, Jan. 11, via Webex. Wyoming Women&#x27;s Center (WWC) in Lusk . Cayuga County Health Department Media Release 11-27-2020 Testing Clinics: 80.27 KB: Cayuga County Health Department Media Release 12-07-2020 COVID-19 Update: 164.11 KB: Cayuga County Health Department Media Release 12-07-2020 Testing Clinics: 53.79 KB: Cayuga County Health Department Media Release 12-18-2020 Testing Clinics: 119.37 KB Information on COVID-19 vaccinations in each county is available from the Wyoming Department of Health.Vaccine locations are also available by visiting Vaccines.gov or by calling the National COVID-19 Vaccination Assistance Hotline at 1-800-232-0233. Choose a county to find local press releases from PSP stations, Liquor Control offices and Bureau of Gaming locations. Your involvement helps the health department address tangible ways it can improve the health of our state in the future.&quot; The community meeting scheduled for Douglas will be held September 25th from 1-3 p.m. at the Converse County Library in Douglas.  Public Health. WYOMING COUNTY, WV (WOAY) - The Wyoming County Health Department is confirming its 11th case of COVID-19. Find out if you qualify for one of our programs. Public Library Government Preparedness Visit Ready.gov to stay informed. Geisinger Health Plan is part of Geisinger, an integrated health care delivery and coverage organization. For information on COVID-19 in the State of Wyoming, please go to Wyoming Department of Health or Governor Mark Gordon&#x27;s COVID19 website LA County Sheriffs Release Statement On Tiger Woods Accident. Wyoming County. 01/04/22. Of the new cases reported by Public Health, 83% are among people under the age of 50 years old with 65% of new cases among people between the ages of 18 . County Health Departments County Health Department Phone Numbers. (WHAM file photo - February 7, 2018) Rochester, N.Y. - Monroe County health officials have released safety guidance as local schools get ready to resume high-risk . The number of new home tests will now be included in COVID-19 reporting. Utah Department of Health News. The meeting may be viewed via our youtubechannel. Subscribe: 6mos. The Wyoming Department of Health (WDH) is inviting state residents to participate in the next stage of preparing an overall…. Mission Statement: 18 were here. MORE&gt;. The county Department of Health will begin conducting weekly COVID-19 booster dose clinics in January. Campbell County Health to Give . The phased approach will be driven by health-related data and provides counties flexibility to seek variances based on local conditions. Thursday, January 28th 2021. CHEYENNE, Wyo. WARMINSTER, PA - The U.S. Department of Labor&#x27;s Occupational Safety and Health Administration (OSHA) has cited Etna Construction Inc. - based in Warminster, Pennsylvania - for exposing employees to excavation hazards at a worksite in Philadelphia . News. Services offered include Environmental Health, Communicable Disease Surveillance,. Deadline for Enroll Wyoming and Federal Health Insurance approaching. October 25, 2021 - Wyoming requires VIN inspection on out-of-state vehicles. read more. Those interested may register by visiting www.wyomingco.net and choosing &quot;COVID-19 Testing Clinic Registration&quot; under the &quot;Quick Links&quot; section, county officials said in a news release. South Big Horn County Hospital District Release: Week of 4/6/2020 South Big Horn County Hospital and Midway Clinic are open for business and ready to see all patients. Search for: About Us. Unincorporated population centers in the county include Jay Em, Prairie Center, Hawk Springs, Huntley, and Iowa Center. CHEYENNE — Wyoming&#x27;s total number of COVID-19 Coronavirus deaths among residents who have tested positive for the virus has once again increased, according to the Wyoming Department of Health (WDH).. A Laramie County older adult man with health conditions recognized as putting patients at higher risk of serious illness related to COVID-19 has died. Dec 17, 2021. More meetings in other locations will be announced in October. The county seat is located in Torrington, Wyoming. Tuesday, Thursday and Friday walk-ins will be from 8:30 - 9:30 and 3:00 - 4:00. Joint Statement from New York State Department of Health and Wyoming County Department of Health: Measles Investigation . Contact; Employment Opportunities; Grants &amp; Funding Opportunities; Laws &amp; Regulations; Press Releases, Reports &amp; Publications; Publications and Educational . In a release on January 7, 2022 from Scott Stults, Superintendent of SCSD#2 he said that SCSD#2 has conducted its bi-weekly review of the current COVID-19 plan, approved by the Board of Trustees . Image courtesy the Georgia Dept. One . TB testing will be done on Tuesday only with readings on Thursday. 2020 News Releases. CCH News. Business Council State epidemiologist Dr. Leisha Nolen said this is in response to the thousands of Utahns using at-home COVID testing kits, especially once the United States Postal Service starts shipping out the tests. Aspen Hill Man Arrested for Sexual Assault; Additional Victims a Concern. Press Releases. Wyoming County Community Health System. of Public Health. Laramie County had the most with eight, Natrona County reported four. October 18, 2021 - Groups required to report campaign . VA to begin COVID-19 vaccinations at 128 additional sites. News from the Wyoming Department of Health FOR IMMEDIATE RELEASE Monday, August 17, 2020 Contact: Kim Deti Phone: 307-777-6420 Coronavirus-Related Deaths Added to Wyoming&#x27;s Total The total number of deaths among Wyoming residents who have tested positive for coronavirus Learn More. HOURS OF OPERATION. The new cases are under the age of 20 and in their 20s, 30s, 40s, 50s, 60s, 70s, and 80s. Lincoln County Public Health is working with our local, state, and federal partners to keep our community safe. WDOC is responsible for the statewide supervision of adult probation and parole offenders with 25 field offices in every county across the state. Please see the following dates for vaccination clinics at senior centers ";s:7:"keyword";s:47:"wyoming county health department press releases";s:5:"links";s:1832:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=bertazzoni-master-series-36">Bertazzoni Master Series 36</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=silicone-phone-case-with-card-holder">Silicone Phone Case With Card Holder</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=cookie-monster-sugar-cookies-recipe">Cookie Monster Sugar Cookies Recipe</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=flickering-vision-when-going-from-dark-to-light">Flickering Vision When Going From Dark To Light</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=2003-gibson-guitar-catalog">2003 Gibson Guitar Catalog</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=diseases-caused-by-amino-acid-deficiency">Diseases Caused By Amino Acid Deficiency</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=loungefly-backpack-material">Loungefly Backpack Material</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=calories-in-chicken-noodle-soup-homemade">Calories In Chicken Noodle Soup Homemade</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=is-culture-genetically-inherited">Is Culture Genetically Inherited</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=iphone-11-pro-leather-case---midnight-blue">Iphone 11 Pro Leather Case - Midnight Blue</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=how-to-load-glasses-in-a-dishwasher">How To Load Glasses In A Dishwasher</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=spider-web-strength-experiments">Spider Web Strength Experiments</a>,
+";s:7:"expired";i:-1;}

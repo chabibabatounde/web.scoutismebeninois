@@ -1,0 +1,366 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:22830:"Jalan HOS Cokroaminoto 84 Menteng Jakarta Pusat, 10310 Jakarta, Indonesia – Lokasinya istimewa - lihat peta. Hotel Des Indes is part of the Luxury Collection of the Starwood group. Fort Resort Beemster Zuidoostbeemster, 31-01-2022 Chef de Partie. Due to limited capacity of the Health Club, a first come, first serve basis applies. For some rest and relaxation, visit the sauna or steam room, and indulge in a deep-tissue massage.Enjoy French cuisine and more at the two onsite restaurants. A voucher can be purchased directly at the hotel or by contacting the Reservations Department at: E: reservations@desindes.com / T: +31 (0) 70 361 2338. Hotel Des Indes heeft in 1881 zijn deuren geopend als hotel en leent zich inmiddels voor een nacht weg, een high tea op de historische rotonde, een evenement in een van de salons met uitzicht op het Lange Voorhout, een behandeling of personal training in de Health Club, een heerlijk diner in het Fine Dining restaurant en nog veel meer. Het werd als woonhuis gebouwd in 1858. Het biedt elegante evenementen ruimtes geschikt tot 200 gasten en vergaderzalen voor 5 tot 80 gasten. Hotelprofessionals is dé vacaturesite voor de hotellerie De veiligheid en gezondheid van onze gasten en medewerkers is onze hoogste prioriteit. (score gebaseerd op 1645 beoordelingen) Beoordeeld door gasten na hun verblijf bij Hotel Des Indes The Hague. incl. 5 star, 485 bedroom and suite hotel in the capital city of Moscow, just a few minutes walk from Red Square and the Kremlin. Similar to Hotel Des Indes. Hotel Des Indes wordt beschouwd als het meest exclusieve hotel in Den Haag, gelegen in het historische stadscentrum. Discover the grandeur of this historic hotel and experience luxury and comfort! 1951: Dwight Eisenhower en generaal Kruls verlaten Hotel Des Indes. Coen Masselink is per 1 mei 2017 benoemd tot general manager van Hotel Des Indes in Den Haag, een Luxury Collection Hotel. Travel allowance up to €150,- per month, based on the amount of km. De Nederlandse staat kocht Des Indes in 1918 zelfs aan, in verband met het belang van het hotel voor stad en regering. Dit hotel is over de top chic! Fort Resort Beemster Zuidoostbeemster, 31-01-2022 Chef de Partie. In 1881 opende Hotel Des Indes haar deuren en sindsdien staan persoonlijke aandacht en individuele service voorop. WiFi is gratis beschikbaar. It has a tradition of 134 years of welcoming guests including royalty and celebrities and offers elegance and grandeur in the heart of The Hague. Uitstekende locatie - score: 9,6/10! 8,8. Front Office Stage Vacatures in Zoetermeer ️ 57 beschikbare vacatures. The yellow facade of this five star deluxe retreat embraces you even before you enter. Hotel Des Indes. Details may vary depending on the type of rate chosen. 2011 - dec. 20132 jaar 10 maanden. voco the Hague, an IHG Hotel. 4.5 (89) aug. 2009 - sep. 20123 jaar 2 maanden. The Hotel Des Indes is situated at the end of the prestigious Lange Voorhout, an avenue locally known as one of the most beautiful in Europe. Shandy heeft 7 functies op zijn of haar profiel. | Hotel Des Indes has a tradition of 140 years of welcoming guests, including royalty and celebrities, and offers elegance and grandeur in the heart of The Hague. Grand Hotel Amrâth Kurhaus The Hague | 1,474 followers on LinkedIn. De 92 ruime kamers en suites hebben elk hun eigen karakteristieke sfeer. Het pand dat in 1858 gebouwd was, diende als residentie van Baron van Brienen, de persoonlijk adviseur van Koning Willem III. Hotel Des Indes Den Haag, 31-01-2022 Zelfstandig werkend kok. Ga aan de slag in de housekeeping, receptie, in de keuken, bij de afdeling reserveringen of word de manager van een hotel. Later ging het minder goed. Duty Management Stagiaire. Het hotel had in de beginjaren 120 kamers, er was slechts één badkamer per verdieping, maar in die tijd was dat al een luxe. - Connection to Hotel Des Indes website (IP address, cookies) or Wi-Fi networks - Online forms (online reservations, questionnaires, Hotel Des Indes pages on social media, network registrations such as a check-in on Facebook, etc.). Klick hier. What do we have to offer you: Full-time contract of 38 hours per week. Hotel Des Indes reserves the right to implement changes in pricing. Hotel Des Indes Den Haag, Zuid-Holland Over het hotel Hotel Des Indes heeft in 1881 zijn deuren geopend als hotel en leent zich inmiddels voor een nacht weg, een high tea op de historische rotonde, een evenement in een… Solliciteer vandaag nog! Twijfel niet, boek nu, is ons advies! De entrees zijn bij de Kloosterkerk (hoek Parkstraat/Lange Voorhout), Hotel Des Indes (Denneweg) en aan het Tournooiveld. Restaurantzaal. Een verwijzing naar het beroemde hotel Des Indes in Batavia. ... Hotel Des Indes - Rotterdam - Front Office. Duty Management Trainee per juni 2022, Hotel Des Indes, Den Haag https://bit.ly/2AzjAg6. Unfortunately, it was demolished in 1972 by Soeharto, to make way for a MALL. Vacat, dé zoekmachine met alle vacatures van meer dan 100.000 werkgevers. Derniers chiffres du Coronavirus issus du CSSE 30/01/2022 (dimanche 30 janvier 2022). P. (Heinz Polzer), maar ook met bijdragen van; Multatuli, Geo Staad, Marcel Verreck en Mike Boddé. Het was een verademing om een geboren interviewer aan het werk te zien. Angela Kijkt TV Journaliste Angela de Jong schrijft vijf keer per week een column over wat haar opvalt op tv. Holiday Inn Express the Hague - Parliament, an IHG Hotel. Hotel Des Indes is een prachtig vijfsterrenhotel in het hartje van Den Haag. Hotel Des Indes Den Haag diverse liften. This way Des Indes Hotel was able to continue its role as a prominent hotel. Hotel Des Indes is gevestigd in Den Haag en behoort sinds 2003 tot ‘The Luxury Collection’, een onderdeel van Starwood Hotels and Resorts Worldwide. Celebrating 140 years of grandeur and elegance in the historical heart of The Hague. Des Schoonmaak vacatures. Vacature Operations Management Trainee stage - Den Haag Hotel Des Indes. Cancellation Policy. Tempat tidurnya yang besar dilengkapi selimut putih lembut, menawarkan suasana santai untuk instirahat malam Anda. Bekijk beschikbaarheid. Ben je op zoek naar interessante hotel vacatures in Amsterdam? Johan Singerling | Leiden, Zuid-Holland, Nederland | Regional Controller Europe, the Middle East and Africa (EMEA) bij WorldVentures Holdings B.V. | Ik ben een enthousiast, efficiënt en resultaatgericht persoon. Hotel Des Indes: Head Chef Health Club, een heerlijk diner in het Fine Dining restaurant en nog veel meer. 5-star luxury hotel in the city center. Leading Hotels of the World is een hotelketen dat zich kenmerkt met meer dan 400 luxe hotels in het hogere segment in 80 verschillende landen. Hotel Des Indes The Hague: Dazzeling Des Indes! We are CourtesyMasters. Hotel Des Indes | 1.095 volgers op LinkedIn. Hotelgroep The Leading Hotels of The World. A luxury 5 star hotel part of the Leading Hotels of the World, with more than 140 years of remarkable history behind its doors, elegance and grandeur come standard at Hotel Des Indes. 22,835 were here. Telefoon +31703612345. Inloggen Inschrijven. Sorteer op: relevantie - datum. 0.2 mi away. Lokasi strategis — dinilai 9,1/10! Het biedt een exclusieve Health Club met een zwembad. Hotel Des Indes verwelkomt al 136 jaar lang gasten, waaronder leden van koninklijke huizen en beroemdheden, en biedt elegantie en grandeur in het hart van Den Haag. Now $135 (Was $̶1̶7̶2̶) on Tripadvisor: Hotel Des Indes The Hague, The Hague. Rooms & Suites. Data input using our proprietary internal Ticketing System and able to deliver best results. De staat zou tot 1972 eigenaar blijven. 4.1 (936) 3-star hotel for $76 less. Hotel Des Indes is het meest iconische en luxe hotel in Den Haag en omstreken. Vanaf €132 per persoon slaap je in hetzelfde hotel als royalty en wereldsterren gedaan hebben, en krijg je daar ook nog eens een fantastisch driegangenmenu en ontbijt bij. Als Duty Management Stagiaire ben jij een veel gezien gezicht in het hotel, want jij houdt goed in de gaten wat er op... 01.07.2022. De keten, waartoe ook hotels als het Sheraton, Le Méridien en het W behoren, is een van ‘s werelds grootste hotel en leisure bedrijven met meer dan 1025 eigendommen in 100 landen. Vacature plaatsen Blog Help Bedrijven ... Front Office Trainee per mei 2022 - Hotel Des Indes Den Haag Hotel Des Indes Jouw favoriete vacatures zien? Des Indes Health Club & Spa. Des Indes gold toen al als een hotel met verfijnde elegance. Best Dining in The Hague, South Holland Province: See 88,916 Tripadvisor traveler reviews of 1,588 The Hague restaurants and search by cuisine, price, location, and more. With 306 comfortable rooms and suites, including a Presidential Suite and 24- Meeting rooms, this conference hotel offers the perfect solution for any stay. Het chique hotel is erg populair over de hele wereld, veel beroemdheden hebben er al geslapen, maar de afgelopen weken was het stil. Meest exclusieve hotel in Den Haag, Hotel Des Indes. Sometimes the wait was a little longer than necessary (e.g. Hotel TwentySeven is een exceptioneel en sensationeel suite boutique hotel, gelegen in het bruisende centrum van... 01.07.2022 Results: 26 jobs Met ons team kunnen wij een AVG-proof onderzoek voor je uitvoeren. We love to take your preferences into account and will do our utmost best to find you a room, that is uniquely fitted to your specific wishes. 9.7. Totale oppervlak betreft 111 m2. Pagina 1 van 11 vacatures. Hotel Des Indes Den Haag. b. Hotel Des Indes, deel van de centrale hal. ... As Public Area Cleaner you will be responsible for cleaning the public spaces in the wonderful deluxe hotel Des Indes in The Hague. The Hotel Des Indes was the oldest and the grandest of the Grand Hotels in Southeast Asia, having been opened in the 1860s. Je bent verantwoordelijk voor het opstarten van het ontbijt en dus hét eerste aanspreek punt voor de gast in de morgen! Jobted. Vacatures. Bekijk het volledige profiel op LinkedIn om de connecties van Shandy en vacatures bij vergelijkbare bedrijven te zien. Over het hotel Hotel Des Indes heeft in 1881 zijn deuren geopend als hotel en leent zich inmiddels voor een nacht weg, een high tea op de historische rotonde, een evenement in een van de salons met uitzicht op het Lange Voorhout, een behandeling of personal training in de Health Club, een heerlijk diner in het Fine Dining restaurant en nog veel meer. Our tours are off the beaten path, exclusive and high-end. A competitive salary and benefits package (scale 5 starts with € 1.950,- € 2.350,- gross per month) 25 vacation days per year. Hotel Des Indes has a tradition of 134 years of welcoming guests, including royalty and celebrities, and offers elegance and grandeur in the heart of The Hague. The hotels F&B department consists of a lounge bar, a breakfast restaurant, banqueting rooms and an executive lounge for our VIP guests. Le taux de mortalité est de 1,52%, le taux de guérison est de 0,00% et le taux de personnes encore malade est de 98,48% Pour consulter le détail d'un … Front Office Hotel vacatures in Zuid-Holland West, werk, jobs | Jobrapido.com. Executive Sous Chef. Hotel Des Indes is een luxe 5-sterrenhotel aan de Lange Voorhout in het stadscentrum van Den Haag. Bij The Hague & Partners is nog meer mogelijk! Kom dan nu stage lopen bij Hotel des Indes. Een uniek dubbel bovenhuis, gesitueerd in de Buurtschap 2005. Het chique vijfsterren hotel in Den Haag is door interieurarchitect Jacques Garcia compleet gerestyled. Built in 1858 as a city palace and a hotel since 1881, Hotel Des Indes pays tribute to the rich history of The Hague. Alle Hotel vacatures in Amsterdam. De focus ligt voornamelijk op Google Ads, CRO (Conversion Rate Optimization) en … Hotel Des Indes kent veel geschiedenis en dit is overal in het hotel terug te zien. Het prachtige 5-sterrenhotel Des Indes aan het Lange Voorhout heeft de deuren (tijdelijk) gesloten. vacatures voor Hotel Cleaning Company in Den Haag. Begane grond met restaurant. WIN hotels Amsterdam, 31-01-2022 Alle vacatures Het chique hotel is gevestigd in een pand uit 1858. Overige services. We collect your personal data for the following purposes: a. Gasten staan centraal binnen Hotel Des Indes en als een groot team zullen we alles doen om de verwachtingen van onze gasten te overtreffen. This 5-star hotel is 3.9 mi (6.3 km) from Scheveningen Beach and 2.1 mi (3.3 km) from Madurodam. Contact Human Resources. Naast het Paleis Noordeinde, het werkpaleis van koning Willem-Alexander, staat het Noordeinde vooral bekend om de karakteristieke modeboutiques, galeries, antiek- en kunstzaken gevestigd in prachtige jugenstilpanden. 5% (76) Hotel Location & Nearby Attractions. Hotel Des Indes Den Haag, 31-01-2022 Oproepkracht Bediening. See 65 traveler reviews, 171 candid photos, and great deals for Hotel Des Indes Menteng, ranked #108 of 1,191 hotels in Jakarta and rated 5 of 5 at Tripadvisor. Website www.hoteldesindes.nl. Hij heeft gewerkt in Amsterdamse hotels zoals het Hilton en Hotel Pulitzer en in Den Haag was hij gedurende … In 1931 a short circuit in the wiring of the festive illumination caused a fire. Hotel Des Indes volgt de richtlijnen en instructies zoals voorgeschreven door de overheid, hieronder vindt u meer informatie. The hotel rooms are elegant in style and have a seating area and a satellite TV. mrt. Welcome to voco™ The Hague, where quintessential Dutch design and our unstuffy style come together in the city centre of The Hague. In honor of the 73rd birthday of Queen Mother Emma, they had suspended a life-size letter 'E' with a crown on top of it in Hotel Des Indes, which caught fire. Hotel Des Indes The Hague merupakan hotel bintang-5 mewah di Lange Voorhout di pusat kota Hague. Des Indes Hotel offers a unique selection of 79 rooms and 13 suites, of which no two are exactly alike. ontbijt, wellness toegang & meer. Hotel Des Indes aan het Lange Voorhout in Den Haag is woensdagmiddag enige tijd ontruimd geweest. Full time ontbijt medewerker: Noordwijk, Radisson Blu Palace Hotel, Noordwijk aan Zee Wij zijn opzoek naar een fulltime (40 uur) ontbijtmedewerker die ook op andere disciplines inzetbaar is. Vacatures. Het werd als woonhuis gebouwd in 1858. Popular Hotel Amenities and Features. Hotel Des Indes Den Haag, 31-01-2022 Zelfstandig werkend kok. Hotel Des Indes en als een groot team zullen we alles doen om de verwachtingen van onze gasten te overtreffen. Karakteristiek pand, met een uitkijk over een idyllisch grachtje. Het doel is om zoveel mogelijk revenue te genereren via de eigen website. Radley Craig Turner heeft 16 functies op zijn of haar profiel. Maar ook de luxe lounge van Hotel des Indes en karakteristieke winkeltjes in de Vos in tuinstraat horen erbij. Hotel Des Indes Den Haag, Zuid-Holland Over het hotel Hotel Des Indes heeft in 1881 zijn deuren geopend als hotel en leent zich inmiddels voor een nacht weg, een high tea op de historische rotonde, een evenement in een… During your internship, you will learn the ins and outs of working in a 5-star luxury hotel. Wij zijn op zoek naar professionals die ons jonge en dynamische team. The 4-star Hotel Dorint Hotel Amsterdam Airport Schiphol boasts 442 luxurious rooms and suites, 800m2 Active Spa and 5 Restaurants & Bars including the 24/7 Sports & Media bar. Hotel Des Indes is een prachtig vijfsterrenhotel in het hartje van Den Haag. Hotel Des Indes is a haven of luxury in the heart of The Hague. Hotel Des Indes. Hotel Des Indes has a tradition of 134 years of welcoming guests, including royalty and celebrities, and offers elegance and grandeur in the heart of … Kamar-kamar yang elegan menawarkan area tempat duduk dan TV satelit. Hotel Des Indes heeft in 1881 zijn deuren geopend als hotel en leent zich inmiddels voor een nacht weg, een high tea op de historische rotonde, een evenement in een van de salons met uitzicht op het Lange Voorhout, een behandeling of personal training in de Health Club, een heerlijk diner in het Fine Dining restaurant en nog veel meer. Bekijk het profiel van Shandy Wong op LinkedIn, de grootste professionele community ter wereld. Schoonmaker, Vakantiekracht, Vakantiewerk Schoonmaak en meer op Indeed.com Wrapped with your personal note, make it a memory that lasts! INK Hotel Amsterdam Amsterdam, 31-01-2022 Breakfast Chef/Ontbijtkok. Wij bieden een omgeving waar collega’s bevoegd zijn, zichzelf kunnen ontwikkelen en waar waardering naar elkaar wordt uitgesproken. | 197 connecties | Volledig profiel van Johan op LinkedIn en bekijken en connectie maken Hotel Des Indes The Hague. Creative, has a hands-on mentality, and eye for detail. 1/30. Bekijk 70.000+ vacatures & vind jouw nieuwe baan bij de beste werkgever. In 1881 werd het hotel geopend. 100% van de gasten raadt Hotel Des Indes Den Haag aan. Full service global Hospitality Executive Search, Hospitality Headhunting, Hospitality Recruitment and Management Search for employers in hospitality worldwide.Full service international hospitality career management and hospitality jobs for hospitality … A stay at Hotel Des Indes places you in the heart of The Hague, within a 10-minute walk of Mauritshuis and Escher Museum. Vacat, dé zoekmachine met alle vacatures van meer dan 100.000 werkgevers. Hotel Des Indes is het meest iconische en luxe hotel in Den Haag en omstreken. Torenstra steekt in het Vredespaleis zijn licht op over de Haagse Vredesconferenties van 1899 en 1907, toen het spitsuur was in het hotel. Now $32 (Was $̶4̶0̶) on Tripadvisor: Hotel Des Indes Menteng, Jakarta. INK Hotel Amsterdam Amsterdam, 31-01-2022 Breakfast Chef/Ontbijtkok. De mannen spelen en zingen vanuit hun gezamenlijke passie voor het uitgebreide repertoire van Drs. Hotel Des Indes volgt de richtlijnen en instructies zoals voorgeschreven door de overheid, hieronder vindt u meer informatie. Coen Masselink studeerde aan de Hotelschool in Maastricht en heeft meer dan 20 jaar ervaring in de hospitality-sector. op LinkedIn, de grootste professionele community ter wereld. 2514EG Den Haag Zuid-Holland ( Nederland) Sterren ***** 5 sterren. Nu maar hopen dat reizigers uit Nederlands-Indië hier ook komen overnachten. Leonardo Hotel Amsterdam Rembrandtpark, Amsterdam. There is an exclusive Health Club with a swimming pool. Trappenhuis op de eerste verdieping. Hotel Des Indes is een hotel aan het Lange Voorhout in Den Haag. It was the toast of Batavia, far more renowned than even the Raffles Hotel itself was at one point. Geef een aankomstdatum op om aanbiedingen in dit hotel te zien. Boek deze deal. Terdapat sebauh Klub Kesehatan eksklusif dengan kolam renang. See 1,288 traveler reviews, 1,476 candid photos, and great deals for Hotel Des Indes The Hague, ranked #11 of 75 hotels in The Hague and rated 4.5 of 5 at Tripadvisor. Marriott International, Moscow. 47 beschikbare Human resources trainee Vacatures in Maassluis. to be seated in the restaurant) 2w. Safe Hospitality Executive Search & Recruitment in COVID-19 Pandemic time. Onderweg veel musea, bijvoorbeeld het Eschermuseum en Panorama Mesdag en prachtige stadspaleizen zoals het winterverblijf van koningin Emma, het werkpaleis van koningin Beatrix en het Vredespaleis. Des Indes heeft altijd geprobeerd vooruitstrevend te zijn. In addition, the property offers complimentary WiFi access. De renovatie in 2006 heeft het hotel van alle moderne gemakken voorzien. De stad in Nederland met de meeste hotels en dus ook met de meeste vacatures. - See 1,287 traveler reviews, 991 candid photos, and great deals for Hotel Des Indes The Hague at Tripadvisor. De veiligheid en gezondheid van onze gasten en medewerkers is onze hoogste prioriteit. Hotel Des Indes is een hotel aan het Lange Voorhout in Den Haag. (skor dari 257 ulasan) Dinilai oleh tamu setelah mereka menginap di Hotel Des Indes, CHSE Certified. Het Noordeinde is één van de bekendste winkelgebieden in het oude centrum van Den Haag. You will learn how to host both corporate and leisure groups, set up meeting rooms, and be … The Dutch Travel Advisor, in business since 2003, specializes in private and custom-made tours through the Netherlands and Belgium. Vacature Zelfstandig Werkend Kok - Hotel te Den Haag Den Haag Bring at Work Jouw favoriete vacatures zien? Hotel Des Indes kent veel geschiedenis en dit is overal in het hotel terug te zienFunctieomschrijvingHotel Des Indes is opzoek naar een nieuwe Head Chef die zichtbaar effectief leiderschap en Lange Voorhout 54 - 56, Den Haag Centrum, 2514 EG Den Haag, Nederland – Uitstekende locatie - toon op kaart. Wie na binnenkomst van hotel Des Indes de hal doorkruist, waant zich direct in een andere wereld. Het resultaat: 92 hotelkamers, waaronder 13 suites en enkele karakteristieke salons zijn voorzien van een nieuw interieur. The Conservatorium Hotel has six function rooms and can host up to 150 guests. 8,6. ... Home Vacatures Vacatures | Horeca en Catering Advertentie m1793423859. In 1881 krijgt het zijn huidige naam ‘Des Indes’. Head Chef - Hotel Des Indes ... Klick hier. Built to host aristocrats and heads of state, Hotel Des Indes in … Meer dan 400.000 vacatures van duizenden bedrijven De monumentale entree waar vroeger de koetsen met bezoekers het gebouw inreden, ademt historie uit. Hotel Des Indes is het meest iconische en luxe hotel in Den Haag en omstreken. WerkenineenHotel.nl - WerkenindeHoreca.nl, actuele horecavacatures voor iedere fase in jouw carrière. DRINGEND gezocht. Wat een feest op de daartoe enige juiste plek…in Hotel des Indes! Hotel Des Indes is a luxurious 5-star hotel on the Lange Voorhout in the city center of The Hague. Als Chef de Parti werk je mee en leid je de werkzaamheden binnen de parti zodanig dat een culinair hoogwaardig 2 uur geleden Gasten staan centraal binnen Hotel Des Indes en als een groot team zullen we alles doen om de verwachtingen van onze gasten te overtreffen. Bekijk het profiel van Radley Craig Turner (. Verblijf in het prachtige 5*-Hotel Des Indes Den Haag voor maar €78 p.p. Just outside the old town of The Hague but right next to the Escher in Het Paleis, the hotel’s location keeps you away from the larger crowds but still close to the key sights of the city. Het familiewapen op de gevel wordt vervangen door het wapen van Batavia. 1 talking about this. Visitors can enjoy Des Indes Lounge’s inviting ambiance for an informal meal or the dazzling Des Indes Restaurant for a true fine dining experience. We work mainly with individuals, couples, families and small groups. Based in the Royal Quarter, this beautiful former bank building is located near the city’s shops, museum and heritage sites, plus the embassy quarter and Peace Palace within walking distance. Hotel Des Indes is a 5 star hotel on Lange Voorhout in The Hague city centre. ";s:7:"keyword";s:25:"hotel des indes vacatures";s:5:"links";s:1700:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=sikkim-weather-in-december-2021">Sikkim Weather In December 2021</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=tottenham-2012-lineup">Tottenham 2012 Lineup</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=arabian-mystery-tulip">Arabian Mystery Tulip</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=used-lathe-machine-for-sale-in-kerala">Used Lathe Machine For Sale In Kerala</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=coping-with-never-being-a-mother">Coping With Never Being A Mother</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=voice-nonverbal-communication">Voice Nonverbal Communication</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=mysterious-phone-calls">Mysterious Phone Calls</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=mckinley-elementary-school-california">Mckinley Elementary School California</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=sculpture-park-near-cologne">Sculpture Park Near Cologne</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=how-to-host-a-scholarship-workshop">How To Host A Scholarship Workshop</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=cut-lawquane-inhibitor-chip">Cut Lawquane Inhibitor Chip</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=working-for-swedish-medical-center">Working For Swedish Medical Center</a>,
+";s:7:"expired";i:-1;}

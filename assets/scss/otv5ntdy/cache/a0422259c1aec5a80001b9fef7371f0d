@@ -1,0 +1,367 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:19583:"Descripción Assistant Coach - Hong Kong The role involves coaching Little Kickers classes to an excellent standard, communicating clearly with the children in the session in English . If you are looking for an activity for your child&#x27;s summer, the right answer is Inter Camp: a minimum one-week training program for boys and girls aged between 6 and 17. Certified swimming judge (FINA) Certified swimming instructor 10 times Outstanding Male Swimming Award . (School Application) 16 Dec 2021 to 12:00 n.n. - Houston Ballet Academy, Summer Intensive Program. Whether you want a single class to address a specific issue or a series of 6 or 12 lessons to master a more complex challenge, these 60-minute individual classes are designed around your goals. PYP Technology &amp; Innovation Coach (Putonghua Speaking) 4. YouTube. His background includes 16 years experience in the trade and development field. Australian Psychological Society (APS) Accredited in the Global Leadership Wellbeing Survey (GLWS) Completed Dr. Paul Brown&#x27;s Science of the Art of Coaching, Applied Neuroscience for Coaches. present, influence, negotiate and sell. The Hong Kong Golf &amp; Tennis Academy is a . Inter Camp offers your son the best Coaches of the Inter Academy Network to guarantee high-level training and to develop his talent to the full. USPTA certified coach - rated as Elite Professional (Highest rank). He has been playing tennis his whole life and has represented HK on an international level since his junior days and still actively competes today. Director of Golf Derek Crampton made the announcement at a packed press conference last Friday. Two individual lessons per week of 45 to 60 minutes each (solo and concerto literature). Silver Medalist in Asian Swimming Championships Andres G. Manuel G. Grand Master (GM) Grand Master (GM) Colombia National Champion, FIDE Trainer (FT) 2005 - 2007 U16, U18, U20 Champion of the Badalona Open Spain 2018 Sigappi K. Edgar A. Tong Tsz Wing lifted the Asian Squash Title while Yip Tsz Fung clinched the silver medal in the 21st Asian Squash Individual Championships 2021. professional training, and coaching. Morlotti Academy has coached many of Hong Kong&#x27;s leading national-level juniors and aspires to keep developing kids into better players, athletes, and people. 22 Aug 2022. Responsibilities: Learning session plans prior to the class and attending staff training on a weekly basis. KKday Hong Kong. The Academy also offers quality education to young ice hockey players under the professional sport development system. Peak Performance Tennis Academy Hong Kong. 3-year rotating overseas field trip. Champion - 2019 Hong Kong Spring Rapid Tournament. Experienced Personal Fitness Trainer in Hong Kong - FitnessU. More . CLSA&#x27;s parent company is CITIC Securities, one of. About Us - Hong Kong. PROVIDER #PROG132333. Wong has lived.  Corporate Coach™. Yogesh Kapoor is the founder of the art of speaking academy Hong Kong. 11 NOV 2016 - 11 NOV 2019 - Hong Kong, China. . Stetson &amp; Associates, Inc. Willing to Show Less Dan Mcshane - Performance Coach Get lost and find, yourself. Hong Kong Swimming Academy is a popular swim school in Hong Kong operating swim lessons at Canadian School, Kellett School, Good Hope Primary School, and King George V. They offer a vast array of classes, including baby swimming classes (starting at ages 6 months) to intermediate and advanced. He prides himself in incorporating the ISTE Standards, Design Thinking Model, and Technology Curriculum to create . Coach Nolasco is a middle school teacher and coach at the Hong Kong International School. All English speaking coach team. Chi Fai LEUNG is the Chief Instructor of Hung Kuen Academy United Kingdom, based in UK. HONG KONG SWIMMING ACADEMY. To apply, please complete an Application Form (click here) and submit together with a covering letter, curriculum vitae and copies of academic qualifications, to the Human Resources Office, The Hong Kong Academy for Performing Arts, No.1 Gloucester Road, Wanchai, Hong Kong, or email (hro@hkapa.edu) on or before 12 February 2022.Please quote reference code &#x27;IRA&#x27; in the Application Form. 3. 2 times Best Swimmer of the year (2009, 2012) 11 times breaking Hong Kong swimming record. Explore the wonders of entrepreneurship in the Space economy with OASA. HKGTA Coaches; Youth Academy; Adult Academy; Hong Kong Golf &amp; Tennis Academy Landing; Contact. . Visit us now for inspiring fencing program for children and adults. Namaste Yoga Academy, Unit 1301B, Eastern Centre, 1065 King&#x27;s Road, Quarry Bay, Hong Kong, +852 7634105; namasteyoga.com.hk. - Free entry to Miami International Ballet Competition 2021. - The Harid Conservatory, Summer Intensive 2021. Josh Bersin serves as the Academy&#x27;s dean and has direct involvement in all Academy offerings. Advance reservation is required. Preparing students for the exams starting from preparatory level through FTCL and FRSM, recitals, competitions, auditions for local and foreign institutions. Brian has over 10 years of experience in talent development and trainings . With experience working in Fortune top 500 companies in London and Hong Kong and technical / software engineering background, he has the practical experience on how to bring agility to Enterprise and help them to adopt and . View all All Round Education Academy jobs in Hong Kong - Hong Kong jobs; Salary Search: . Starting this year, juniors in the OTR Elite Junior Academy will play matches in Hong Kong and then upload them to Brain Game Tennis where a 10-page &quot;Match Intelligence&quot; report will be created for the player and coach to analyze, as well as the ability to search through the tagged match video online. Hong Kong International Sports Psychology Academy / Hong Kong Sports Psychology Professional Alliance . Asia Pacific Soccer Schools run programs throughout Hong Kong for children aged 5-14 years old. Delivery of complex international learning and development programmes in the Region (Singapore, Hong Kong, Vietnam, China). He was a guest speaker trainer for the 2008 Distinguished Salesperson Award (DSA) Contest organised by the Hong Kong Management Association, and seven-times trainer of The Hong Kong Federation of Youth Groups . About Us - Hong Kong. Master in Business Administration (MBA) 工商管理碩士 . He is a certified coach from NLG Group, Australia (ICF accredited) which provides executive coaching, mentoring and training to support executives, talent development and succession. Headquartered in Hong Kong, CLSA has over 1,500 dedicated professionals located in 21 cities across Asia-Pacific, as well as Europe and the USA. He has been a member of the Traditional Chinese Martial Art of Hung Gar - Chiu Wai Family Style Hung Gar in Hong Kong since 1996, rooted under the lineage . Masters Swimming Committee member of HKASA. Andrew Hung. Lenira Campos Information Technology &amp; Services Professional . The Chess Academy has the highest Level of coaches in Hong Kong! Video 2 - Junior Matches: Video Analysis. The Spirit of Exploration. Daily classes feature a variety of programs: Workshop for the elementary students. Led by Grand Master, International Master and experienced Top-ranked FIDE chess coaches. We are all explorers. Join us for this month&#x27;s exciting Pioneering the Space Economy webinar as OASA interviews Mr. Alex Lee, General Manager of Miramar Travel, and Prof. Lisa Wan, a leading researcher in robot-human interactions and tourism marketing. • Sundays and public holidays: 2:00 pm-7:00 pm. Applications with reference code &#x27;IRA&#x27; clearly marked on the envelope should be sent to the Human Resources Office, The Hong Kong Academy for Performing Arts, No.1 Gloucester Road, Wanchai, Hong Kong, or email (hro@hkapa.edu) on or before 18 July 2020. He is a Martial Artist and stuntman who appears mostly in Kung Fu-style movies produced in Hong Kong. 香港唯一 奧運劍擊教練 Read More. . Yes, Hong Kong is on the leading edge of the emerging space tourism business. He is a student of the game, lives and breathes tennis and can&#x27;t wait to help you reach your maximum potential. danielle hill. In 2010 he became a champion of the Black belt Master 1 category at the IBJJF Asian Open Championship open-weight division. Web-based Learning Courses for Gifted/More Able Students (2021/22) The Changing Hong Kong Economy (E1HUM001O. Master&#x27;s degree (15) Higher Diploma (1) . BUSINESS CONSULTANT - IMPACT APAC (HONG KONG) Senior business consultant, trainer and business development Business development in the area. Contact: info@atatennisaces.com. Champion - 2019 Hong Kong Summer Swiss Tournament 2nd Best HKG player - 2016 Hong Kong International Championship. Please apply in writing with full résumé, expected salary, copies of academic qualifications, together with a sample of research writing. We also run squad programs and are part of the Hong Kong Junior Football League where teams from Under 8&#x27;s to Under 14&#x27;s participate. One on one lessons with qualified instructors holding Masters and Doctoral degrees from Russian and American universities and conservatories. The anatomical knowledge that came with practical group classes and specialised Andiappan classes was equally rewarding. An awarded &amp; globally established provider of training courses. The Master Teacher PROVIDER #CE142879. Led by 2-time Olympian. He graduated from the Hong Kong Academy for Performing Arts in 1997 with a Bachelor of Fine Arts (Honours) degree, majoring in Acting. Ensure safe, fun and enriching experiences for all children and parents. The Ronaldo Academy Hong Kong opened in January 2017 with classes being conducted at the West Island School in Pokfulam and the Hong Kong Academy in Sai Kung. In Chaotic Times&quot; info@coachinghk.com Are there are golf academies in Hong Kong that can truly …. Tony Crook 2nd line support on Document scanners at Lifeline CommunicationsLtd Greater Reading Area. &quot;What Great Leaders Should Know.. • Mondays to Saturdays: 10:00 am-8:00 pm. This article was originally published on 22 August . Tali launched FitnessU in Hong Kong in 2011 after discovering a lack of high-quality personal training in Hong Kong. Visit Online . 501 likes. Associate Teacher (Fluent English Speaking) Visit Online . An awarded &amp; globally established provider of training courses. Thankfully, Hong Kong Golf &amp; Tennis Academy (HKGTA) has unveiled a holiday camp bonanza at its Sai Kung retreat that might just be your summer saviour. - Elmhurst Ballet School, Summer Intensive Program. Hong Kong Adventist Academy offers educational tours on a. Our training makes a difference. (1) (1 Reviews) Professional tennis coach and hitting partner. Address: Unit12, 20/F Kowloon Plaza, 485 Castle Peak Road, Kowloon. people in Hong Kong. Leona Wan ICF-PCC, Certified Trainer, CPA, Director of Training at Coach Masters Academy Hong Kong SAR. Senior faculty members are drawn from a wide variety of . The technical focus is at the core of the project and we proud ourselves of the standards of our coaches, who are part of the main academy network since many seasons, before starting to . The Hong Kong Golf School is pleased to announce that Golf Hideaway is now the official home of the Hong Kong Golf School. The platform experienced dramatic expansion and currently, summer coaching programs for children and youth of ages between 4 and 17 are being offered in 16 different locations throughout . Hong Kong Athletes made history to capture 1 Gold 1 Silver 3 Bronze in Asian Individual Championships. MOSAIC PROVIDER #CE166196. Whether you want a single class to address a specific issue or a series of 6 or 12 lessons to master a more complex challenge, these 60-minute individual classes are designed around your goals. Dr. Erin Jacobs Stagner, DC, MS, MSHAPI PROVIDER #CE191782. We are the world&#x27;s largest and most established provider of training courses globally, with extensive experience of providing quality-infused learning solutions - with the capability to deliver over 30,000 courses, in 1000+ locations, across 190 countries. PYP Chinese Language Support Teacher. PYP Head of Chinese. December 23 2021 detail. He was one of the trainers and judges for the 2005 and 2006 Hong Kong Master of Ceremonies Contest organized by the Hong Kong Jaycettes. International Partners - Soki Ballet International, Virtual Online Class 2020. across the matrix and cultures. We ensure people can better lead, communicate, We help people collaborate. Exclusively available to patrons throughout July and August 2020, HKGTA is hosting 14 different camps catering for 18-month toddlers up to young adults. The Hong Kong Golf School has different nationalities who teach golf in Hong Kong. Every Academy we have in the world is an extension of the Club and the people who are involved abroad are the same who are part of our Academy based in Milan. The platform experienced dramatic expansion and currently, summer coaching programs for children and youth of ages between 4 and 17 are being offered in 16 different locations throughout . More than 7 years of experience coaching kids, teens and adults in Canada and Hong Kong. Professional Scrum Master Course Created by Ken Schwaber, Scrum.org, and the Professional Scrum Trainer Community We train across the entire span of Asia. 4.0. Master of Business Administration. Visit Online . Location: Wings Flying Academy. Apply Now. Michelle Leung, MBA, ICF PCC, Registered Mentor Coach. The Hong Kong Golf &amp; Tennis Academy is a . HKG representative - 2018 World Chess Olympiad Batumi. Ken has a Master&#x27;s and a Bachelor&#x27;s Degree in Computer Science at the CUHK. &quot;This is the first step in what is a full-scale plan to grow our golf school&quot; said Mr. Crampton. His background includes 16 years experience in the trade and development field. highlights. British-born Oscar was hand-selected through Tennis Academy Hong Kong&#x27;s Talent Identification Programme for young coaches, which launched locally in 2015. Extracurricular activities are offered Monday through Friday. Piano. My name is Denis Miles-Vinall and we are The Buckingham Academy. TennisAsia Tennis &amp; Fitness Coaches. My YTT200 experience at Anahata has been a life-changing one. 3. personal coaching and counselling including young kids, teens, campus, singles, married couples to married with kids . The Academy faculty provides insights, thought leadership and support to all Academy members. HKPC Academy, Hong Kong Productivity Council, 3/F, HKPC Building, 78 . Master Classes for the advanced pianists. Mark&#x27;s first role in Hong Kong was to set-up the Whiterock Golf Academy in 1999. He has 5 years experience as a communications trainer, coach and speaker. Science - Western United States. Jojit holds a Master of Business Administration degree from the University of Science and Technology, Hong Kong and is a proud parent of a Secondary School student at HKA. 1200 Hkage.org.hk Show details . Academy Camp. Coaches at Morlotti Academy are dedicated to having a positive and everlasting impact on every player who trains there. The Bruguera Tennis Academy was developed by world-famous tennis coach Lluis Bruguera and helps students to develop the technical, tactical, physical and psychological skills required for success. It should be authoritative but also fun for children. Hong Kong. For the School Year 2022-23, VSA is inviting applications for the following position (s): 1. Keith McNeil Technical support at Hoppecke Bolton. Yogesh Kapoor is the founder of the art of speaking academy Hong Kong. Rebecca holds a Master of degree The Hong Kong Baptist University, majoring in Piano Pedagogy Advanced Certificate in Professional Coaching - Transcend International Academy Hong Kong; Practice Certificate in Sleep Psychology - Introductory. Fan Ting, Mr. Leung Kin Fung and Mr. Benedict Cruft. The Chess Academy continues to offer different activities for kids to train and challenge themselves. International Programme manager. Champion - 2017 Chess Academy ActiveKids Fall Open . This year we have a wide variety of options that students can register and enjoy. Course period: 13 Dec 2021 to 12:00 n.n. British-born Oscar was hand-selected through Tennis Academy Hong Kong&#x27;s Talent Identification Programme for young coaches, which launched locally in 2015. Equipped with some of the most knowledgeable and dedicated Yoga Masters in Hong Kong, professional guidance and hands-on teaching skills were taught during the course. The Hong Kong Academy of Ice Hockey (HKAIH) is a non-profit making sports organisation founded in 2007, with the objective of promoting and developing ice hockey as a sport for all in Hong Kong. Retired: Querying Microsoft SQL Server 2014 M20461 Administering Microsoft SQL Server 2014 Databases M20462 Querying Data with Transact-SQL M20761 Retired: Administering a SQL Database Infrastructure M20764 Retired: Developing SQL Databases M20762 Implementing a Data Warehouse with Microsoft SQL Server 2014 M20463 Located in Quarry Bay and led by a tight-knit team of yoga masters, Namaste Yoga Academy offers yoga alliance registered 200, 300 or 500 hour teacher training courses. Justin founded the Balanced Approach Tennis Academy in 2018 with the vision of providing a best in class program for Hong Kongs most passionate, aspiring players. Previous work experience with young children is a huge plus. Group Classes. We have a golf instructor from New Zealand, Scotland, South Africa, England and one from Australia, but it doesn&#x27;t make us an Australian golf academy Hong Kong. In late June 2008, MAKOTO moved to Hong Kong and in June 2009, established his own academy &quot;HONG KONG JIU-JITSU&quot;. Home - Buckingham Academy. . 2. We are the world&#x27;s largest and most established provider of training courses globally, with extensive experience of providing quality-infused learning solutions - with the capability to deliver over 30,000 courses, in 1000+ locations, across 190 countries. Mark&#x27;s first accomplishment in Hong Kong came when he coached a student from beginner to Mission Hills Ladies Club Champion. . Selected student performances with discussion among peers and teachers. Talent Academy Limited is a Hong Kong based Human Resources Consulting, which specializes in talent assessment, development and coaching. Posted: (9 days ago) Tali&#x27;s sought-after expertise combines nearly 20 years&#x27; experience as a fitness trainer, and 15 years as a life coach and NLP master practitioner. 2 hours ago Date. 22 Aug 2022. Lorenz CHEUNG is the first Professional Scrum Trainer (PST) in Hong Kong, one of the 305 PST in the world Scrum Master. We offer fencing class for international school students. ICF-PCC, Certified Trainer, CPA, Director of Training at Coach Masters Academy Hong Kong SAR. . Contribute to the short- and long-term planning of ASA programs and events. Pianist from Hong Kong Academy for Performing Arts with countless championships won from international competitions. Responsibilities Responsible for planning, organizing and executing sessions for each class. In his free time, Jojit enjoys hiking, cooking and volunteering to support young entrepreneurs and animal welfare. A new snooker Academy in Hong Kong the I20 snooker club has recently opened Very professional and could become the hub for elite snooker in Asia They have attracted one of the best UK coaches with. ";s:7:"keyword";s:31:"coach masters academy hong kong";s:5:"links";s:1909:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=velle-latin-conjugation">Velle Latin Conjugation</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=ariat-bromont-insulated-boots">Ariat Bromont Insulated Boots</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=golden-design-sauna-parts">Golden Design Sauna Parts</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=good-neighbor-pharmacy-insurance">Good Neighbor Pharmacy Insurance</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=someone-wants-to-wire-me-money">Someone Wants To Wire Me Money</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=campground-jobs-in-california">Campground Jobs In California</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=workout-plan-for-college-football-players">Workout Plan For College Football Players</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=ghanshyam-vaidya-general-practice-book-pdf">Ghanshyam Vaidya General Practice Book Pdf</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=cheap-motels-in-north-platte%2C-nebraska">Cheap Motels In North Platte, Nebraska</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=the-primary-goal-of-using-correlational-research-is-to">The Primary Goal Of Using Correlational Research Is To</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=keto-cauliflower-tots-recipe">Keto Cauliflower Tots Recipe</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=tottenham-2012-lineup">Tottenham 2012 Lineup</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=custom-engraved-wallet">Custom Engraved Wallet</a>,
+";s:7:"expired";i:-1;}

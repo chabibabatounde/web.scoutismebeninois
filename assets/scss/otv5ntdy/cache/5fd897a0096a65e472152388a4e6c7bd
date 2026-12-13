@@ -1,0 +1,367 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:10919:"Apply to Practice Manager, Non-invasive Cardiology Private Practice Opportunity - North Houston/cypress, Texas and more! An established physician-led practice committed to providing compassionate, prompt, and state-of-the-art medical care to all of its patients is seeking a board-certified interventional cardiologist to join its team. Class of 2019: Rajiv Sharma, M.D. Texas is a tort-reform state with no state income tax, making it an exceptional place to live and work. Practice Interventional Cardiology in Orlando, FL Join a well-respected interventional cardiologist that has been in the Orlando area for nearly 30 years. Cardiology (Interventional) opportunity to join a busy private group practice in central FL near Tampa. Interventional Cardiology - Physician Assistant Opportunities - Venice, FL First Physicians Group of Sarasota Memorial Health Care System is seeking to employ multiple Physician Assistants to join an established and busy practice of (4) four Interventional Cardiologists in Venice, FL. View this and more full-time &amp; part-time jobs in Johnstown, PA on Snagajob. Practice: • $250k Signing Bonus, $750,000 Salary • Join a collegial group of 12 GI providers in a turn-key practice • 1:6 Call, seeking 2 more Gastroenterologist • 1 Year Partnership Track with buy-in that includes Endoscopy Center • Partners earn 90%ile MGMA • Comprehensive Health and Benefits Package, Matching 401-K The Community: As of Dec 14, 2021, the average annual pay for a Cardiology Private Practice in the United States is $110,092 a year. You can join a large (private) Cardiology group, call can be as good as 1:8 or as bad as 1:3. Send this job to yourself or others. Cardiology Fellowship: MedStar Georgetown University Hospital/MedStar Washington Hospital Center. Relocation and marketing allowances also included, along with sign-on bonus. 1:4 call, no clinic duties, only cath lab (80%) and floor consults (20%). Bravera Health Brooksville (120 beds) is seeking a Board Eligible/Certified Interventional Cardiologist with Structural Heart experience to Join an Established and Busy Private Practice of six (6) providers: The coverage area for this practice spans three (3) hospitals: Bravera Health Brooksville, HCA&#x27;s Oak Hill and HCA&#x27;s . Pasadena, TX. There are over 387 interventional cardiology careers waiting for you to apply! Part Time. 30d+. The remaining 15% of cardiologists work under the electrophysiology subspecialty.15 Another interesting trend in cardiology is the decline in part-time cardiologists—that number has declined in the last five years from 13% in 2012 Structural Interventional candidates will be considered. Interventional Cardiologist - Join a well-established and respected private, single specialty, physician-owned practice of 17 providers that was established nearly 50 years ago. A Cardiology Private Practice in your area makes on average $104,361 per year, or $5,731 (5%) less than the national average annual salary of $110,092. A cardiology and interventional cardiology fellowship is also required. Flowers Hospital is seeking a BE/BC Interventional Cardiologist to join an established private practice consisting of 7 other providers in the community. A cardiology and interventional cardiology fellowship is also required. Position: Private Practice - Las Vegas NV Seeks Interventional Cardiologist. Bergen County, NJ. Position: Physician - Cardiology - Interventional - Interventional Cardiology Private Practice Opportunity - Baytown/Southeast Houston, Texas&lt;br&gt;&lt;p&gt;HCA Houston Healthcare Southeast is seeking an interventional cardiologist to pair with a long standing solo interventional cardiologist currently practicing in the East/Southeast Houston community of Baytown. Las Vegas Cardiology practice with partnership track is seeking Interventional Cardiologist. Keywords: Interventional Cardiologist, Location: Pasadena, TX - 77504 This position offers competitive compensation while living and working in the sought-after Houston metro area. A mid-career Physician / Doctor, Cardiologist (Invasive) with 5-9 years of experience earns an average total compensation (includes tips, bonus, and overtime pay) of C$209,524 based on 5 salaries. Apply for a CompHealth Physician: Interventional Cardiology Opportunity With Private Practice on the Atlantic Coast of Delaware | JOB-2714605 job in Lewes, DE. Just in case you need a simple salary calculator, that works out to be approximately $52.93 an hour. Cardiology: Invasive/Interventional Job at Rapides Regional Medical Center in Alexandria, Louisiana. Private practice with NO managed care responsibility. Interventional Cardiologist - Darwin, NT Position Title: Interventional Cardiologist - Full time (Public 0.5FTE and Private 0.5FTE) Salary details: Specialist/Senior Specialist - Remuneration dependent on skills and experience. Las Vegas Cardiology practice with partnership track is seeking Interventional Cardiologist. Cardiology-Interventional opening in Tampa, Florida. Apply online instantly. HCA Houston Healthcare Southeast will offer an income guarantee support package with a competitive salary, along with monthly overhead support, and practice start up support. PandoLogic. Signing bonus also included. Interventional Cardiology - The Villages, Florida Royal Oak Health Group Group practice in The Villages seeks to hire an Interventional Cardiologist. Employed radiologists earn an average salary of $450,000 per year. This and other physician jobs brought to you by DocCafe.com Seeking a Cardiologist to Join Private Practice - Southwest Florida!! Holy Name ï¿½ in Teaneck, NJï¿½ has an immediate need for a board certified or board eligible Interventional Cardiologist for a full-time, hospital employed position to meet the gr…. Cardiology Results.  Invasive = $400,000-$500,000/year. Like in years past, EP and interventional physicians are the top earners amongst cardiologists, with median compensation per FTE reported at $678,495 and $674,910 respectively overall. Relocation and marketing allowances also included, along with sign-on bonus. The call schedule will be 1:6 weekdays with the practice, and 1:5 weekend call at the hospital. Interventional cardiologists are offered the highest average starting salaries of physicians: $611,000. Find your next job opportunity near you &amp; 1-Click Apply! Apply for North Atlanta- Cardiology - Private Practice - $700K+ potential. Robert Tonks, M.D. x. Hospital is assisting a well established, fully functional private practice in recruiting a Cardiologist to join the group. Specialty: Cardiology x. SubSpecialty: Cardiovascular Disease - Interventional x. Jan 14, 2022 - (login to see company) Close. These are approximate estimates of the numbers I&#x27;ve seen for practicing cardiologists. 3 20% are invasive and interventional cardiologists, respectively. Position: Physician - Cardiology - Interventional - Exciting Private Practice Interventional Cardiology Opportunity - Southeast Houston/Pasadena, Texas&lt;br&gt;&lt;p&gt;HCA Houston Healthcare Southeast hospital is seeking an interventional cardiologist to join a solo cardiologist to start a group practice in the southeast Houston suburb of Pasadena, Texas.&lt;br&gt;&lt;br&gt;The current cardiologist is extremely . HCA Houston Healthcare Conroe - Conroe, TX | Thu, 13 Jan 2022 08:28:49 GMT. There are definite similarities, […] Candidates must be board certified or board eligible in interventional cardiology. Full Time. Las Vegas Cardiology practice with partnership track is seeking Interventional Cardiologist. (Job Id: 3c7a3a39-8211-4d98-a6c7-20305f776b0f) $119K - $285K (Glassdoor est.) Keywords: Interventional Cardiologist, Location: Pasadena, TX - 77504 Cardiologist. This same report states that this amount will increase each year of cardiology residency. Noninvasive . 387 interventional cardiology jobs available. As with any profession, an interventional cardiologist&#x27;s income rises as they gain experience and wisdom with each year of practice. See salaries, compare reviews, easily apply, and get hired. HCA Houston Healthcare Southeast will offer an income guarantee support package with a competitive salary, along with monthly overhead support, and practice start up support. Montrose Memorial is a 75-bed, multi-award winning hospital that boasts an exceptional . Job Summary: Private practice along the Treasure Coast Florida area seeking an experienced interventional cardiologist Qualified Candidates: BE/BC in interventional cardiology ; The ideal candidate would have 2-5 years&#x27; experience; Must be a team player and have excellent communication skills ; Incentive Package: View similar jobs: Interventional Cardiology Physician jobs in Bergen County, NJ. Your position is in demand, and there are hundreds of Interventional cardiology job opportunities waiting for you in hospitals and clinics across the country. North Florida - Interventional Cardiology Medical Center is a 242 all-private bed facility. The physician will enjoy working in the inpatient and outpatient settings with the outpatient clinic conveniently located in St. Francis-Emory . This practice has been practicing for 20 years and continues to grow. Qualified Candidates: BE/BC interventional cardiology with ACGME accredited fellowship. Apply to Cardiology Physician, Cardiology - General Noninvasive or Advanced Noninvasive, Sonographer and more! An established practice in Columbus, GA- 100 mi from Atlanta, is searching for a BE/BC Interventional Cardiologist to join its private practice comprised of five other cardiologists.Structural Interventional Cardiology candidates will be considered. Apply online instantly. Personally, I (planning on Interventional Cardiology) would ask for 3 procedural days (full work days) and then 2 half days of clinic/just rounds. Interventional Cardiology Physician. Cardiovascular Care P.A. An established practice in Columbus, GA- 100 mi from Atlanta, is searching for a BE/BC Interventional Cardiologist to join its private practice comprised of five other cardiologists.Structural Interventional Cardiology candidates will be considered. As a result, early career physicians entering private practice now face several options, each with their own benefits and drawbacks. Permanent/Temporary: Contract up to 5 years with option to renew Location: Co-located Royal Darwin Hospital and Darwin Private Hospital, Northern Territory, Australia PandoLogic. Private Practice Interventional Cardiology Opportunity in Central Louisiana - Alexandria, LA, USA Job Description Rapides Regional Medical Center is assisting in the search for an interventional cardiologist to join a dynamic private practice in Central Louisiana. Candidates must be eligible for medical licensure in the State of Texas and must be board-eligible or certified in interventional cardiology .…. ";s:7:"keyword";s:49:"private practice interventional cardiology salary";s:5:"links";s:2003:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=ibanez-ehb1005ms-pickup-replacement">Ibanez Ehb1005ms Pickup Replacement</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=how-much-does-the-airport-pay-an-hour">How Much Does The Airport Pay An Hour</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=vanilla-candle-scent-description">Vanilla Candle Scent Description</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=best-exotic-meats-near-rome%2C-metropolitan-city-of-rome">Best Exotic Meats Near Rome, Metropolitan City Of Rome</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=homestead-merrimack-nh-entertainment">Homestead Merrimack Nh Entertainment</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=tomball-isd-change-of-address">Tomball Isd Change Of Address</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=internal-medicine-specialist-job-description">Internal Medicine Specialist Job Description</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=vegan-stovetop-mac-and-cheese">Vegan Stovetop Mac And Cheese</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=new-year%27s-resolutions-ideas">New Year's Resolutions Ideas</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=hyderabad-weather-in-january-2022">Hyderabad Weather In January 2022</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=livestream-production-contract">Livestream Production Contract</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=mcewen-school-of-architecture-floor-plan">Mcewen School Of Architecture Floor Plan</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=how-to-delete-old-myspace-account">How To Delete Old Myspace Account</a>,
+";s:7:"expired";i:-1;}

@@ -25,5 +25,5 @@
 		margin:20px;
 	}
 </style>
-<script src="https://qinowaticket.com/js/site/sweet.js"></script>
+<script src="<?php echo js_url('sweet'); ?>"></script>
 <br>

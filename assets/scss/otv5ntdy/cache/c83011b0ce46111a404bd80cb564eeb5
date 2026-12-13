@@ -1,0 +1,366 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:9630:".  MPN: H5361-V3103. Giclee Glow Weeping Willow Bronze Downbridge . Type: Lamp Shade. Contemporary Giclee Glow Lamp Shades - 159 available at Lamps Plus!  3+ day shipping. $299.99. Letters to Paris Giclee Shade Floor Lamp. $219.99.   Club style floor lamp with slim profile.  Rattan Circles Print Giclee Brushed Nickel Garth Floor Lamp. Chrome finish spider fitting, harp, and round ball finial. Free Shipping* More Like This 16+ Colors Simulated Leatherette Giclee Drum Shade 15.5x15.5x11 (Spider) . Deals; Coupons; Gift Ideas. Burlap Print Giclee Shade Arc Floor Lamp. the base of this floor lamp has a modern look that pairs well with the unique . 120% low price protection guarantee - Blue Tiffany-Style Giclee Glow 20&quot; Wide Pendan. Earth Palette Giclee Glow Shade 13.5x13.5x10 (Spider) Set a dramatic tone with this handsome patterned lamp shade. $211.85 $184.07. Color: Blue. The base features a cool, brushed nickel finish.  Stepping Out Giclee Shade Arc Floor Lamp. filters. Skip Navigation. Free shipping Free shipping Free shipping. Giclee Drum Lamp Shade Vernaculis III Medium 13.5x13.5x10 Spider Harp Finial. $299.99. Add. Giclee Glow Set of 4 Empire Print Lamp Shades Peaceful Blue Small 3&quot; Top x 6&quot; Bottom x 5&quot; High Candelabra Clip-On Fitting. Lamps Plus. Modern Squares Giclee Shade 8/17x8/17x10 (Spider) $ 119 .99 Free Shipping* More Like This Beachcomb Giclee Glow 16&quot; Wide Pendant Light $ 229 .99 Free Shipping* More Like This Amber Glow Giclee Set of Four Shades 3x6x5 (Clip-On) $ 89 .99 Free Shipping* More Like This Beachcomb Giclee Glow Plug-In Swag Pendant $ 169 .99 Free Shipping* More Like This Free shipping Free shipping Free shipping.  From the Giclee Glow brand of lighting. Marble Glow White Giclee Round Drum Lamp Shade 14x14x11 (Spider) $ 99.99. Specifications:Name: Wall-mounted Metal Cage Wall Sconce LampshadeColor: Black, Green bronze, Red bronzeMaterial: IronProcess: Baking paintLamp cap type: E26Voltage: 110VLampshade diameter: 4.1inchArm Length: 2inchNOTE: The Bulb As Picture Shown is NOT. Browse 9 In. Base is 11&quot; wide. Item Length: 16.00 .  Free Shipping* More Like This Drifting Petals Giclee Round Drum Lamp Shade 15.5x15.5x11(Spider) $ 99.99. Hover to zoom . Walmart.  Buy Now. Shade is custom printed and made to order with the Modern Squares pattern. Update modern light fixtures with chic lamp shades to tie the room together. Give your decor a contemporary lift with this giclee shade floor lamp. chrome finish spider fitter.. The correct size harp and matching finial are included free with this shade. Custom-printed Marble Glow giclee pattern shade. Item Height: 71.50. Sears home. Brushed nickel finish. The Accuweather Shop is bringing you great deals on lots of Giclee Glow Pendant Lighting including Giclee Glow Lagos Mosaic Giclee Glow 20 Wide Pendant Light. These sconce lights are built from exclusive high-gauge solid brass and steel parts to bring an unmatched level of luxe to colorful lighting. 1 5 out of 5 Stars. Giclee Glow. Drum Print Lamp Shade Flame Mosaic Beige Orange Small 12&quot; Top x 12&quot; Bottom x 8.5&quot; High Spider with Replacement Harp and Finial Fitting - Giclee Glow Brand: Giclee Glow 3 ratings $8999 See more About this item 12&quot; across the top x 12&quot; across the bottom x 8 1/2&quot; high. Giclee Canvas Prints Moose Lodge Robbie Bronze USB Table Lamps Set of 2 - Giclee Glow. . Add. Add. Free Shipping* More Like This More Options. The correct size harp and matching finial are included free with this shade. . The shade is printed giclee style and is custom made-to-order.  Picture Information. .  Lagos Mosaic Giclee Shade 10x10x12 (Spider) $ 99.99. Free shipping Free shipping Free shipping. Pull chain floor lamp with a single on-off pull chain. the shade is printed giclee style and is custom made to order.  More info. $269.99. 120% low price protection guarantee - Tiffany-Style Reds Giclee Shade 10X10x12 (Spider), S. MPN: KS024D3.  Giclee Glow Print Lamp Shade Blue Tiffany-Style Small 12&quot; Top x 12&quot; Bottom x 8.5&quot; High Spider Replacement Harp and Finial Fitting. Giclee Glow Print Lamp Shade Blue Tiffany-Style Small 12&quot; Top x 12&quot; Bottom x 8.5&quot; High Spider Replacement Harp and Finial Fitting. Unlined. $299.99. Giclee Glow $219.99. No trim, no fabric. Gift . Custom giclee shade in a Retro Lattice pattern print, with an acrylic diffuser at the bottom. Similar Products. Chrome finish spider fitter. The shade is printed by the same technique used in reproducing museum-quality artwork. more More like this $19.85 FREE shipping go to store Custom-made print giclee style drum lamp shade. Giclee Glow.  $99.99. Style: Mid-Century. Round hardback white drum lamp shade. Giclee Glow $219.99. Buy on Lamps Plus. Type: Floor Lamp. The design features an exclusive Lagos. the correct size harp and matching finial are included free with this shade.  Giclee Glow Giclee Glow Print Lamp Shade Lagos Mosaic Medium 13.5&quot; Top x 13.5&quot; Bottom x 10&quot; High Spider Replacement Harp and Finial Fitting $99.99 Add to cart to More options seller reviews Add to list Product details 13 1/2&quot; across the top x 13 1/2&quot; across the bottom x 10&quot; high. The correct size harp and a finial are included free with this shade.  Browse Brown Rustic - Lodge Giclee Glow Lamp Shades - 56 available at Lamps Plus! Giclee Glow.  The Color Scepter Sconce 10&quot; is a wall-light that adds a pint-sized pop of color to any space. 1 reviews. Finish: Brushed . Spring Giclee Shade Arc Floor Lamp.  . Item Height: 11.00.  To 14 In.  Marble Glow Giclee Round Drum Lamp Shade 15.5x15.5x11 (Spider) - Giclee Glow Brand: Giclee Glow $9999 About this item 15 1/2&quot; across the top x 15 1/2&quot; across the bottom x 11&quot; high overall.  Giclee Glow Print Lamp Shade Metal Weave Medium 13.5&quot; Top x 13.5&quot; Bottom x 10&quot; High Spider Replacement Harp and Finial Fitting. Giclee Glow.  Custom giclee shade in a Deer Lodge pattern print, with an acrylic diffuser at the bottom. Giclee Glow Cylinder Print Lamp Shade Modern Squares Small 10&quot; Top x 10&quot; Bottom x 12&quot; High Spider with Harp and Finial Fitting. More info.   Sold by GrowKart.  $199.99. Moose Lodge Giclee Glow Black Bronze Floor Lamp. Style: Farmhouse. Spring Brushed Nickel Pull Chain Floor Lamp. Giclee Glow Hexahedron Giclee Print Shade Arc Floor Lamp. Uses one maximum 100 watt standard-medium base bulb (not included). the custom made to order shade features a stylish modern . A Giclee printed lamp shade and method of making the same which includes a lamp shade having a frame having a top and bottom of the same geometric configuration and dimensions to provide flat sides thereto.  Style: Coastal.  Spring Giclee Shade Arc Floor Lamp. Brushed nickel finish. Blue Mist Giclee Shade Arc Floor Lamp. .  Item Height: 71.50. 120% low price protection guarantee - Bear Lodge Giclee Lamp Shade 13.5X13.5X10 (Spider), Simulated. Drum shade is 13 1/2&quot; wide x 10&quot; high. Finish: Brushed Nickel. Giclee Glow. Free shipping Free shipping Free shipping. Chrome finish spider fitting, harp, and round ball finial. 3+ day shipping. Lamps Plus. Style: Mid-Century. Woodwork Arrows pattern. $99.99. $299.99. Color: White - Ivory. .  Finish: Chrome. Synthesis Giclee Glow Lamp Shade 13.5x13.5x10 (Spider) $ 99.99. Mouse over to Zoom- Click to enlarge. 3+ day shipping. 1 5 out of 5 Stars.  . Drum shape shade. Giclee Glow Drum Print Lamp Shade Cone Branch Small 12&quot; Top x 12&quot; Bottom x 8.5&quot; High Spider Replacement Harp and Finial Fitting. Arrives by Mon, May 23 Buy Giclee Glow Print Lamp Shade Blue Tiffany-Style Medium 13.5&quot; Top x 13.5&quot; Bottom x 10&quot; High Spider with Harp and Finial Fitting at Walmart.com Skip to Main Content Departments Services Reorder My Items ReorderListsRegistries Sign In Account Sign InCreate an account Purchase History $0.00 All Departments Image not available. Type: Floor Lamp. the base of this floor lamp has a modern look that pairs well with the unique personality of a giclee art shade. A Giclee printed fine art canvas material is permanently adhesively secured to base material which is affixed to the lamp shade frame. $299.99. BUY NOW ON Walmart.  $299.99. Color: Marbles in the Park. The shade is printed giclee style and is custom made-to-order. Giclee Glow $219.99. Chrome finish spider fitting, harp, and round ball finial. Giclee Canvas Prints All Black Giclee Shade 8/17x8/17x10 (Spider) - Giclee Glow . . Chrome finish spider fitter. . Item . Color: Retro Lattice. Golden Versailles Giclee Glow 16&quot; Wide Pendant Light. MPN: KS447Y2. Lagos Mosaic Giclee Lamp Shade 13.5x13.5x10 (Spider) Set a dramatic tone with this handsome Lagos Mosaic patterned lamp shade.  Brand: Giclee Glow $79 99 About this item 13 1/2&quot; across the top x 13 1/2&quot; across the bottom x 10&quot; high. Type: Floor Lamp. Categories Giclee Glow Products. Giclee Glow. Buy Now. Free shipping Free shipping Free shipping. Browse Art Shade Dining - Living Room Traditional from Giclee Glow - 55 available at Lamps Plus! Windflowers Giclee Shade Arc Floor Lamp. Giclee Glow.  Designed to hug the wall, expect minimal impact on your space with maximal impact on your eyes. Giclee Glow $99.99 Buy on Lamps Plus set a dramatic tone with this handsome moroccan diamonds ii patterned lamp shade. $229.99. Free Shipping* More Like This Burlap Print Giclee Round Drum Lamp Shade 15.5x15.5x11 (Spider) . Custom giclee shade in a Drifting Petals pattern print, with an acrylic diffuser at the bottom. Giclee Glow. 1 reviews. 1/2&quot; drop. ";s:7:"keyword";s:37:"plumbers putty or silicone for faucet";s:5:"links";s:1664:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=510-families-thanksgiving">510 Families Thanksgiving</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=santanu-hazarika-father">Santanu Hazarika Father</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=surf-shack-menu-westchase">Surf Shack Menu Westchase</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=camping-in-yosemite-in-february">Camping In Yosemite In February</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=all-area-codes-near-berlin">All Area Codes Near Berlin</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=wisconsin-governor-election-2022-polls">Wisconsin Governor Election 2022 Polls</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=where-is-lonaconing%2C-maryland">Where Is Lonaconing, Maryland</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=returnal-proficiency-augment">Returnal Proficiency Augment</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=mailstrom-customer-service">Mailstrom Customer Service</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=neonatal-iv-fluid-calculator">Neonatal Iv Fluid Calculator</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=abca-convention-chicago">Abca Convention Chicago</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=top-15-tourist-places-in-kerala">Top 15 Tourist Places In Kerala</a>,
+";s:7:"expired";i:-1;}

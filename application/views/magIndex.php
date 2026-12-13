@@ -32,16 +32,40 @@
 							 </a>
 						</div>
 						<div class="col-lg-6 col-md-6">
-							<div class="content_wrapper">
-								<h3 class="title">
-									<a href="<?php echo lien("Scoutinfo",'v/'.$magazine['idJournal']."/magazine"); ?>">SCOUT Info N° <?php echo $magazine['numero']?> <br> <span style="font-size: 12px;"> du </span> <br><br> <?php echo $magazine['datePublication']?></a>
-								</h3>
-								<p>
-									Lu <?php echo ($magazine['compteur']); ?> fois
-								</p>
+							<?php if($magazine['numero'] == 0){ ?>
+							    <div class="content_wrapper">
+							        <h3 class="title">
+							            <a href="<?php echo lien("Scoutinfo",'v/'.$magazine['idJournal']."/magazine"); ?>">
+							                Bulettin d'information <br> 
+							                <span style="font-size: 12px;"> du </span> 
+							                <br><br> 
+							                <?php echo $magazine['datePublication']?>
+							            </a>
+							        </h3>
+							        <p>
+							            Lu <?php echo ($magazine['compteur']); ?> fois
+							        </p>
 
-									<a style="font-size:15px;" href="<?php echo lien("Scoutinfo",'v/'.$magazine['idJournal']."/magazine"); ?>" class="primary-btn2"> Lire 📖 </a>
-							</div>
+							        <a style="font-size:15px;" href="<?php echo lien("Scoutinfo",'v/'.$magazine['idJournal']."/magazine"); ?>" class="primary-btn2"> Lire 📖 </a>
+							    </div>
+							<?php } else { ?>
+							    <div class="content_wrapper">
+							        <h3 class="title">
+							            <a href="<?php echo lien("Scoutinfo",'v/'.$magazine['idJournal']."/magazine"); ?>">
+							                SCOUT Info N° <?php echo $magazine['numero']?> <br> 
+							                <span style="font-size: 12px;"> du </span> 
+							                <br><br> 
+							                <?php echo $magazine['datePublication']?>
+							            </a>
+							        </h3>
+							        <p>
+							            Lu <?php echo ($magazine['compteur']); ?> fois
+							        </p>
+
+							        <a style="font-size:15px;" href="<?php echo lien("Scoutinfo",'v/'.$magazine['idJournal']."/magazine"); ?>" class="primary-btn2"> Lire 📖 </a>
+							    </div>
+							<?php } ?>
+
 						</div>
 					</div>
 				</div>

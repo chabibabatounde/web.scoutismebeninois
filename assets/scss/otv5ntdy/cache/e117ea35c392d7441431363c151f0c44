@@ -1,0 +1,366 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:9898:"		(580) 924-3080 With a proud history of outstanding achievement, winning both state and national honors in academics, music, and sporting events, Durant ISD is poised to carry on the tradition of excellence. Click Here to visit our website. We need to know which room, what time and date. See what activities the library offers for kids! Faxing to and from city government offices or to and from serials exchanges libraries are free of charge. DURANT SCHOOLS PROVIDE SPECIAL SERVICES FREEThe Durant School District requests help in locating and identifying children with disabilities from 3 to 21 years of age who live within the Durant School District boundaries and may be in need of special services, such as: visually impaired, hearing impaired, physical disabilities, mental disabilities, speech or language disabilities, emotional disturbances and/or other special needs.  If you can't find what you are looking for, please call AllianceHealth Durant's main switchboard at (580) 924-3080. For over 100 years, Durant Public Schools has served as the flagship of our community. Come to the library to pick up your library card and well take your picture.  Free, convenient online check-in services. 1800 University Blvd Up to ten books, two DVDs, one video game, and one launchpad may be checked out at a time. AllianceHealth Durant is owned in part by physicians. Call 580-924-3486 for info or to book. Featuring a monthly dose of information and inspiration for living well. <img src="https://lirp.cdn-website.com/2ae35234/dms3rep/multi/opt/Ardmore+Muskogee+(1)-480w.png", alt="muskogee ardmore"></img> Children who qualify for services have a right to a Free Appropriate Public Education. Parents, faculty, businessmembers, and volunteers all play active roles in Durant ISD schools.  Students at all sites are excelling under the Oklahoma state testing program. The Very Hungry Reader is a summer food program for kids. Control the types of companies that can be added to this list. Durant High School boasts academic accomplishment with thirteen National Merit Scholars in the last fifteen years and nearly 60% of all graduates pursuing higher education. Its area, population and other key information are listed below. Is there a key contact at City of Durant? We are an independent company dedicated to providing valuable information to the citizens and residents of the country. Program runs June 7 - July 28. With over 71% of the faculty holding advanced degrees, teachers demonstrate that high expectations are not just something they teach, but something they live. All Rights Reserved. <img src="https://lirp.cdn-website.com/009769a8/dms3rep/multi/opt/logo-736w.png", alt=""></img> For all your administrative procedures, you can go to the city hall of Durant at the address and schedules indicated on this page or contact the Town halls Customer Service by phone or by email depending on your preference or on the service's availability.Update data. The Institute of Museum And Library Services. You need JavaScript enabled to view it. 45 Broadway, Ste 1420, New York, NY 10006. This information is available to paying subscribers.   One stop site for information regarding logins, instructional links and videos, district software applications, and email/chat support. There are 1 passport offices in Durant, try one of these: Our website is not affiliated with or sponsored by any government office in the country. I authorize Buzzfile to release my contact and other pertinent information to the necessary parties should this removal be contested. Sign up your children from birth to age 4 for the monthly book delivery program. Are there other companies located at 10 Waldron Dr, Durant, OK? Copyright  2022 Buzzfile Media LLC. This feature is available to paying subscribers. Community involvement has been the key to success for Durant Public Schools. You must sign in.  What is the internet address for City of Durant? This organization primarily operates in the Airport business / industry within the Transportation by Air sector. 		Durant, OK 74701 Within the Oklahoma Academic Performance rating system, students in grades 3 thru 8 scored an average of 180 points higher than the state average last year. City of Durant is located in Durant, Oklahoma. Library Cards are free to Bryan County residents. This page contains enriched content visible when JavaScript is enabled or by clicking here. Employees & Yearly Growth Rates at This Location, The information in this chart is primarily composed of estimated or modeled data. Oklahoma GEAR UP helps students and their families prepare for college. 		Get Directions. Email: Hours: Monday through Thursday 9 am to 8 pm | Friday & Saturday 9 am to 5 pm, Donald W. Reynolds Community Center & Library, This project was made possible in part by. To reserve one of the Meeting Rooms, Labs or the Theater - Call the library at 580 924-3486. There are 12 bank branches in  Durant.First United Bank and Trust Company is the most popular bank in Durant with 4 branch offices, followed by First Texoma National Bank with 3 branch offices and then Landmark Bank with 2 branch offices. Durant Public School's Indian Education program is PreK-12th Grade program coordinated in Durant, OKlahoma. The library has many computers with internet. more information. You can renew items if no one is waiting. With new employment opportunities, come new families and in turn new students for Durant Schools. Please contact Lori McCoy, Special Education Director, at 924-1276 for questions regarding appropriate education services for qualifying students.  Watch LIVEgamesand events provided byKLBC/KSEO. Find out more about getting a library card. Where to apply for a passport in Durant, OK? Renew by phone or in person. INFINITE CAMPUS MOBILE APPDownloadyour free app for real-time access to grades, assignments, attendance, schedules, announcements and more. I am requesting to remove this company profile. This project was made possible in part byThe Oklahoma Department of LibrariesandThe Institute of Museum And Library Services. Phone: 580-924-3486 I Our Office is locatedat 1313 Waco Street adjacent to the Durant Public School's Administration office. FREE AND REDUCED LUNCH ONLINE APPLICATION. The city of Durant is located in the state of Oklahoma.  Find more high-value prospects than any other source, Get information on 17 million companies, 50 million contacts, 6 million buildings & 18,000 industries, Access complete list of businesses in any building, Public - Everyone can view and edit (appears in search results). Upcoming Blood Drives at the library. Meals will be served in the meeting room on Tuesdays and Thursdays from 11:00am - 3:00pm. What is the phone number for City of Durant? Sending: $1.00 for the first copy and $.25 for each page after. You have previously claimed ownership and removed the profile for: The Most Advanced Company Information Database. <img src="https://s3-media0.fl.yelpcdn.com/bphoto/yWrcTxM6tlfWqUQgLj5dVg/300s.jpg", alt="southeastern referral"></img>  (ProvideLearningAccessNonstop). See details on reserving a room. Please contact Billy Whittenburg at 580-924-7015 to schedule an interview today.  Copyright  Durant Independent School District (I-72) Durant, Oklahoma, Human Resources / Employment Opportunities.  Click to learn about our subscription plans. City of Durant employs approximately 34 people at this branch location. List of Passport Facilities in Durant, OK, Distance between Durant and other main cities of the country, Leisure and activities in Durant surrounding area, Currently, the town  Durant isnt twinned, Distances are calculated as the crow flies. All the upcoming Blood Drives at the Public Library! Durant citizens vote to support school bond issues on a regular basis, which ensures that students are provided with a safe and educationally sound learning environment. Behind the success of DISD, is the commitment of our award-winning faculty. Each of the seven DISD sites is committed to offering current curriculum and digital tools to provide an exceptional educational experience for every student. Durants booming economy has created over 5000 new jobs in the past 10 years making employment growth in Bryan County the highest in the state. For kids under 18, must consume meals on site. See full District wide events District Calendar. This email address is being protected from spambots. To view school year calendars in pdf format click on links:2021-2022 School Calendar2022-2023 School Calendar. This recent economic expansion has led Durant Schools to its highest enrollment ever with a population exceeding thirty six hundred students. Your request to remove the company profile has been denied for: You are only permitted to claim ownership and remove one company profile. DISTRICT One P.L.A.N. to Learn more visit their website. MY SCHOOL LOCATOR: tool to find what elementary school your children will attend. <img src="https://u.realgeeks.media/re/Julia-Assef.jpg", alt="assef"></img> The following is a list of frequently requested telephone numbers. Fax: 844-995-3486 Access your medical information on demand. How much does it cost to copy, print or fax? See us at the info desk for help. Positions are available for drivers, custodians and shop assistant. Whether you search all across the country or just across the state, you will find an undeniable truth at the core of the citizens of Durant. <img src="https://eparisextra.com/wp-content/uploads/2020/12/Pine-Ridge-12-2020.png", alt="2300 g28"></img>  For patient names and room numbers, please contact the main switchboard for further assistance. When it comes to education theres no better place to learn! <img src="https://deltamillworks.com/wp-content/uploads/2020/02/firstunitedbank.jpg", alt="bank united"></img> Is Dewayne Williams the only contact you have for City of Durant? ";s:7:"keyword";s:32:"monsters vs aliens susan shrinks";s:5:"links";s:1812:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=liberty-christmas-quilting-fabric">Liberty Christmas Quilting Fabric</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=e-school-virtual-charter-academy">E-school Virtual Charter Academy</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=spam-call-blocker-iphone">Spam Call Blocker Iphone</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=presidents-day-for-preschoolers">Presidents Day For Preschoolers</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=explore-jefferson-police-calls">Explore Jefferson Police Calls</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=an-ax-to-grind%3A-a-practical-ax-manual">An Ax To Grind: A Practical Ax Manual</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=colorado-attorney-general-office-phone-number">Colorado Attorney General Office Phone Number</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=banks-and-digital-wallets">Banks And Digital Wallets</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=threat-intelligence-lifecycle-gartner">Threat Intelligence Lifecycle Gartner</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=arid-university-admission-2022-bs-programs-last-date">Arid University Admission 2022 Bs Programs Last Date</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=sharp-edge-tester-model-set-50">Sharp Edge Tester Model Set-50</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=kate-spade-laurel-way-crossbody">Kate Spade Laurel Way Crossbody</a>,
+";s:7:"expired";i:-1;}

@@ -32,6 +32,7 @@ class Article_model extends CI_Model
 
 	public function add($post, $name, $fichiers)
 	{
+		print_r($fichiers);
 		$resultat = false;
 		$operation = $this->db->query('INSERT INTO Article VALUES (Null,?,?,?,?,?,?,NOW())',array($post['categorie'],$post['titre'],$name,$post['contenu'],$post['youtube'],0));
 		if($operation)
@@ -50,6 +51,8 @@ class Article_model extends CI_Model
 				}
 				$query = $this->db->query('SELECT * FROM Article ORDER BY idArticle DESC LIMIT 1 ', array());
 				$idArticle = ($query->result_array())[0]['idArticle'];
+				print_r($fichier);
+				print_r($idArticle);
 				$this->db->query('INSERT INTO PieceJointe VALUES (Null,?,?,?)',array(
 					$fichier,
 					$type,

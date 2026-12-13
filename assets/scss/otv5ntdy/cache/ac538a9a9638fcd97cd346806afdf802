@@ -1,0 +1,367 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:10835:"For Employees. Some of the highlights of working at NCH include: Providing . Board Member Portal. Password Citrix Webapps. From here you can login to your account, manage your passwords and retrieve your email. The Commonwealth of Virginia Campaign (CVC) offers state employees more than 1,000 charities to which to give donations. PeopleSoft Self Service. If you have bookmarked this page, be sure to revise your bookmark to lead to MyJeffco. Reset Intranet/LMS/Tempus Password. At this time all 3 vaccines (Moderna, Pfizer and Johnson &amp; Johnson) are available at UHS. Baptist Health now has three hotlines: 1-866-HELPBH9 ( 1-866-435-7249) - For Baptist Health employees and physicians to provide information by affiliate/entity on the need for staff. Log in. Enterprise Learning Management (ELM) System. For Employees. Associates. Employee Health, Internal. If you are a MaineHealth employee struggling with anxiety and stress related to COVID-19, click below to learn more. WARNING: myExperience is incompatible with Internet Explorer 11 (IE11). For Kingman Regional Medical Center employees who are on the road or working from home, the following is a list of resources available on the Internet. Sign in with your organizational account. Once logged in, click the folder &quot;D-H Enterprise Applications&quot; folder. AddThis Utility Frame. Kronos, Lawson, e-Stub, OneContent and more. Learn More Please refer often to your local ministry intranet site for detailed employee information, and let your manager know if you need help or have questions. User Account. Now is the time to get the vaccine, the best way to protect yourself from the novel coronavirus and its potentially devastating effects. This portal is a self-service platform has been designed for the benefit of Employees in the most user-friendly way. Employee and Physician Portal. The services on this page are intended to provide our employees a convenient way to access a number of tools that will assist them in providing you the best care. PIV-Exempt? Active employees can use the ERC around the clock, seven days a week. Thank you for your patience as we work on long-term plans to build a robust intranet experience for our staff. You can sign into any of Intuit&#x27;s products such as TurboTax, QuickBooks, ProConnect and Mint using your Intuit account. If you work at a UNM Health facility, take advantage of online resources that make your job easier: HSCLink - Check your email remotely. User Account. Forms &amp; documents. Employee Resources. Welcome to the EyeCare Partners Intranet. Smart Card Login. Employee Login (Remote access to your workstation from outside the GFH Network); Physician and Employee Email Login (For full functionality, open with Internet Explorer 10 or Google Chrome); Clairvia Login (For full functionality, open with Internet . Click the icon for the application you want to use. Employees. Log On. Please enter your user name and password to access your information. Insert your PIV card into your smart card reader or sign in using your mobile PIV-D credentials. Access Workday. Applications. To open a new session, please click here. Remember me? Intranet Sign-In Please select the &#x27;Public Computer&#x27; option if this is not a machine you use regularly, then enter your User ID below and click &#x27;Submit&#x27; to access the system. For Employees Know How Much You Matter to This World. Copyright © 1996,2017, Oracle and/or its affiliates. Owensboro Health team members should visit link.owensborohealth.org to access the following resources: Corporate compliance program. PeopleSoft - Campus Solutions Login. ©2020 Lehigh Valley Health Network | All Rights Reserved If you have difficulty logging in, please enter trhmc&#92; before your username. Whenever you download a file over the Internet, there is always a risk that it will contain a security threat (a virus or a program that can damage your computer and the data stored on it). Important notice Login issues Account Information. Visit the InfoHub to get information about Employment Verification which is available upon request by employees and third-parties with a legitimate interest in an employee&#x27;s employment history (for example, mortgage companies, prospective landlords, and agencies extending social benefits). Please use Google Chrome to access myExperience. Welcome to our employee login area. By Steve Lucke, Melinda Maher, Katie Ervin Carlson, and Flossie Neale. myWellness is made for healthy living IT Service Portal (ServiceNow), (e-mail address and password) Beginning March 28, 2020 access to these systems will only be available via Remote Access Portal, VPN and Airwatch . Download and open the Imprivata ID app on your mobile device (take a photo of the QR code below for quick access). SSO Login . Intranet | Lancaster County, PA - Official Website Government Services Explore How Do I? Please enter your user name and password to access your information. Login by: Session Information All sessions are 1-hour occurring on Tuesday or Thursday You will log into the DHS LMS or IOTIS LMS the day of the training to access the link to join Microsoft Training The following professional development instructor-led courses are scheduled in the LMS. Hershey Fires Unvaccinated Employees | 1 Feb 2022 | The Hershey Co. has begun firing office workers who have declined to be vaccinated against COVID-19. Available Anytime, Anywhere For UC Health employees who are on the road or working from home, the following is a list of resources available on the Internet. Thank you for using BIG-IP. The links below are to help Aspirus employees access useful resources. Some employers that don&#x27;t have to—but want to—pay for such testing . Once we have the categories and content finalized, we will develop a dashboard layout with buttons instead of a list of . The Active Directory (AD) username &amp; password is the . MultiCare employees and volunteers support MultiCare&#x27;s mission every day. Phone Directory. Sign in using your account credentials. Clear Login. User ID Password Remember Me: Change Password. Web Mail. In the next few months, content will continue to be moved from the Intranet@Work to the new Intranet: If you own information on the Intranet@Work that needs to be accessed by employees across the hospital, email newsemp@unchealth.unc.edu to be scheduled for a training session. For authorized users who are not current H&amp;R Block associates, any unauthorized use, misuse, or disclosure of information contained in this website may result in ineligibility for employment or other actions that H&amp;R Block deems appropriate. Midas Event Reporting System. Many applications and resources provided by UCM (such as the Oracle E-business suite, Microsoft Office, network shared drives, and EPIC) are accessed via a portal we call the &quot;UCMC Applications&quot; or &quot;Citrix Clinical Desktop&quot; available through an app made by Citrix. Harris Health Leave Management - Cigna. Some require you to be on the Aspirus network either directly, or remotely. Employees. Employee Portal. Erlanger, KY 41018. Members with authenticated Aadhaar and Bank details seeded against their UAN can now submit their PF Withdrawal/Settlement/Transfer claims online. Employee Portal. We&#x27;re dedicated to helping the people who work here thrive. New York Life Login. As a UHS employee, it&#x27;s easy to get your free vaccination against COVID-19. For Caregivers. Feb. 1, 2022, 1:00 AM. If you are not an employee of UnityPoint Health but are interested in career opportunities, please visit our careers opportunities. Citrix Portal Login. Turn on notifications and other relevant permissions as prompted. Copyright © 2020 EyeCare Partners. Hospital Intranet To log in to your Hospital&#x27;s intranet, the Online Communications Center, please visit https://intranet.towerhealth.org. ©Sat Jan 29 02:17:20 CST 2022 United Airlines, Inc. All rights reserved. Log In The Remote Access Gateway provides a secure method of remote access to internal UVM Medical Center resources from anywhere. Enter your Windows user name, password, and a valid tokencode in the screen that appears. Visit CVC. PLEASE NOTE: Some of these applications will not work from home. See information about generous donations making a difference. Employees shall not reproduce, publish, distribute or otherwise make an electronic version available to third parties without the prior written consent of U. S. Steel. Departmental links &amp; documents. User logged out successfully. 1-866-NEWKID1 ( 1-866-639-5431) - The latest update for expectant mothers. The content that once lived on this page now officially lives on the intranet, MyJeffco. From Westchester to the East End of Long Island, our hundreds of ambulatory facilities have our communities covered with the care they need—right where they need it. Current Employees: If you are a current employee with VCU Health System. Password: Login . Employee Express puts federal employees in control of their payroll and personnel information. Check Your Email. Employees Afghanistan SIV Assistance For requests related to Special Immigrant Visas (SIV) for Afghans who were employed by Amentum legacy companies, please email siv@amentum.com. (active tab) Request new password. HR Connect Web Portal Employee Portal Employee Portal Login Username Password Forgot password? The Charlotte-Mecklenburg Schools website (www.cms.k12.nc.us) is in compliance with Section 504 of the Rehabilitation Act and Title II of the Americans with Disabilities Act.Any website accessibility concerns may be brought via the following, Email the Web Accessibility Team at WebAccessibility or Call: 980.343.0115.In compliance with Federal Law, Charlotte-Mecklenburg Schools administers all . Join Today. Data and programs in this system are confidential and proprietary to the system owner and may not be accessed without authorization. Google Chrome can be found on Windows 10 by clicking the Windows menu in the bottom left of the screen and typing Chrome. Included are links to read your email remotely, view and manage your pay […] For St. Elizabeth Healthcare associates wanting to access the intranet please follow the instructions below. Warning, this computer system is private and may be accessed only by authorized users. EBSCO Database. Halogen. Employee Number. Retiree Resources. For account issues, please contact the Service Desk at 1-631-465-4200. Please log in to enter. Unauthorized users or users who exceed their . The starting point for employee information, including the most most-asked employee questions and important Human Resources topics. ; Language Services Protocol - National Code of Ethics for Interpreters in Health Care [PDF], National Standards for Culturally and . ";s:7:"keyword";s:23:"employee intranet login";s:5:"links";s:1929:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=things-remembered-birthday-gifts">Things Remembered Birthday Gifts</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=ghanshyam-vaidya-general-practice-book-pdf">Ghanshyam Vaidya General Practice Book Pdf</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=louisiana-state-medical-board">Louisiana State Medical Board</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=restaurant-near-pinto-art-museum">Restaurant Near Pinto Art Museum</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=strategies-to-get-to-know-your-students">Strategies To Get To Know Your Students</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=minnesota-vikings-defense-stats">Minnesota Vikings Defense Stats</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=best-vegan-nacho-cheese-sauce">Best Vegan Nacho Cheese Sauce</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=how-many-tablespoons-is-200g-of-caster-sugar">How Many Tablespoons Is 200g Of Caster Sugar</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=mass-rmv-dealer-services-phone-number">Mass Rmv Dealer Services Phone Number</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=quiet-ears-for-dogs-to-stop-barking">Quiet Ears For Dogs To Stop Barking</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=boba-fett-guide-battlefront-2">Boba Fett Guide Battlefront 2</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=chewy-green-lipped-mussel">Chewy Green Lipped Mussel</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=thursday-boots-zipper">Thursday Boots Zipper</a>,
+";s:7:"expired";i:-1;}

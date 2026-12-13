@@ -7,8 +7,8 @@
 		<div class="container">
 			<div class="row justify-content-lg-end align-items-center banner-content">
 				<div class="col-lg-5">
-					<h1 class="text-white">Comité National</h1>
-					<p> Bureau du Conseil d'Administration </p>
+					<h1 class="text-white">Bureau de la Conférence Nationale</h1>
+					<!--p> Bureau de la Conférence Nationale  </p-->
 				</div>
 			</div>
 		</div>
@@ -17,9 +17,17 @@
 
 	<section class="blog_area single-post-area section-gap">
 	    <div class="container">
-			<h3 class="text-heading">Comité National</h3>
+			<h3 class="text-heading">Bureau de la Conférence Nationale</h3>
 	      	<div class="row">
-	      		<p>
+			<p>
+				Le Bureau de la Conférence Nationale est l’organe chargé de l’organisation et du bon fonctionnement des instances statutaires du Scoutisme Béninois. Il assure notamment la préparation et la conduite des Conférences Nationales et des sessions du Conseil National, en collaboration avec le Commissariat Général. 
+<br>
+
+
+Composé de six membres ainsi que du/de la Commissaire Général(e) ou de son représentant, le Bureau veille au respect des textes, au suivi des décisions des instances nationales et à la régularité des processus électoraux du Scoutisme Béninois.
+L'actuel Bureau de la Conférence Nationale du Scoutisme Béninois est dirigé par le Président Expédit BOSSA.
+			</p>
+	      		<!--p>
 	      			
 					Le Comité National est l’organe de supervision et de suivi des actions du Commissariat Général, il est le bureau du conseil d’administration du Scoutisme Béninois. 
 	      			<br>
@@ -28,7 +36,7 @@
 	      			<br>
 					L'actuel Comité National du Scoutisme Béninois est dirigé par le Président Expédit BOSSA.
 	      			
-	      		</p>
+	      		</p-->
 		      	<p>
 		      		<div class="col-lg-6 posts-list">
 						<div class="blog-author">
@@ -72,7 +80,7 @@
 							<img style="border-radius: 0px" src="<?php echo img_url('teams/4.jpg') ?>" alt="">
 							<div class="media-body">
 				                <h4>Joy KPADONOU</h4>
-				                <p>Conseillère aux Finances  </p>
+				                <p>Membre  </p>
 				              </div>
 				            </div>
 			            </div>
@@ -85,7 +93,7 @@
 
 				              <div class="media-body">
 				                <h4>Dieudonné AGBEDJALOU</h4>
-				                <p>Conseiller aux Ressources Adultes</p>
+				                <p>Membre</p>
 				              </div>
 				            </div>
 			            </div>
@@ -97,7 +105,7 @@
 				              <img style="border-radius: 0px" src="<?php echo img_url('organisation/comite/FREDOX PHOTO RESPONSABLES SCOUTS.jpg') ?>" alt="">
 				              <div class="media-body">
 				                <h4>Frédoxe ADANDEDJAN</h4>
-				                <p>Conseiller au Programme des Jeunes </p>
+				                <p>Membre </p>
 				              </div>
 				            </div>
 			            </div>
@@ -109,7 +117,7 @@
 							<img style="border-radius: 0px" src="<?php echo img_url('organisation/comite/EPIPHANE AGBOGOURIN PHOTO RESPONSABLES SCOUTS.jpg') ?>" alt="">
 				              <div class="media-body">
 				                <h4>Epiphane ABOGOURIN</h4>
-				                <p>Conseiller à la Communication </p>
+				                <p>Membre </p>
 				              </div>
 				            </div>
 			            </div>

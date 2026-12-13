@@ -45,6 +45,10 @@ class Web extends CI_Controller {
 		}	
 	}
 
+	# sudo usermod -aG www-data scoutismebeninois
+	# sudo chgrp -R www-data /home/scoutismebeninois/www
+	# sudo chmod -R 775 /home/scoutismebeninois/www
+
 	public function deconnect()
 	{
 		session_destroy();
@@ -64,10 +68,13 @@ class Web extends CI_Controller {
 					$basename = getcwd().'/assets/img/news/';
 				    $name = date("siHdmYmdHis").".jpg";
 				    $source = $basename.$name;
+				    print_r($_FILES['coover-input']);
 				    if(move_uploaded_file($_FILES['coover-input']["tmp_name"], $source)){
+				    	// echo "<img src='".$_FILES['coover-input']["tmp_name"]."'>";
 					    $destination = $basename."thumb-".$name;
 					    $quality = 50;
 					    $this->compressImg($source, $destination, $quality);
+					    sleep(1);
 					    $basename = getcwd().'/assets/piecejointe/';
 					    $fichiers =[];
 					    for ($i=1; $i < 11; $i++) {

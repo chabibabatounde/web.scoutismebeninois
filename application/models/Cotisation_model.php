@@ -16,7 +16,7 @@ class Cotisation_model extends CI_Model
 			substr($post['categorie'], 2, strlen($post['categorie'])-1),
 			$post['annee'],
 			$post['montant'],
-			$post['montant']+($post['montant'] * 0.04) ,
+			$post['montant']+($post['montant'] * 0.035) ,
 			$transactionId,//TransactionId,
 			0
 		));

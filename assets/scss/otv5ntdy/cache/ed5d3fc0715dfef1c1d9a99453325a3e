@@ -1,0 +1,366 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:23287:"Here is the list of the top 10 most interesting facts about Greek Goddess Hebe. 9. In Roman mythology, Venus was the goddess of love, sex, beauty, and fertility.She was the Roman counterpart to the Greek Aphrodite. From the froth emerged Aphrodite. Hathor was the goddess of movement, music, love, emotion, and wine. 10 Aphrodite Facts: Swan Drawn Chariots and Renaissance Art Aphrodite was born from the blood of the primordial god Uranus that fell into the ocean when he died. Hebe - the goddess of youth and prime of life1. Aphrodite: Facts &amp; Symbols. Aphrodite was born from sea foam.Aphrodite was the goddess of love. Aphrodite has been shown in hundreds of works of art from ancient times to the present day. 2. 10 Fact About Aphrodite The Most Beautiful Greek Goddess Of Love And Beauty No 1. Aphrodite&#x27;s duty was simply to be beautiful. A drop of Uranus&#x27;s blood fell into the Ocean and caused it to foam. 04 She is also known as the Lady of Cythera, the Lady of . In the early 80s, a fantasy movie was released that took us to another land in another era and gave us action, adventure and mythical beasts that astonished us with amazing special effects. Pan&#x27;s mother was named Dryope, and she was terrified of her son&#x27;s strange appearance. As Hestia was the virgin goddess, she is frequently considered the opposite of Aphrodite, the Ancient Greek goddess of love. Cleopatra was not Egyptian. The etymology of Aphrodite&#x27;s name stems from the word &quot;Foam&quot;. Aphrodite was the Greek goddess of love and beauty, and one of the 12 gods of Mount Olympus. From the Tudors to rocks to fish, we have all the best facts right here! V It was fought between Greece and Troy. Her beauty struck all who saw her and she made an impact on the world of mortals just as much as she did with the other Gods around her. Ares is the god of war and one of the Twelve Olympians. April is named after the Greek goddess of love, Aphrodite. When Aphrodite&#x27;s husband Hephaestus got to know about this, he took his revenge by ensnaring Ares and Aphrodite in a net when they were lying in a bed, making love. The symbols of Aphrodite are the dove, rose, myrtle tree, and swan. Aphrodite Facts. To complete one full trip around Saturn, it only takes Dione around 2.7 days. There were many lovers that she had even though Aphrodite was the wife of Hephaestus. Apollo has a twin sister named Artemis. Aphrodite Greek goddess of love, beauty, and fruitfulness, identified by the Romans as Venus.She was the daughter of Zeus and Dione. She was the daughter of Demeter, the goddess of harvest and agriculture, who presided over grains and the fertility of the earth. 03 Aphrodite was born off the coast of Cythera from the genitals of Uranus. Here the siren is shown with wings. What are some interesting facts about Aphrodite? 10 Facts about Aphrodite Wednesday, March 11th 2015. Embed from Getty Images Add a comment. The first is simple: She was the child of Zeus and Dione. Poseidon was also the god of earthquakes, storms and horses. Quick Facts Essential Facts Interesting Facts 01 Aphrodite is one of the goddesses that reside in Mount Olympus. She had three sons and three daughters. 1 14 Fun Facts About the Greek God Hades. The temple of Apollo. To complete one full trip around Saturn, it only takes Dione around 2.7 days. He&#x27;s one of the most important figures in . She is also associated with desire, passion and sexuality. 1. 10 Interesting Facts About Greek Goddess Persephone Persephone was the daughter of Zeus and Demeter Persephone was one of the several daughters that Zeus had outside his legal marriage with Hera. The sacred site of Greek Goddess Artemis is one of the most revered sanctuaries in Attica. 3. Below, you will find a few interesting facts about the Goddess of love that we didn&#x27;t quite know before. 1.3 He got his kingdom after the Titanomachy. Ares had an affair with Aphrodite, the Goddess of Love. 10 Facts about Aphrodite. Ancient Corinth was captured by the Romans in 146 BC. Hebe was one of the Twelve Olympians of Zeus. The Greek Mythology states that Athena invented the flute, but when she tried to play it, her face was contorted, and her beauty was flawed. Artemis&#x27; sanctuary was called the Brauroneion. 10 Titanic Facts You Probably Didn&#x27;t Know About Clash Of The Titans! Aphrodite had been the one to sculpt all the Amazon women out of clay and breathed life into them. Find out more about this Greek goddess with our Aphrodite facts. 02 She is known as the goddess of love, sexuality, pleasure, beauty, and passion. Here are 10 things you&#x27;ll love about Cyprus. So, tired of hearing about all the problems in Northern Ireland, she decided to fix it . After Christianity started to gain a foothold in the Greco-Roman world, Aphrodite was relegated to unsavory practices and prostitution. Apollo had legendary parentage. 2. How strong is Zeus? It was believed that Aphrodite&#x27;s tears and her love Adonis&#x27; blood watered the ground where red roses were grown. From the Tudors to rocks to fish, we have all the best facts right here! Updated on June 26, 2019. | Mythology Facts about Aphrodite talk about the Greek goddess of love and beauty. Dione has an estimated radius of 348.8 miles (561.4km). Average, 10 Qns, Kankurette, Feb 23 21. The symbol of Poseidon is the large three-pronged spear he carries, called a Trident. The sanctuary at Brauron is located on the eastern coast of Attica near the water. Full of indignation, Helios sought the God of fire and told him everything. APN 12-4.-19-003-001-001.034. This quiz, written for the 2021 Heal the World badgelet, is about ten of them. Aphrodite was the goddess of love. Dione Moon Facts. 1.1 He is the oldest brother. Aphrodite is also referred to as the Lady of Cyprus. View sales history, tax history, home value estimates, and overhead views. Greek myths are often filled with death and tragedy, but there are some more positive stories too, be they about heroes or gifts from gods. Her lovers included Phaon, Nerites, Adonis, Hermes, Dionysus, Butes, Phaon, . 6. 4. It&#x27;s Always Darkest Before the Dawn 10 questions. One of the Facts About Greek Mythology is their Historical Adultery. In Roman mythology, she was known as Venus. The son of Leto and Zeus, Apollo was born on the island known as Delos. She was the goddess of love, beauty, desire, passion, fertility, and sexuality. She is the goddess of hunting and animals (and therefore is often depicted with a bow and arrow). 7. 10 interesting facts about Hathor: Hathor had other names such as the mistress of life, the mistress of heaven, mistress of the offering, and lady of stars. Neither of Homer&#x27;s works, The Iliad, and The Odyssey, mention Hestia, but poets such as Ovid do refer to her, and she is mentioned in Homeric Hymn 24 and 29. 1.2 His youngest brother saved him. In some stories, the god of war, Ares, was created by Hera using a magical herb instead of Zeus. What are 10 interesting facts about venus. Ren Lacoste was one of the greatest tennis players out there. Aphrodite is the Goddess of Love and Beauty and according to Hesiod&#x27;s Theogony, she was born from the foam in the waters of Paphos, on the island of Cyprus.  Aphrodite, the Greek Goddess of Love, was one of the most beautiful and powerful of Greek Gods. By Matt M. November 3, 2019. More From Top 10 Facts. 03 Aphrodite was born off the coast of Cythera from the genitals of Uranus. Aphrodite had many male partners including Phaeton, Phaon, Butes, Anchises, Nerites, Ares, Dionysus, Hermes, Poseidon, and Adonis. . Hebe was the goddess of youth and the prime of life. Aphrodite easily seduced those around her because she was gorgeous, and both men and women worshipped her. Aphrodite was one of the 12 gods of Olympus. Do let us know if you are enjoying these interesting facts about Athena by commenting below after reading  It included a small temple, a stoa, a statue of Artemis, a spring, a stone bridge, and cave shrines. Aphrodite&#x27;s duty was simply to be beautiful. 8. Eros. 1. Who would want to go back in time to meet? Ken and Nyetta/Flickr/CC by 2.0. One of the Facts About Greek Mythology is their Historical Adultery. Get ready to be wowed like never before with some fascinating and informative facts about the planet called Venus. Aphrodite (Ancient Greek: , Aphrodt) is the Ancient Greek goddess of love and beauty.Aphrodite is one of the Twelve Olympians.The most beautiful and refined of the goddesses, Aphrodite was married to Hephaestus, god of fire and metalworking.Aphrodite had numerous affairs with other beings, the most notable of these being Ares, the god of war. Aphrodite. Facts about Roman Gods and Goddesses 7: the divisions of gods. 16 . Here are some facts about the Ancient Greek Goddess Aphrodite: Aphrodite was born when Uranus was defeated by Zeus and the New Gods. The sacred site of Greek Goddess Artemis is one of the most revered sanctuaries in Attica. Updated on June 26, 2019. Interesting Facts 01 Aphrodite is one of the goddesses that reside in Mount Olympus. Ares had an affair with Aphrodite, the Goddess of Love. Hephaestus was the only ugly god among perfectly beautiful immortals. Aphrodite, ancient Greek goddess of sexual love and beauty, identified with Venus by the Romans. Aphrodite was married to Hephaestus No 2. Dione Moon Facts. Fact 10: The goddess of luck, Tyche , or Fortuna , was also said to be the daughter of Hermes and Aphrodite. Hathor was highly connected to turquoise gems, gold, and copper, and that&#x27;s why she was called Mistress of Turquoise. Venus is the second closest planet. The word &quot;Erotic&quot; comes from the name of Aphrodite&#x27;s offspring, Eros, the goddess of love. In the First Homeric Hymn to Aphrodite, she seduces the mortal shepherd Anchises. Here are seven of the most beautiful facts you may not know about Aphrodite. She was the goddess of love, beauty, desire, passion, fertility, and sexuality. Rhea was the mother of the gods. He was also called Atlantiades due to his mother who was one of the seven daughters of Atlas, a . 1. 10 Their Original Story Had Aphrodite As Their Creator. There were a number of Sabine gods adopted in the Roman religious belief. 1. Geographically it is located in Asia. The sanctuary at Brauron is located on the eastern coast of Attica near the water. The planet Venus is named after her. Hephaestus was known as the God of Fire. 9. Hebe was one of the Twelve Olympians of Zeus. Athena invented the flute! It included a small temple, a stoa, a statue of Artemis, a spring, a stone bridge, and cave shrines. When Cronus and Rhea mated, Rhea bore six children. However, Roman Venus had many abilities beyond the Greek Aphrodite; she was a goddess of victory, fertility, and even prostitution. 21 In the vegetable kingdom the myrtle, rose, apple, poppy, and others, were sacred to her. Moreover when we look. 1. Hebe - the goddess of youth and prime of life1. Hebe was the goddess of youth and the prime of life. He wants to know. ft. property located at 1079 Castle Rock Ave, Lebanon, MO 65536. This makes Dione about one third of the size of the Earth&#x27;s moon, and around 20% of the largest moon in our solar system, Ganymede. After that, they burned the city, and for more than a century, the area remained largely uninhabited. 10 R-Rated Facts Schools Don&#x27;t Teach About Classic Mythology. Facts about Roman Gods and Goddesses 6: Sabine gods. Though she was infamous during her time, she has become famous in the latter days of the Greek civilization. The Greek word aphros means &quot;foam,&quot; and Hesiod relates in his Theogony that Aphrodite was born from the white foam produced by the severed genitals of Uranus (Heaven), after his son Cronus threw them into the sea. In the Roman calendar, the fourth month April is spelled Aprilis, meaning &quot;to open.&quot; Festivals which were planned for April included Parrilla, a day celebrating the founding of Rome . 10 Facts about Cyprus Cyprus is the Mediterranean third largest island with an area of 9,251 sq.km. It now symbolises love until death. Aphrodite developed a relationship with the Greek god of war Ares No 3. While Cleopatra was born in Egypt, she traced her family origins to Macedonian Greece and Ptolemy I . Here are some interesting facts about Apollo, the intriguing Greek god. Poseidon is a figure of ancient Greek mythology- he was the Greek God of the sea. She was said to have been born from the foam in Paphos as the daughter of Uranus, in the waters of Cyprus, however many believe that she was the daughter of Dione and Zeus. by Will | Epic. Hephaestus was born deformed and was cast . The group included Poseidon, Hades, Demeter, Hestia, Hera, and Zeus, who later became the Twelve Olympians. She was one of the 12 chief gods believed to live on Mount Olympus. Facts about Aphrodite talk about the Greek goddess of love and beauty. This mirror was made in the 5th century BCE. 10 Facts You Didn&#x27;t Know About Lacoste. Ren Lacoste Was A World Leading Tennis Player. Her husband was Hephaestus (in Roman mythology, Vulcan).Among her many lovers were Ares, Adonis (whose death left her broken-hearted) and Anchises, the father of Aeneas.Statues of her include the Venus de Milo and Aphrodite of Cnidus (). 10. In ancient Greek mythology Aphrodite was the goddess of love and beauty. She supposedly arose from the foam when the Titan Cronus slew his father Uranus and threw his genitals into the sea. It is named after the Greeks otherwise called Aphrodite the Roman goddess of love and excellence. Aphrodite riding goose, Athenian red-figure kylix C5th B.C., British Museum APHRODITE was the Olympian goddess of love, beauty, pleasure and procreation. Ares&#x27; parents were Zeus and Hera. Top 10 Facts. Apollo had sibling issues. The Romans, under Lucius Mummius, killed the men of Corinth and sold the women and children into slavery. Interesting Aphrodite Facts: Aphrodite&#x27;s name is the origin of the word aphrodisiac. Dione orbits Saturn at a distance of 234,500 miles (377,400 km). Here is the list of the top 10 most interesting facts about Greek Goddess Hebe. Aphrodite was, in fact, widely worshipped as a goddess of the sea and of . 1. 10. Two different stories explain the birth of Aphrodite. Eros was Aphrodite&#x27;s son. Hephaestus was deeply hurt and decided on his revenge. His was a cold and normally indifferent ruler, but if crossed his rage could cause anyone to regret every crossing him. 10 Facts about Aphrodite (Greek) 10. Back in &#x27;25 - &#x27;29, Ren Lacoste won a series of Grand Slams and squashed his competition with . . There were many lovers that she had even though Aphrodite was the wife of Hephaestus. Cosplayer and model who is known for her anime inspired outfits and creative costumes. It is also the nearest planet in size to Earth. Hermoea was the name given to the riotous festivals thrown in his honor. This will make her the cousin of Zeus. 2302 sq. Check out 10 surprising facts about the fabled Queen of the Nile. Therefore, she threw the flute she made and never played it again. Aphrodite was a cool mom No 6. Aphrodite had many male partners including Phaeton, Phaon, Butes, Anchises, Nerites, Ares, Dionysus, Hermes, Poseidon, and Adonis. Interesting facts that in Greece it was believed that twelve different gods lived on Mount Olympus. #10: She bought Northern Ireland for $500 million Oprah has always wanted to make the world a better place. Aphrodite was one of the 12 gods of Olympus. Uranus is the seventh planet from the Sun.Its name is a reference to the Greek god of the sky, Uranus, who, according to Greek mythology, was the great-grandfather of Ares (), grandfather of Zeus and father of Cronus ().It has the third-largest planetary radius and fourth-largest planetary mass in the Solar System.Uranus is similar in composition to Neptune, and both have bulk chemical . Aphrodite and Venus de Milo connection No 4. According to the second story, however, Aphrodite rose from the foam of the sea. 20 The arrow is also sometimes mentioned as one of her attributes. Hades is the god of the Underworld, where the souls of the dead lie, and the brother of Zeus and Poseidon. Early civilizations didn&#x27;t share our prudishness. Find out these interesting facts about Hermes - The Messenger of Gods in Greek Mythology: Born in Arcadia #1 He was the son of Zeus (the king of the gods) and Maia (a nymph), who gave birth to him in a cave on Mount Cyllene (also known as Mount Kyllini) in Arcadia and then fell asleep exhausted.. Aphrodite supports Trojans during the Trojan War No 5. Aphrodite was the goddess of love and fertility, Apollo was the god of the sun and music, Athena was the goddess of war, and Zeus was the kind of all gods, etc. Here are 10 facts about historical Cyprus: 1. 1. Aphrodite&#x27;s duty was simply to be beautiful. Dione orbits Saturn at a distance of 234,500 miles (377,400 km). Aphrodite was the Greek goddess of love and beauty, and one of the 12 gods of Mount Olympus. Facts about Hephaestus. 8. His son Pan was half man, half goat. From some of the most iconic images in the art world to some of the most naughty tales in mythology, Aphrodite is famous worldwide for her beauty and symbols. Her attributes included a dove, apple, scallop shell and mirror. 10. Her belt (sometimes called a &quot;magic girdle&quot;) had the power to inspire desire and cause men and gods to hopelessly fall for whoever&#x27;s wearing it. Aphrodite Facts. Aphrodite - Goddess of love and fertility Apollo - God of the sun and music Athena - Goddess of war Hermes - The messenger of the Gods Zeus - The Kind of the Gods. 10 Fascinating Facts About Hades God of The Underworld. Aphrodite had a number of lovers and affairs while she was married to Hephaestus. Today, scientific advancement has made birth control methods more effective and safe than ever. Fact 9: Hermaphroditus was an immortal son of Aphrodite and Hermes. She is also associated with desire, passion and sexuality. She was said to be the goddess of love, beauty, passion and pleasure. Aphrodite was the ancient Greek goddess of love, sex, desire, and beauty, and one of the 12 gods of Olympus, alongside Zeus, Athena, and Hermes. 1. What are interesting facts about Aphrodite? The Romans called Aphrodite by the name Venus. Once while Aphrodite was having a secret affair with the God of war Ares, the couple were seen by the sun God Helios in their act. Artemis&#x27; sanctuary was called the Brauroneion. Venus is the planet closest to Earth. In the past years Cyprus was also known as the &quot;Playground of the Gods&quot; due to the fact that Aphrodite, the Goddess of Beauty was said to be risen out of the water somewhere between Paphos and Limassol. 10 Very, Very Weird Methods of Contraception . Greek openness on sex, homosexuality, and relationships created a much different culture than our own; here are 10 weird, or weird to us, sexual things the ancient greeks did: 10 Sex Myths We All Believe. 1.4 He is not the god of death. Her Belt Held Special Powers Aphrodite was such a force, even her accessories held otherworldly abilities. Here are 10 facts about Taehyung from the interview! 3. Siren. 10. It must be difficult for history teachers; it can&#x27;t be easy teaching classic mythology to middle schoolers and trying to find artful ways to skip ahead every time Zeus looks at a particularly attractive animal. They were Minerva, Fides, Feronia, Vulcan and so on. 1.5 He is not (always) one of the 12 Olympians. She was depicted as a beautiful woman often accompanied by the winged godling Eros (Love). 02 She is known as the goddess of love, sexuality, pleasure, beauty, and passion. Check Also: 10 Facts about Roman Armour. Hestia was the eldest among her siblings by birth, whereas Zeus was the youngest. When Aphrodite&#x27;s husband Hephaestus got to know about this, he took his revenge by ensnaring Ares and Aphrodite in a net when they were lying in a bed, making love. Hermaphroditus was changed into an inter-sex person when the gods granted the wish of the nymph Salmacis that they never separate. Dione has an estimated radius of 348.8 miles (561.4km). Top 10 interesting facts about Greece. Top 10 Facts. Cyprus is in the north-eastern part of the Mediterranean, 380 km from Egypt, 105km from Syria and75km from Turkey. 2. Hermaphroditus (also known as Aphroditus) was an androgynous deity and the offspring of Hermes and Aphrodite. Cypriot legend claims Aphrodite, the Greek goddess of love, was born and rose from the foam (&quot;afros,&quot; in Greek . The first story featuring Wonder Woman in All Star Comics #8 established that the Amazons were from a place known as Paradise Island. What are two facts why Aphrodite is famous? Aphrodite is a Greek goddess and a goddess of love. It&#x27;s the original island of love. She was also called Acidalia, Cytherea, and Cerigo. She designs and models her own clothing and showcases her different outfits and characters with her over 110,000 Instagram followers. This makes Dione about one third of the size of the Earth&#x27;s moon, and around 20% of the largest moon in our solar system, Ganymede. She was said to have been born from the foam in Paphos as the daughter of Uranus, in the waters of Cyprus, however many believe that she was the daughter of Dione and Zeus. Aphrodite possessed a magic girdle which had the power of inspiring love and desire for those who wore it; hence it was borrowed by Hera when she wished to stimulate the love of Zeus. Let&#x27;s take a look at 10 interesting facts you (Probably) didn&#x27;t know about Lacoste. Aphrodite is associated with the Roman goddess Venus because they shared many of the same characteristics. The sister planet of Earth. 10. The site is now called &quot;Petra tou Romiou&quot; and it rumoured that if you swim 3 times around . Aphrodite and her son Eros teamed up to cause Zeus to fall in love with a human named Europa. April Is Named for Aphrodite. Aphrodite was also the surrogate mother and lover of the mortal shepherd Adonis, who was killed by a wild boar. Though she was infamous during her time, she has become famous in the latter days of the Greek civilization. Aphrodite was frequently unfaithful to him and had many lovers; in the Odyssey, she is caught in the act of adultery with Ares, the god of war. Ola Aphrodite, best known for being a Instagram Star, was born in Indonesia on Wednesday, August 2, 1995. 4. Her Roman name Venus is the origin of the word venereal. In some accounts, he was said to be the son of Zeus and Hera; in others, he was the son of Hera alone, conceived in order to get back at Zeus for bringing forth Athena. Is Aphrodite&#x27;s beauty in line with the legends? Anum Khawar August 24, 2020 0. . Given the chance, V would like to meet the Greek gods, including Zeus, Poseidon, and Aphrodite, to see what they really were like. 22 . Gods were divided in three major types. More Facts about Ares. A siren was a mythical creature who sang songs to lure sailors to the deaths in the sea. . Here are some interesting facts about Aphrodite&#x27;s story: Today some historians believe that there really was a Trojan war. ";s:7:"keyword";s:24:"10 facts about aphrodite";s:5:"links";s:1748:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=cardiac-enzymes-test-list">Cardiac Enzymes Test List</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=mckendree-baseball-roster">Mckendree Baseball Roster</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=dollar-general-farmhouse-lamps">Dollar General Farmhouse Lamps</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=combate-global-schedule-2021">Combate Global Schedule 2021</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=hampton-inn-providence%2C-ri-phone-number">Hampton Inn Providence, Ri Phone Number</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=rachael-ray-13-piece-cookware-set---red">Rachael Ray 13-piece Cookware Set - Red</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=year-2-geography-twinkl">Year 2 Geography Twinkl</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=domino%27s-24-hours-customer-service">Domino's 24 Hours Customer Service</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=lackawanna-trail-school-board-meeting">Lackawanna Trail School Board Meeting</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=the-role-of-nurses-in-public-health">The Role Of Nurses In Public Health</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=nursing-social-policy-statement-pdf">Nursing Social Policy Statement Pdf</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=blackman-plumbing-supply">Blackman Plumbing Supply</a>,
+";s:7:"expired";i:-1;}

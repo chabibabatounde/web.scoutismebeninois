@@ -1,0 +1,366 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:12250:"8 Iowa.. Izzo said he will start Foster . &quot;We hold our program to high standards and there are expectations that our. 5/3/2021 basketball Edit. By The Associated Press October 8, 2021, 4:00 PM • 2 min read AMES, Iowa -- Iowa State announced Friday that center Xavier Foster is no longer a member of the team as police investigate a sexual assault claim. Foster, who . 1:49 Xavier Foster is no longer a member of the Iowa State men&#x27;s basketball team, school officials said Friday afternoon. Surgery on . Iowa State Media Relations. Tom Izzo hinted that lineup changes could be ahead for Michigan State basketball after a third straight loss.. Iowa State redshirt freshman Xavier Foster is no longer with the men&#x27;s basketball team and is reportedly the center of a sexual assault investigation by the Ames police department. &quot;We hold our program to high standards and there are expectations that our. The alleged incident happened in October 2020 at an Ames apartment. Iowa lost an in-state recruiting battle for Xavier Foster on Monday, when the 7-foot center from Oskaloosa chose Iowa State over the Hawkeyes. Profile Quizzes Subscribed Subscribe? Xavier Foster no longer with Iowa State men&#x27;s basketball program. IOWA CITY, Iowa - No. He is changing things up Tuesday night at No. Iowa State Cyclones Roster. OSKALOOSA — Both the Iowa and Iowa State basketball programs offered scholarships to Xavier Foster in the fall of 2016, before he had ever played a single game at the high school level. BASKETBALL. Men&#x27;s basketball roster breakdown: Backcourt. &quot;We hold our program to high . AMES — Iowa State sophomore Xavier Foster has been dismissed from the men&#x27;s basketball team first-year coach T.J. Tzelberger announced Friday . Reactions: SpokaneCY. Iowa State basketball player Xavier Foster, who was poised to be an integral part of the Iowa State men&#x27;s basketball team in the 2021 season, is no longer with the Iowa State men&#x27;s basketball team,. Find out the latest on your favorite NCAAF players on CBSSports . Thread starter ttelli; Start date Oct 9, 2021; T. ttelli. 3 Arizona after 21-point outing Arizona State Sun Devils (6-11, 2-5 Pac-12) at Arizona Wildcats (16-2, 6-1 Pac-12) Indiana visits Maryland following Russell . Rothstein, who also works for CollegeHoopsToday.com, noted that the report came via a conversation with Cyclones head coach T.J. Otzelberger. Iowa State says Xavier Foster . #5. Iowa State has dismissed Xavier Foster from the basketball program pic.twitter.com/qMruz9UZub — Chris Williams (@ChrisMWilliams) October 8, 2021 B. Dec 17, 2003 10,489 8,022 113. While it was not made clear why Foster was removed, it is worth . www.desmoinesregister.com. This is significant news for the Cyclones, who are trying to rebuild under Otzelberger. At least they made the correct choice a year after the event occurred. AMES, Iowa (AP) — Iowa State announced Friday that center Xavier Foster is no longer a member of the basketball team as police investigate a sexual assault claim. There were 16 lead changes, with the teams tying five times in the hard-fought contest. Horton scores 23 to lead Albany past . Men&#x27;s basketball kicks off on Nov. 9 with a game against Kennesaw State at Hilton Coliseum. Oct 8, 2021. Find Tickets. Xavier Foster no longer on Iowa State basketball team; Ames police say he&#x27;s &#x27;target&#x27; of sexual assault investigation. Ames — Former Oskaloosa standout Xavier Foster has been released from the Cyclone men&#x27;s basketball team the team has announced. Xavier Foster is a 7-0, 225-pound Power Forward from Oskaloosa, IA. BASKETBALL Iowa State Freshman Xavier Foster To Miss Rest Of Season. Iowa State redshirt freshman Xavier Foster is no longer with the men&#x27;s basketball team and is reportedly the center of a sexual assault investigation by the Ames police department. Oct 8, 2021. SR. Leon, IA. Foster on the mend, eyeing summer return to basketball activity. 21 University of Iowa&#x27;s women&#x27;s basketball fell to No. undecided on major. Foster was a four-star rookie and National Top 70 player coming out of Oskaloosa High School in Oskaloosa, Iowa, and was the &quot;big hit&quot; of Prohm&#x27;s 2020 . Gold Member. 23 Ohio State, 92-88, on Monday night inside Carver-Hawkeye Arena. First, he had his eye on 10 colleges to play basketball. Xavier Foster is no longer a member of the Iowa State men&#x27;s basketball team, school officials said Friday afternoon. Iowa State Cyclones head coach T.J. Otzelberger announced Friday that Foster was no longer with the program as the Ames Police Department confirmed he was the target of a sexual assault investigation. A big name in Cyclone basketball is sidelined for the rest of the season. Foster, a 7-footer from Oskaloosa, Iowa, arrived at Iowa State with much fanfare as a four-star recruit, picking Iowa State over offers from Iowa, Baylor, Providence and Virginia Tech. Carrie Meek, pioneering Black former congresswoman, dies at 95 Carrie Meek, former Florida congresswoman, dies at 95 The Register has learned that Iowa State basketball player Xavier Foster has. Coach T.J. Otzelberger said the program holds its athletes to &quot;high standards&quot; on and off the court, the Des Moines Register reported. KANSAS CITY, MISSOURI - MARCH 11: Head coach Steve Prohm of the Iowa State Cyclones directs his team against the Oklahoma State . Hunter is expected to be the starting point guard for Iowa State in the 2021-22 season. AMES, Iowa — Oskaloosa native Xavier Foster is no longer part of the Iowa State basketball team. Sports Iowa State redshirt freshman Xavier Foster is no longer with the team and is reportedly the &quot;target&quot; of a sexual assault investigation. The release included quote from first-year Cyclones head coach T.J. Otzelberger. Foster, who was a four-star Rivals.com recruit coming into Iowa State, was described as the &quot;target&quot; of a sexual assault investigation, per the Des Moines . Xavier Foster, Blake Hinson and Gabe Kalscheur have been cleared for basketball-related activities, as reported by CBSSports.com&#x27;s Jon Rothstein. Foster scored four points in his Iowa State debut. &quot;We hold our program to high standards and there are expectations that our student-athletes be accountable both on and off the court,&quot; Otzelberger said in […] Hinson and Foster are still in the. The Cyclones add the 6-foot-9, 225-pound forward to their roster and will help fill the gaps left by Javan Johnson, Blake Hinson and Xavier Foster&#x27;s departures. The 2021-22 Iowa State Cyclones men&#x27;s basketball team represents Iowa State University during the 2021-22 NCAA Division I men&#x27;s basketball season.The Cyclones are coached by TJ Otzelberger, who is in his first season as head coach, and ninth season at Iowa State.They play their home games at Hilton Coliseum in Ames, Iowa as members of the Big 12 Conference. Foster signed with the Cyclones last year after being a high school standout in Oskaloosa. Iowa State men&#x27;s basketball coach TJ Otzelberger made news on Friday afternoon as it was announced that redshirt freshman Xavier Foster has been dismissed from the program. BillSeals; Jan 11, 2021; ISU Confidential 2.0; Replies 18 Views 994. Nominated. Born May 1, 2002, in Oskaloosa, Iowa … son of Kristi and Dajuan Foster … grandfather Mark Fetter played football at Iowa … uncle AJ Blazek played football at Iowa and is currently offensive line coach at North Dakota State . Jan 24, 2006 76 16 8. Xavier Foster, 16, speaks with reporters during a press conference announcing his intent to play basketball for Iowa State University. Per Game: Team: G: GS: MPG: PPG: RPG: APG: SPG: BPG: TOPG: PFPG: FG% 3P% FT% 20-21: IaSt: 7: 0: 7.7: 4.0: 1.7: 0.1: 0.3: 0.3: 0.6: 1.6.625.750.714: Career: 7: 0: 7.7 . Senior Monika Czinano pulled down nine rebounds and shot 84.5 percent from the . VividSeats. David McCormack had 14 points and 13 . Xavier Foster removed from Iowa State basketball team Good Housekeeping Editor&#x27;s Note: The Iowa State Daily would like to make it clear that no charges have been filed in this investigation as of the time of publication. Foster played in seven games in the 2020-21 season. Per Game Table; Season School Conf G GS MP FG FGA FG% 2P 2PA 2P% 3P 3PA 3P% FT FTA FT% ORB DRB TRB AST STL BLK TOV PF PTS SOS; 2020-21: Iowa State: Big 12: 7: 0: 7.9: 1.4: 2.3.625: 1.0: 1.7 A search warrant was executed in June to collect cheek swabs from Foster. The announcement about the redshirt freshman from Oskaloosa was released Friday.&quot;We hold . Coach TJ Otzelberger said in a statement the program keeps its student-athletes to &quot;high standards&quot; on and off the field, the Des Moines Register reported.. PREMIUM CONTENT. Full Iowa State Cyclones roster for the 2021 season including position, height, weight, birthdate, years of experience, and college. Steven Verplancken Jr. #22. Oct 9, 2021 #1 Rumors of sexual assult. AMES, Iowa (AP) - The state of Iowa announced Friday that center Xavier Foster is no longer a member of the basketball team as police investigate a sexual assault complaint. Fill out the team roster for 2021-2022 season Quiz by Preston12. Start date. (Ames) -- According to a release from Iowa State, Xavier Foster is no longer with the Cyclones men&#x27;s basketball team. Foster, who . 0. Gold Member. Nearly four months removed from foot surgery and a freshman season lost due to injury, the pressure is off of Iowa State big man Xavier Foster to be the four-star top-100 prospect signed to return . Gabe Kalscheur (finger), Blake Hinson (medical) and Xavier Foster (foot) of Iowa State have all been fully licensed for all basketball-related activities, according to TJ Otzelberger. Iowa State redshirt freshman Xavier Foster is no longer with the men&#x27;s basketball team and is reportedly the center of a sexual assault investigation by the Ames police department. Iowa State forward Xavier Foster drives up court during the first half of an NCAA college basketball game against Kansas State, Tuesday, Dec. 15, 2020, in Ames, Iowa. Foster played in just seven games last season before injuring his foot. FILE - In this Jan. 14, 2020, file photo, DePaul&#x27;s Jalen Coleman-Lands holds the ball during the team&#x27;s NCAA college basketball game against Villanova in Villanova, Pa. Coleman-Lands is yet to play a game for Iowa State, and he already is looked at as a kind of sage by coach Steve Prohm and the rest of the Cyclones. Xavier Foster is no longer a part of the Iowa State basketball, head coach T.J. Otzelberger announced on Friday. 20 Iowa State on Tuesday. DaJuan Gordon led the team with 15 points, tied for his most against a Division 1 opponent this season. 23 Iowa State, 67-50, in Hilton Coliseum Saturday afternoon. Since 2017, there have been exactly 5 players named Jalen Johnson who have played Division 1 college basketball, four of which were active at the same time last season. Xavier Foster has been dismissed from the Iowa State basketball team. ISU Confidential 2.0 Jan 11, 2021. The official 2021-22 Men&#x27;s Basketball Roster for the Iowa State University Cyclones Southern Illinois @ Valparaiso Beacons Athletics-Recreation Center - Sat 1/8 Tickets as low as $8. Team Roster. Both the Iowa and Iowa State basketball programs offered scholarships to Xavier Foster in the fall of 2016, before he had ever played a single game at the high school Foster no longer a part of ISU program. Head Coach T.J. Otzelberger announced the dismissal late Friday night. Xavier Foster is no longer with the Iowa State men&#x27;s basketball team according to a press release from the school on Friday. wildcat_mac8 A solid starter. AMES, Iowa — In a tough defense matchup, the University of Missouri men&#x27;s basketball team could not find a way to top No. Silver Member. Foster, a 7-footer from Oskaloosa, Iowa, arrived at Iowa State with much fanfare as a four-star recruit, picking Iowa State over offers from Iowa, Baylor, Providence and Virginia Tech. The Iowa State Cyclones have confirmed the dismissal of redshirt freshman Xavier Foster from their men&#x27;s basketball program. ";s:7:"keyword";s:28:"iowa state basketball foster";s:5:"links";s:1678:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=cheap-flights-to-laughlin%2C-nevada">Cheap Flights To Laughlin, Nevada</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=pillbox-hat-with-veil-near-me">Pillbox Hat With Veil Near Me</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=is-lindenwood-queens-safe">Is Lindenwood Queens Safe</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=ridge-tillage-equipment">Ridge Tillage Equipment</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=directions-to-cambria-pines-lodge">Directions To Cambria Pines Lodge</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=wheelhouse-literary-group">Wheelhouse Literary Group</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=blue-line-after-botox">Blue Line After Botox</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=full-circle-recruitment">Full Circle Recruitment</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=ecological-observation">Ecological Observation</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=ghanshyam-vaidya-general-practice-book-pdf">Ghanshyam Vaidya General Practice Book Pdf</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=bicycle-rental-alexandria%2C-va">Bicycle Rental Alexandria, Va</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=g-stage-clothing-store-near-berlin">G Stage Clothing Store Near Berlin</a>,
+";s:7:"expired";i:-1;}

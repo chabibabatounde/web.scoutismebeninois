@@ -1,0 +1,367 @@
+a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
+<title>{{ keyword }}</title>
+<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
+<style rel="stylesheet" type="text/css">@charset "utf-8";
+.has-drop-cap:not(:focus):first-letter {
+	float: left;
+	font-size: 8.4em;
+	line-height: .68;
+	font-weight: 100;
+	margin: .05em .1em 0 0;
+	text-transform: uppercase;
+	font-style: normal
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
+}
+
+.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
+	outline: 0;
+	background-color: #fff;
+	color: #191e23;
+	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
+}
+
+.masthead {
+	-ms-grid-column: 1;
+	-ms-grid-row: 1;
+	grid-area: header
+}
+
+#main {
+	-ms-grid-column: 1
+}
+
+#main {
+	-ms-grid-row: 5;
+	grid-area: main
+}
+
+.footer {
+	-ms-grid-column: 1
+}
+
+.footer {
+	-ms-grid-row: 6;
+	grid-area: footer
+}
+
+.wf-wrap {
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+.wf-float-left {
+	float: left
+}
+
+.wf-wrap {
+	max-width: 100%;
+	padding: 0 44px;
+	margin: 0 auto
+}
+
+.mini-widgets {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-flex-grow: 1;
+	-moz-flex-grow: 1;
+	-ms-flex-positive: 1;
+	-ms-flex-grow: 1;
+	flex-grow: 1
+}
+
+.classic-header.left .main-nav {
+	-webkit-justify-content: flex-start;
+	-moz-justify-content: flex-start;
+	-ms-flex-pack: flex-start;
+	-ms-justify-content: flex-start;
+	justify-content: flex-start;
+	-ms-flex-pack: start
+}
+
+body,
+html {
+	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
+	word-spacing: normal;
+	color: #85868c
+}
+
+#main .wf-wrap {
+	padding: 0 70px 0 0
+}
+
+#footer .wf-wrap {
+	padding: 0 25px 0 0
+}
+
+a,
+a:hover {
+	color: #2cd3b4
+}
+
+#bottom-bar>.wf-wrap,
+#main>.wf-wrap {
+	width: 1300px
+}
+
+#main {
+	padding: 70px 0 0 0
+}
+
+#main>.wf-wrap {
+	padding: 0 70px 0 0
+}
+
+body {
+	background: #fff;
+	background-size: auto
+}
+
+#page {
+	background: #fff none repeat center top;
+	background-size: auto
+}
+
+.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
+.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
+	color: #2cd3b4;
+	color: #fff!important;
+	background: 0 0!important
+}
+
+.header-elements-button-1:not(:hover) i {
+	color: #fff
+}
+
+.main-nav>li>a {
+	margin: 20px 0 20px 0;
+	padding: 5px 30px 5px 0
+}
+
+.main-nav>li>a .menu-text {
+	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
+	text-transform: uppercase
+}
+
+.main-nav>li:not(.wpml-ls-item)>a .menu-text {
+	color: #333
+}
+
+.main-nav>li:not(.wpml-ls-item)>a {
+	color: #333
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
+	color: #2cd3b4
+}
+
+.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
+	color: #2cd3b4
+}
+
+.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.sidebar .soc-ico a:not(:hover) .soc-font-icon,
+.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.footer .soc-ico a:not(:hover) .soc-font-icon {
+	color: #85868c
+}
+
+.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
+	border-color: #2cd3b4
+}
+
+#footer.solid-bg {
+	background: #1a1c20 none repeat center top
+}
+
+#footer #bottom-bar>.wf-wrap {
+	padding: 0 25px 0 0
+}
+
+#bottom-bar.solid-bg {
+	background: rgba(255, 255, 255, .06) none repeat center top
+}
+
+.wf-container-bottom {
+	border-top: 1px solid rgba(255, 255, 255, .06)
+}
+
+.wf-container-bottom {
+	padding: 10px 0 10px 0;
+	min-height: 60px
+}
+
+#bottom-bar {
+	font-size: 13px;
+	line-height: 23px;
+	color: #fff
+}
+
+
+.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
+	max-width: calc(1300px - 30px - 30px);
+	margin: 0 auto
+}
+
+.masthead:not(.side-header):not(.mixed-header) .header-bar {
+	min-height: 170px
+}
+
+.classic-header .branding .mini-widgets {
+	padding: 0 0 0 30px
+}
+
+.classic-header .branding .mini-widgets:last-child {
+	padding: 0
+}
+
+.classic-header .navigation {
+	margin: -22px 0 0 0
+}
+
+.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #333!important
+}
+
+.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
+	color: #fff!important
+}
+
+.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
+	opacity: .7
+}
+
+@media screen and (min-width:1151px) {
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+}
+
+	#page {
+		display: -ms-grid;
+		display: grid;
+		-ms-grid-rows: auto;
+		grid-template-rows: auto;
+		-ms-grid-columns: 100%;
+		grid-template-columns: 100%;
+		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
+	}
+	.masthead {
+		grid-area: header
+	}
+	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
+		padding: 0 30px 0 30px
+	}
+	@font-face {
+		font-family: 'Roboto Condensed';
+		font-style: normal;
+		font-weight: 400;
+		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Anton;
+		font-style: normal;
+		font-weight: 400;
+		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
+	}
+	@font-face {
+		font-family: Roboto;
+		font-style: normal;
+		font-weight: 500;
+		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
+	}</style>
+</head>
+<body>
+<div class="spinner-loader" id="load">
+<div class="load-wrap"></div>
+</div>
+<div id="page">
+<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
+<header class="header-bar">
+<div class="branding">
+<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
+<div class="mini-widgets"></div></div>
+<nav class="navigation">
+<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
+</nav>
+</header>
+</div>
+<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
+<div class="main-gradient"></div>
+<div class="wf-wrap" style="padding-right:; padding-left:;">
+<div class="wf-container-main">
+{{ text }}
+<br>
+{{ links }}
+</div>
+</div>
+</div>
+<footer class="footer solid-bg" id="footer">
+<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
+<div class="wf-wrap">
+<div class="wf-container-bottom">
+<div class="wf-float-left">
+<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
+</div>
+</div>
+</div>
+</footer>
+</div>
+</body>
+</html>";s:4:"text";s:14954:"Add a splash of color to any steering wheel with EuroTone. (26) Speed Grip Steering Wheel Cover with Jeep Logo; Black. •. i am hoping the grip that i adde… 5 out of 5 stars. Drive . Your Wrangler steering wheel cover will come shipped to . Jeep Steering Wheel Cover, Jeep Decoration, Interior Decoration for Jeep, Pesonalize your Jeep . Buy LECART for Jeep JL Accessories Bling Steering Wheel Emblem Logo Cover Decal Sticker for Wrangler JL JLU Gladiator JT 2020 2021 2022 2 Bundles: Steering Accessories - Amazon.com FREE DELIVERY possible on eligible purchases We strive for excellence and are on a mission to build a friendly and valuable resource for other JK freaks! 07-20 Jeep Wrangler 4 Door American Flag Decals - Offroad Merica Banners Vinyl Stickers Custom Accessories Design Flags USA JK JL. 6y 06 TJ. I took that off recently and just wrapped the 550 around tightly and threaded the ends back under the wrap with a fid. LAIKOU 4PCs Paracord Roll Bar Grab Handles Grip Handle . i picked up a 1000&#x27; spool of imperial red paracord, got it for a deal. Fitment -- for 1955-2021 Jeep Wrangler YJ TJ JK JKU JL JLU Sports Sahara Freedom Rubicon Unlimited X Gladiator JT and UTV ATV Easy to install-- No need to cut the padding, it only takes a few minutes to strap grip handles around the roll bars.The 3 Velcro hook and loop straps wrap and fasten over universal 2&quot; - 4&quot; padded or unpadded . Parts Accessories. Jeep Xj Jeep Wranglers Land Rover Defender Pajero T6 California Bug Out Vehicle Paracord Car Steering Wheel Wrap Project - The Homestead Survival A paracord car steering wheel wrap project is a way to use foresight to incorporate emergency preparedness supply into a functional use of having a firmer Corey Goodwin Cool Stuff Jeep Mods Truck Mods Saved by Jaime Davidson. i am hoping the grip that i adde… Paracord Steering Wheel Wrap: i have an older Jeep Grand Cherokee. $49.99 FREE shipping. DIY Steering Wheel Wrap Kit from a customer, came out so cool! Color: Silver. Rugged Ridge Grab Handle Cover Kit Red 97-06 Jeep Wrangler TJ. its gotten quite a bit of use over the years. (1,115) $34.99 FREE shipping. Only 1 available and it&#x27;s in 2 people&#x27;s carts. For starters, youll need 2 main tools. Everything you need to know to get started wrapping anything in 550 paracord! 2012 Brochures; 2012 Information; 2012 Mileage; 2012 First Impressions; JK Wrangler The color match is also spot on. See more ideas about paracord, paracord projects, paracord knots. Welcome to JKfreaks.com! Steering Wheel Trim for Jeep Wrangler JK 20112018 Jeep . My research has led to nothing. Jeep Wrangler 2006, EuroTone Two-Color Steering Wheel Cover by Wheelskins®. 230. 1. Couple of things to keep in mind: Be sure to have at least 50 ft. of cord to be able to wrap the whole top portion of the wheel. The smaller spokes made it easier to wrap. Wheelskins are the finest, most luxurious steering wheel covers available anywhere. (18-22 Jeep Wrangler JL) $ 45.99. 1,028 Paracord Steering wheel wrap You guys asked, ill deliver!! Steering Wheel Covers. I tried to do this on the Jeep Wrangler I had. Add to Cart. See more ideas about jeep, jeep wrangler, jeep life. OffGridStoreUSA. Home; What&#x27;s New; History; For Sale; Links; Site Map; Support; Contact; 2012 Wrangler. Jul 29, 2015 - Explore Jon Wilson&#x27;s board &quot;Jeep&quot; on Pinterest. There is a way to do this type of wrap that makes it far easier, but since the steering wheels is curved it isn&#x27;t possible. JL Jeep Wrangler Accessory - Sport / Sahara / Rubicon Paracord Headrest Grab Handles QTY. I though about getting a new leather wrap but without making a custom one they look crappy at the 3 connection points of the wheel so I gave paracord a try. The steering wheel is now very smooth and slippery especially if I&#x27;m wearing gloves (since i live in Michigan this is pretty common). Looks and feels great! (49) 49 reviews. Elite Series Speed Grip Steering Wheel Cover with Jeep Logo; Black. (66-22 Jeep CJ5, CJ7, Wrangler YJ, TJ, JK &amp; JL) $ 27.99. Jeep Wrangler JL/JT 2018 2019 2020 Sticker Decal Steering wheel Emblem Overlay | Sahara, JLU, Unlimited, Rubicon, 2020 Gladiator . Paracord has many use. I had a 500&#x27; spool of the 550 cord, and it became a hassle trying to keep it untangled and such. Engine: 6 -cylinders. Handcrafted in California in 15 colors and a size to fit every vehicle, Wheelskins are the perfect upgrade for a standard plastic steering wheel or a worn factory leather wheel. Aug 4, 2021 - Keep your Jeep safe from hazards that may cause damage to your radiator with a Dirty Acres Grille Insert. Description: Used 2016 Jeep Wrangler Sport with Hardtop, Soft Top, AWD/4WD, Tire Pressure Warning, Audio and cruise controls on steering wheel. 3yr ⋅ MrKingBot. A forum community dedicated to Jeep Wrangler JK owners and enthusiasts. Add to. Learning how to wrap a steering wheel column with paracord. (640) $12.99. Paracord Steering wheel wrap; Vendor Directory. Find great deals on ebay for nissan frontier steering wheel cover. $40.99. Thanks This material is smooth to the touch and will feel great against your palms and fingers. 4.5 out of 5 stars. Wheelskins® EuroTone Two-Color Steering Wheel Cover. Mine: 2016 Jeep Wrangler Unlimited Sahara, &quot;The Jeep&quot; Hers: 2016 Ford F-250 Lariat, &quot;The Beast&quot; . All said it looks absolutely great and id love to know how OP tied off the ends to keep each wrap in place. INFORMATION: Name: Steering Wheel Logo Cover Cap for Jeep Wrangler Gladiator. Interior Parts Accessories. $14 FOR JEEP WRANGLER 88-96 BLACK LEATHER STEERING WHEEL COVER, YELL eBay Motors Parts Accessories . Old17Decals. its gotten quite a bit of use over the years. Mopar warranties are also VOID once sent international. So I&#x27;m looking for cover recommendations. 4 rough country suspension and 1.25 inch body lift with 33/12.50 goodyear duratracs and 1.5 . Car Truck Parts Accessories. There is a second video showing how to end the wrapEnjoy! Inner Front and Rear Water Cup Holder Trim 4 Pcs for Jeep Wrangler JK 2011-2018 Interior Decoration Cover Trim Kit Jeep Wrangler JK. This leather steering wheel cover will improve the appearance making your steering wheel look like new again. May 10, 2021 - Explore Heather Willis&#x27;s board &quot;Paracord Ideas&quot; on Pinterest. Fitment: Jeep Wrangler JL 2018 2019 2020 2022 Jeep Gladiator JT 2020 2021 . Paracord Steering Wheel Wrap: i have an older Jeep Grand Cherokee. Well here it is a year later and the steering wheel is starting to peal again - however this time my keep is out of warranty. It wasn&#x27;t easy, though - I soaked the paracord in water so it would stretch, wrapped it as tightly as possible, and when it dried it shrank and made itself unbelievably . Install one of our Jeep Wrangler steering wheel covers so your hands are relaxed during your drive. Aug 9, 2018. FOR JEEP WRANGLER 88-96 BLACK LEATHER YELL STEERING COVER WHEEL 蔵. eBay Motors. Learning how to wrap a steering wheel column with paracord. 4yr ⋅ barazzz. 2013 Jeep Wrangler Sahara If wanted will come with Seat covers, Steering wheel cover. DIY Paracord Steering Wheel Wrap Kit MadJeepParacords 5 out of 5 stars (191) $ 15.00. 2 - Custom Made TheWanderingZed 5 out of 5 . (66-22 Jeep CJ5, CJ7, Wrangler YJ, TJ, JK &amp; JL) $ 27.99. How To Wrap ANY Steering Wheel Using Paracord In this video I teach you one of the easiest ways to wrap a steering wheel with paracord. Come join the discussion about performance, modifications, classifieds, reviews, engine swaps, troubleshooting, suspension, and more! Just got a new steering wheel cover. SHARP scissors, and a butane torch. SweetSewlutions. $10.99. Took about hour and a half total time. Steering Wheel Cover, Comic Print Fabric, Comic Words Print Steering Wheel Cover, Cotton Fabric Steering Wheel Cover, Comics Car Accessories. With our selection of quality brands and expert advice, we help boost your vehicle&#x27;s performance and make a statement on or off the road. Grip Circumference: 3 5/8&quot;-3 7/8&quot;.  Paracord Steering Wrap is a great way to have paracord for survival situations. I have a 2014 JKU that the steering wheel started pealing - Jeep replaced the steering wheel last year without question. 10. I took off the old wheel cover that was cracking and such and didn&#x27;t like how thin the wheel really was. You will use about 120&#x27; to 150&#x27; NH2112 said: It&#x27;s not the best view, but here&#x27;s my YJ with its paracord-wrapped steering wheel. . Add to Favorites More colors Jeep JL Paracord Grab Handles front and rear (bolt in rear) . Material: Zinc Alloy and Crystals. Paracord steering wheel wrap tutorial. Mopar warranties their parts for 24 months/unlimited miles. Package: 1pc zinc alloy cap with crystals and 1pc additional adhesive. Its located under left side of steering wheel and flashes green. Position: Jeep Steering Wheel Emblem. Attachments. First I started with the halfway point of the cord and started wrapping it around the middle of the top section of the steering wheel; I did this to end up with the knot at the end being right at the bottom of the steering wheel. IMG_20151116_174815220_1450867817189.jpg. So i did this a while ago and thought I&#x27;d share what I did. I had my steering wheel wrapped with half hitches and at the spokes, I criss crossed the 550 around it twice with a half hitch on each side. (1) Alterum Steering Wheel Trim; Red. While most specialty inserts do nothing as far as aesthetics, this grille insert can put the FUN back in functional! FOR JEEP WRANGLER 88-96 BLACK LEATHER STEERING WHEEL COVER, YELL. Favorite. I don&#x27;t want to wear driving gloves and look like a weirdo, so I started to look at covers. DV_Jellyfish. Bonbo Steering Wheel Trim Cover ABS Interior Decoration Accessories for 2018-2021 Jeep Wrangler JL JLU for 2020 2021 Jeep Gladiator JT 3PCS (White) 3.7 out of 5 stars 14 1 offer from $15.99 Whether you&#x27;re looking to maintain, optimize, or upgrade, we offer competitive pricing on Fishbone Offroad Paracord 5-Piece Zipper Pulls (Chameleon) - FB51279-H for your Truck or Jeep at 4 Wheel Parts. The steering wheel is now very smooth and slippery especially if I&#x27;m wearing gloves (since i live in Michigan this is pretty common). Everything you need to know to get started wrapping anything in 550 paracord! Rugged Ridge Sport Grab Handle Kit Black Jeep CJ 1955-2020/ YJ/TJ/JK/JL Wrangler 1987-2021/ Gladiator 2020-2021. Our Jeep Wrangler steering wheel covers are made of the finest products, such as top-grain leather. Paracord Tutorial 550 Paracord Paracord Projects Car Storage Car Hacks Kydex Paracord Bracelets Wheel Cover Truck Accessories. Well after seeing some of the paracord 550 being used for a steering wheel wrap i decided to give it a try. Transmission: Automatic. May 10, 2021 - Explore Heather Willis&#x27;s board &quot;Paracord Ideas&quot; on Pinterest. Add to Favorites. I see a few options, like the firm circular covers that slip on, or the leather wraps that are &quot;sewn&quot; on. Youll also of coarse need Paracord. Jeep tj steering wheel cover. To protect your steering wheel from further damage, clean your steering wheel, choose a material like a cool paracord, and proceed to upgrade your worn-out wheel to a handcrafted beauty. I&#x27;ll be catching up on tons of orders over the next few days . # 1272229136. . (26) Speed Grip Steering Wheel Cover with Jeep Logo; Black. Jeep Wranglers Land Rover Defender Pajero T6 California Bug Out Vehicle Paracord Car Steering Wheel Wrap Project - The Homestead Survival A paracord car steering wheel wrap project is a way to use foresight to incorporate emergency preparedness supply into a functional use of having a firmer H Corey Goodwin Cool Stuff Paracord Bracelets Took about an hour to do. Only show this user. Then I&#x27;d spray it all with some scotch guard or some kind of waterproofing spray for fabrics/paracord material, so it didn&#x27;t absorb as much if any water. 1. level 2. Oct 12, 2012. Free shipping on orders over $25 shipped by amazon. Warranty does NOT cover altered, modified, tampered, or abused parts. Outside Diameter: 14 1/2&quot;-15 1/2&quot;. So if the rest of you guy&#x27;s ZJs are like mine the steering wheel leather is trash at this point and I hate the cheap steering wheel covers. I will probably rub it with beeswax at some point. There is a second video showing how to end the wrapEnjoy! i picked the gold and black for the bottom and all black for the top, i tried to match the bronze but couldn&#x27;t find the right one so i was thinking over time the gold will get a little darker from oil and dirt and might get kinda of close. Unwind the entire spool of lacing cord, stretch it out to remove any knots or curls, and thread the lacing needle. Elite Series Speed Grip Steering Wheel Cover with Jeep Logo; Black. See more ideas about paracord, paracord projects, paracord knots. Ziqiao Black Genuine Leather Steering Wheel Cover For Nissan Qashqai X Trail Nv200 Rogue X Trail Cuero (18-22 Jeep Wrangler JL) $ 45.99. 5 years ago. Jump to Latest Follow 1 - 14 of 14 Posts . Paracord seems like a dangerously slippery material for something like a steering wheel, the acrylic texture might work well after being worn in over time but I&#x27;d be a little nervous about slipping. $55.99. Whether you&#x27;re looking to maintain, optimize, or upgrade, we offer competitive pricing on Bartact Paracord Rear Side Grab Handles (Orange) - TAOGHRPBN for your Truck or Jeep at 4 Wheel Parts. From shop OffGridStoreUSA. Paracord wrap steering wheel cover. (1) Alterum Steering Wheel Trim; Red. steering wheel paracord wrap. Stainless Steel, paracord wrapped, with steering wheel knob insert NauticalCreationsCo 5 out of 5 stars (38 . - 2020-2022 Jeep Gladiator. Plus it gives you a firmer grip upon the steering wheel. Dec 24, 2015. And you can expect the same. We are a new forum dedicated to the 2007-2012 Jeep Wrangler JK driven by passion and enthusiasm. With our selection of quality brands and expert advice, we help boost your vehicle&#x27;s performance and make a statement on or off the road. Sep 21, 2012. I hate the way the stock wheel feels on my 2011 JKU. I did each section separately. Add to Cart. 4.5 out of 5 stars. $10 for a100&#x27; section and had some left over to make matching keychains. LONESTAR MK&#x27;S/STREET JEEPS Viper alarm,Kenwood in dash dvd,Pioneer 800 watt amp,Pioneer 12&quot; subwoofer,3m tinted windows,euro shorty antenna,18x8.0&quot;Kmc Rockstar rims,H&amp;r springs,Hankook optimo h727 tires 225/55,Mopar cargo mat,compass shift knob,(jeep) steering wheel cover,vht tail lights &amp; turn signals,avs vent visors,k&amp;n air filter,60 series flowmaster,3.5&quot; flo_pro tip,black pipes,3&quot;nerf bars . Rugged Ridge Paracord Roll Bar Grab Handles Black Pair. 2018-2022 Jeep Wrangler JL. . Original Poster. ";s:7:"keyword";s:42:"jeep wrangler paracord steering wheel wrap";s:5:"links";s:1865:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=hamdard-university-pharm-d-admission-2021">Hamdard University Pharm-d Admission 2021</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=canyon-creek-calendar">Canyon Creek Calendar</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=thunder-valley-partner-hotels">Thunder Valley Partner Hotels</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=presidio-analyzer-github">Presidio Analyzer Github</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=knights-of-ren-force-awakens">Knights Of Ren Force Awakens</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=2010-knicks-starting-lineup">2010 Knicks Starting Lineup</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=keller-supply-missoula">Keller Supply Missoula</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=urgent-care-north-bergen-bergenline">Urgent Care North Bergen Bergenline</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=suffero-latin-conjugation">Suffero Latin Conjugation</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=star-wars-characters-midichlorian-count">Star Wars Characters Midichlorian Count</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=hyatt-customer-service-phone-number">Hyatt Customer Service Phone Number</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=galactic-marines-battlefront-2">Galactic Marines Battlefront 2</a>,
+<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=michigan-association-of-planning-jobs">Michigan Association Of Planning Jobs</a>,
+";s:7:"expired";i:-1;}

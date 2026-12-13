@@ -7,10 +7,10 @@
 		<div class="overlay overlay-bg"></div>
 		<div class="container">
 			<div class="row justify-content-lg-end align-items-center banner-content">
-				<div class="col-lg-5">
+				<!--div class="col-lg-5">
 					<h1 class="text-white">SCOUT Info</h1>
 					<p>Numéro <?php echo $magazine['numero']?> du <?php echo $magazine['datePublication']?></p>
-				</div>
+				</div-->
 			</div>
 		</div>
 	</section>
