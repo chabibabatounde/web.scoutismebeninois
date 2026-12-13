@@ -80,13 +80,13 @@ $query_builder = TRUE;
 $db['default'] = array(
 	'dsn'	=> '',
 	'hostname' => 'localhost',
+	/*
 	'username' => 'scoutismebeninois',
 	'password' => 'aobpl?vhsdc1jrtz',
-	/*
+	*/
 	'username' => 'root',
 	'password' => '',
-	*/
-	'database' => 'scoutismebeninois_db',
+	'database' => 'SB',
 	'dbdriver' => 'mysqli',
 	'dbprefix' => '',
 	'pconnect' => FALSE,
