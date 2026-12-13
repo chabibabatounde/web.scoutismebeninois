@@ -52,3 +52,14 @@ defined('BASEPATH') OR exit('No direct script access allowed');
 $route['default_controller'] = 'welcome';
 $route['404_override'] = '';
 $route['translate_uri_dashes'] = FALSE;
+
+// Recensement des unités
+$route['recensement'] = 'Recensement/index';
+$route['recensement/districts/(:num)'] = 'Recensement/districts/$1';
+$route['recensement/arrondissements/(:num)'] = 'Recensement/arrondissements/$1';
+$route['recensement/enregistrer'] = 'Recensement/enregistrer';
+$route['recensement/merci'] = 'Recensement/merci';
+$route['recensement/liste'] = 'Recensement/liste';
+$route['recensement/liste/(:num)'] = 'Recensement/liste/$1';
+$route['recensement/export'] = 'Recensement/export';
+$route['recensement/export/(:num)'] = 'Recensement/export/$1';

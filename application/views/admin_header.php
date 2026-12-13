@@ -15,6 +15,9 @@
 		<a href="<?php echo lien('Web','newsletter')?>">Newsletter</a>
 	</h3>
 	<h3>
+		<a href="<?php echo lien('Recensement','liste')?>">Recensement</a>
+	</h3>
+	<h3>
 		<a href="<?php echo lien('Web','deconnect')?>">Déconnexion</a>
 	</h3>
 </center>
