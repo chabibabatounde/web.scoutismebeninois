@@ -1,359 +1,0 @@
-a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
-<title>{{ keyword }}</title>
-<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
-<style rel="stylesheet" type="text/css">@charset "utf-8";
-.has-drop-cap:not(:focus):first-letter {
-	float: left;
-	font-size: 8.4em;
-	line-height: .68;
-	font-weight: 100;
-	margin: .05em .1em 0 0;
-	text-transform: uppercase;
-	font-style: normal
-}
-
-.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
-	background-color: #fff;
-	color: #191e23;
-	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
-}
-
-.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
-	outline: 0;
-	background-color: #fff;
-	color: #191e23;
-	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
-}
-
-.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
-	background-color: #fff;
-	color: #191e23;
-	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
-}
-
-.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
-	outline: 0;
-	background-color: #fff;
-	color: #191e23;
-	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
-}
-
-.masthead {
-	-ms-grid-column: 1;
-	-ms-grid-row: 1;
-	grid-area: header
-}
-
-#main {
-	-ms-grid-column: 1
-}
-
-#main {
-	-ms-grid-row: 5;
-	grid-area: main
-}
-
-.footer {
-	-ms-grid-column: 1
-}
-
-.footer {
-	-ms-grid-row: 6;
-	grid-area: footer
-}
-
-.wf-wrap {
-	-webkit-box-sizing: border-box;
-	box-sizing: border-box
-}
-
-.wf-float-left {
-	float: left
-}
-
-.wf-wrap {
-	max-width: 100%;
-	padding: 0 44px;
-	margin: 0 auto
-}
-
-.mini-widgets {
-	-webkit-flex-grow: 1;
-	-moz-flex-grow: 1;
-	-ms-flex-positive: 1;
-	-ms-flex-grow: 1;
-	flex-grow: 1
-}
-
-.classic-header.left .main-nav {
-	-webkit-flex-grow: 1;
-	-moz-flex-grow: 1;
-	-ms-flex-positive: 1;
-	-ms-flex-grow: 1;
-	flex-grow: 1
-}
-
-.classic-header.left .main-nav {
-	-webkit-justify-content: flex-start;
-	-moz-justify-content: flex-start;
-	-ms-flex-pack: flex-start;
-	-ms-justify-content: flex-start;
-	justify-content: flex-start;
-	-ms-flex-pack: start
-}
-
-body,
-html {
-	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
-	word-spacing: normal;
-	color: #85868c
-}
-
-#main .wf-wrap {
-	padding: 0 70px 0 0
-}
-
-#footer .wf-wrap {
-	padding: 0 25px 0 0
-}
-
-a,
-a:hover {
-	color: #2cd3b4
-}
-
-#bottom-bar>.wf-wrap,
-#main>.wf-wrap {
-	width: 1300px
-}
-
-#main {
-	padding: 70px 0 0 0
-}
-
-#main>.wf-wrap {
-	padding: 0 70px 0 0
-}
-
-body {
-	background: #fff;
-	background-size: auto
-}
-
-#page {
-	background: #fff none repeat center top;
-	background-size: auto
-}
-
-.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
-.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
-.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
-	color: #2cd3b4;
-	color: #fff!important;
-	background: 0 0!important
-}
-
-.header-elements-button-1:not(:hover) i {
-	color: #fff
-}
-
-.main-nav>li>a {
-	margin: 20px 0 20px 0;
-	padding: 5px 30px 5px 0
-}
-
-.main-nav>li>a .menu-text {
-	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
-	text-transform: uppercase
-}
-
-.main-nav>li:not(.wpml-ls-item)>a .menu-text {
-	color: #333
-}
-
-.main-nav>li:not(.wpml-ls-item)>a {
-	color: #333
-}
-
-.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
-	color: #2cd3b4
-}
-
-.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
-	color: #2cd3b4
-}
-
-.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
-	color: #85868c
-}
-
-.sidebar .soc-ico a:not(:hover) .soc-font-icon,
-.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
-	color: #85868c
-}
-
-.footer .soc-ico a:not(:hover) .soc-font-icon {
-	color: #85868c
-}
-
-.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
-	border-color: #2cd3b4
-}
-
-#footer.solid-bg {
-	background: #1a1c20 none repeat center top
-}
-
-#footer #bottom-bar>.wf-wrap {
-	padding: 0 25px 0 0
-}
-
-#bottom-bar.solid-bg {
-	background: rgba(255, 255, 255, .06) none repeat center top
-}
-
-.wf-container-bottom {
-	border-top: 1px solid rgba(255, 255, 255, .06)
-}
-
-.wf-container-bottom {
-	padding: 10px 0 10px 0;
-	min-height: 60px
-}
-
-#bottom-bar {
-	font-size: 13px;
-	line-height: 23px;
-	color: #fff
-}
-
-
-.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
-	max-width: calc(1300px - 30px - 30px);
-	margin: 0 auto
-}
-
-.masthead:not(.side-header):not(.mixed-header) .header-bar {
-	min-height: 170px
-}
-
-.classic-header .branding .mini-widgets {
-	padding: 0 0 0 30px
-}
-
-.classic-header .branding .mini-widgets:last-child {
-	padding: 0
-}
-
-.classic-header .navigation {
-	margin: -22px 0 0 0
-}
-
-.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
-	color: #333!important
-}
-
-.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
-	color: #fff!important
-}
-
-.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
-	opacity: .7
-}
-
-@media screen and (min-width:1151px) {
-	#page {
-		display: -ms-grid;
-		display: grid;
-		-ms-grid-rows: auto;
-		grid-template-rows: auto;
-		-ms-grid-columns: 100%;
-		grid-template-columns: 100%;
-		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
-	}
-	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
-		padding: 0 30px 0 30px
-	}
-}
-
-	#page {
-		display: -ms-grid;
-		display: grid;
-		-ms-grid-rows: auto;
-		grid-template-rows: auto;
-		-ms-grid-columns: 100%;
-		grid-template-columns: 100%;
-		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
-	}
-	.masthead {
-		grid-area: header
-	}
-	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
-		padding: 0 30px 0 30px
-	}
-	@font-face {
-		font-family: 'Roboto Condensed';
-		font-style: normal;
-		font-weight: 400;
-		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
-	}
-	@font-face {
-		font-family: Anton;
-		font-style: normal;
-		font-weight: 400;
-		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
-	}
-	@font-face {
-		font-family: Roboto;
-		font-style: normal;
-		font-weight: 500;
-		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
-	}</style>
-</head>
-<body>
-<div class="spinner-loader" id="load">
-<div class="load-wrap"></div>
-</div>
-<div id="page">
-<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
-<header class="header-bar">
-<div class="branding">
-<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
-<div class="mini-widgets"></div></div>
-<nav class="navigation">
-<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
-</nav>
-</header>
-</div>
-<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
-<div class="main-gradient"></div>
-<div class="wf-wrap" style="padding-right:; padding-left:;">
-<div class="wf-container-main">
-{{ text }}
-<br>
-{{ links }}
-</div>
-</div>
-</div>
-<footer class="footer solid-bg" id="footer">
-<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
-<div class="wf-wrap">
-<div class="wf-container-bottom">
-<div class="wf-float-left">
-<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
-</div>
-</div>
-</div>
-</footer>
-</div>
-</body>
-</html>";s:4:"text";s:23040:"Oops! A photo illustration of retail buildings in Brooklyn (iStock). Brooklyn, NY, 84 Withers Street, The appetite for space from tenants this spring feels like its greater than even before the pandemic in more established sub-markets like Williamsburg, Dumbo and Downtown Brooklyn, founder and CEO of Tri State Commercial Realty Group Shlomi Bagdadi said in a statement. 416 Glenmore Avenue, East New York, Brooklyn | Mixed-Use | $595,000, 47-09 5th Street | Long Island City, NY | Mixed-Use Space for Rent, 387 Manhattan Ave| Williamsburg, Brooklyn | Retail Space for Rent, 49 Franklin St | Greenpoint, Brooklyn | Corner Retail Space for Rent. Brooklyn, NY, Brooklyn New Homes and Condo Developments, 247 Boerum St | Retail + Office Space in East Williamsburg, 364 Bedford Ave | Mixed Used Space in Williamsburg, 400 SF | 390 Metropolitan Ave | Retail Space for Lease. Fax: 212.918.9037. However, it is always better to get in touch with experts who have industry knowledge. Brooklyn, NY, 247 Boerum St, Williamsburg,   Brooklyn, NY, 308 Graham Ave, Our strong relationships with national retailers & office tenants, the broader real estate community, brokers, contractors, architects, engineers, attorneys, and local municipalities offer significant benefits to property owners. Williamsburg features a promising range of opportunities for all sorts of businesses and construction businesses are no exception from this.  Williamsburg, We apologize, but the feature you are trying to access is currently unavailable. Brooklyn, NY, 134 Morgan Avenue,  You  can work hand-in-hand with expert realtors to find office space in Williamsburg  Brooklyn, in your specified budget  and time frame. We are aware of this issue and our team is working hard to resolve the matter. Brooklyn, NY, 266 Broadway , This category only includes cookies that ensures basic functionalities and security features of the website. You have been searching for {{saveSearchForm.categorySearchLabel}}. Get in touch with the  experts now and find your office space without any setbacks.   Login to save your search and get additional properties emailed to you. "); Easy-to-use search tools and filters allow you to quickly and conveniently browse our Williamsburg, Brooklyn, NY office space for rent listings.  The space includes double height 18' ceilings and 2 exposures giving off great natural light. Is Williamsburg a good option for setting up a construction company.   Brooklyn, NY, 57 Thames Street, How? Brooklyn, NY, 349 Kent Ave #C1, Necessary cookies are absolutely essential for the website to function properly.   Williamsburg, You also have the option to opt-out of these cookies. Yes, I would like to receive listing updates from Asset Commercial Realty Group.  Gone  are the days when real estate was all about surfing through the elaborate  property listings.  Select a smaller number of properties and re-run the report.  However, when the market is fluctuating at such a  radical pace, no business owner has the time to compare real estate listings  based on their target demographic. Listings presented on our network comprise a wide variety of sizes, as well as an abundance of property classes, amenities and location advantages.    document.getElementById('contactAuthor').className = 'my-4 collapse'; Brooklyn welcomed a variety of bars, restaurants and fitness centers during the winter.  Brooklyn, NY, 66 Hope St, There is currently a total of 1,779,543 square feet of commercial space for lease or for sale in Williamsburg, Brooklyn, NY across 191 listings and 298 unique spaces. Out of these cookies, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the website. Brand new white box space in Prime Northside Williamsburg on Metropolitan Avenue.   var node = document.createTextNode(" Your message sent successfully. However the increases are a promising sign for retail landlords. Office Space for Rent in Williamsburg, Brooklyn, NY, Financial District Office Space For Lease, Financial District Retail Space For Lease, Grand Central Station Office Space for Lease, Meatpacking District Office space for Lease, Fifth Ave / Madison Ave Retail Space For Lease, Greenwich Village / West Village Retail Space For Lease, Lower East Side / East Village Retail Space For Lease, Bushwick commercial Office Space for Lease, Brooklyn Navy Yard Office Space For Lease, Brooklyn Warehouse & Industrial Space for Rent, Brooklyn Commercial Retail Space for Rent, NYC Apartments For Sale  (Condos & Coops), Manhattan Apartments For Sale  (Condos & Coops), Brooklyn Apartments For Sale  (Condos & Coops), Prospect Lefferts Gardens Apartments for Sale, Queens Apartments For Sale  (Condos & Coops). Brooklyn, NY, 164 Havemeyer St, Contact us anytime and we'll get back to you ASAP. But opting out of some of these cookies may have an effect on your browsing experience.  Please Allow Javascript and reload this page.  Williamsburg, LoopNet is the most trafficked commercial real estate marketplace online and has approximately 800 new listings added daily. Thats when professional realtors come into  the big picture. The building was formerly leased to Chase Bank. Is it possible to find an office space in Williamsburg within a week?   Brooklyn, NY, 302 Maujer St, Be the first to know about new listings that match your criteria. The maximum can't be less than the minimum.  Brooklyn, NY, 47 Grand Street, Williamsburg, Not sure how many people you need space for? Use our intuitive research tools to filter your search by available space, location, property type, asking price and more.  Stay up to date on the latest industry news and insights brought to you by Commercial Property Executive, as well as reports on the latest CRE trends. The more you adopt a detail-oriented approach,  the better property you get. Brooklyn, NY, 315 Bushwick Avenue, How do I rent retail space in the Williamsburg neighborhood? Brooklyn, NY, 329 MESEROLE STREET,  2022 Corbett & Dullea  All rights reserved. We're proud to provide the most comprehensive investment sales, leasing, and property management services across Metropolitan New York and Long Island. Brooklyn, NY, 347 Flushing Ave, Williamsburg, View hi-res photos, 3D tours, floor plans, and researched content only available here. Williamsburg, Please contact Customer Support at 1-800-613-1303. Last summer asking rents fell in 11 of the 17 corridors tracked by the report.   Blue pins are NOT shown to the millions of regular LoopNet users. The Real Deal's newsletters give you the latest scoops, fresh headlines, marketing data, and things to know within the industry.  Is there a way to get office space in Williamsburg for reasonable prices?  Brooklyn, NY, 247 Boerum St, Save this search. Williamsburg,  Brooklyn, NY, 79 Lorimer Street,  If it was about finding you an office space in the borough of Brooklyn, it might have been easy, but finding an office space in Williamsburg Brooklyn can be tough as the flexibility quotient gets reduced and time is limited. Use of this website constitutes acceptance of the Terms of Use  Brooklyn, NY, 361 Stagg Street, Access property details and listing information; get contact details and pricing; and find highlights and points of interest in the region. By clicking "Log In," I agree to LoopNet's. The username or password you entered is incorrect.   ca.after(para);  We are having some technical difficulties.   para.appendChild(node);     Please try again. Find the space that works best for you and for your business: view high-quality listing and property photos, compare with other listings in the market, and even contact the broker directly from the website.  Williamsburg, Williamsburg,   Office: 212.918.9037 Brooklyn, NY, 149 N 7th St, Still  searching for office space in Williamsburg, Brooklyn?  In Brooklyn, retail mostly hinges on the activity of local residents, rather than that of office workers and tourists, as it does in Manhattan. Williamsburg,  Lets see!  Williamsburg, You may only select up to 100 properties at a time. Terms & Privacy.  Choosing the right retail property in the Williamsburg neighborhood can be critical to the success of your retail business, which is why its important to, {{ getErrorText(feedbackForm.starRating, 'rating') }}, {{ getErrorText(feedbackForm.msg, 'rating') }}, {{ getErrorText(feedbackForm.fname, 'first name') }}, {{ getErrorText(feedbackForm.lname, 'last name') }}, {{ getErrorText(feedbackForm.phone, 'phone number') }}, {{ getErrorText(feedbackForm.phonex, 'phone extension') }}, {{ getErrorText(feedbackForm.email, 'email address') }}, You can provide feedback any time using the Help, I am a place holder, please don't judge me!!!  Brooklyn, NY, 282 Meserole Street, Try our Office Space Calculator. albert@assetcrg.com Brooklyn, NY, 55 Meadow Street, Williamsburg, Brooklyn, NY Office Space for Rent. Brooklyn, New York, North 9th Street, Williamsburg - Warehouse, Roebling Street, Williamsburg - Retail Space,  2013-2022 APPEAR HERE. Square FeetAny1,0001,5002,0002,5003,0003,5004,0005,0007,50010,00012,50015,00017,50020,00030,00040,00050,00060,00070,00080,00090,000100,000250,000500,000750,0001,000,000, toAny1,0001,5002,0002,5003,0003,5004,0005,0007,50010,00012,50015,00017,50020,00030,00040,00050,00060,00070,00080,00090,000100,000250,000500,000750,0001,000,000, Property Type*AnyOfficeRetailWarehouse / IndustrialBar / RestaurantLand, Price*Any$5,000$7,500$10,000$12,500$15,000$17,500$20,000$30,000$40,000$50,000$60,000$70,000$80,000$90,000$100,000$250,000$500,000$750,000$1,000,000$2,000,000$3,000,000, toAny$5,000$7,500$10,000$12,500$15,000$17,500$20,000$30,000$40,000$50,000$60,000$70,000$80,000$90,000$100,000$250,000$500,000$750,000$1,000,000$2,000,000$3,000,000, 115 Broadway, 5th Floor, And Kings County appears to be growing: More than 14,000 residential units have been completed there since 2020 and nearly four times as many are proposed or in the planning process. By clicking Subscribe you agree to our Privacy Policy. Williamsburg, You will also receive email alerts for key changes to this property.  Brooklyn, NY, 255 McKibbin St. Brooklyn NY 11206, Click here for details: twitter.com/i/web/status/1, AVAILABLE OFF MARKET: Mixed-Use Property for sale on Merrick Boulevard, Queens, NY 11433.                                         Space Available, 2  Or, browse along a corridor or route of interest with the current view mode. Our current local inventory includes 55 listings. Brooklyn, NY, 79 Lorimer Street,   Check out similar office spaces in the area and find your perfect place. You may adjust your email alert settings in My Favorites. Try modifying your search criteria to see more properties. Javascript is disabled in your web browser.  Send a booking request and deposit the rent, The space owner accepts/declines your booking request.  Williamsburg, Indeed it is.    Brooklyn, NY, 653 Metropolitan Ave,                                          Spaces Available, 3   The space runs the length of the building while accommodating a small outdoor space. Simplify your accounting operations and seamlessly track, manage and collaborate on your lease portfolio from anywhere. that closely match your search criteria, or modify your search to find matching properties. How walkable is the Williamsburg neighborhood? In Downtown Brooklyn, where retail is more dependent on government workers and lawyers, Court Street also hit a new all-time high of $175, up from $166 three years ago and 56 percent higher than the all-time low of $112 last winter. If you continue to see this message, your account may be locked due to too many failed attempts. Manhattan Commercial Real Estate - 2,923 listings, Bronx Commercial Real Estate - 403 listings, Stamford Commercial Real Estate - 118 listings, Jersey City Commercial Real Estate - 78 listings, White Plains Commercial Real Estate - 63 listings, Yonkers Commercial Real Estate - 43 listings, Secaucus Commercial Real Estate - 31 listings, New Brunswick Commercial Real Estate - 13 listings, Hoboken Commercial Real Estate - 12 listings, Fort Lee Commercial Real Estate - 5 listings.   Williamsburg, Williamsburg, Williamsburg, Williamsburg, Brooklyn, NY, 200 Kent Avenue, Explore options of office spaces for rent in Williamsburg, Brooklyn, NY across all local neighborhoods and submarkets. Brooklyn, NY, 301 Broadway,  1  Williamsburg,  Search through 165 Retail Space properties and spaces currently available for lease near the Williamsburg neighborhood of Brooklyn, New York. var wpcf7Elm = document.querySelector( '.wpcf7' );  Brooklyn, NY, 105 Leonard Street,   ALL RIGHTS RESERVED Williamsburg,  Williamsburg, Williamsburg,    Williamsburg, Williamsburg, These cookies do not store any personal information. Different companies scramble for the  same commercial listings because locations are the prized possessions for  driving engagement. 516 Scholes St | 8,874 Gross SF | Turnkey Freezer + Office in East Williamsburg. However, with a little aid from the real estate  experts at Corbett and Dullea Real Estate, you can easily find office space in  Williamsburg, Brooklyn. With  a myriad of companies moving to the epicenter of commercial establishments in  Brooklyn, finding the best commercial properties within a cost-effective price  range has become exhausting. It is mandatory to procure user consent prior to running these cookies on your website. Concept Shop, Restaurant, Sale, Event, Sampling.  Williamsburg,  Cell: 718.551.7746 The minimum can't be more than the maximum. Blue Listings from CoStar are offered to broker professionals like you.             , Booking Terms and Privacy policy   How transit friendly is the Williamsburg neighborhood? Williamsburgs North 6th Street registered the highest average asking rents in the borough at $225 per square foot. Williamsburg,   Try refreshing the page or running your search again. Still, the average rent is below its pre-pandemic peak in 16 of the 17 corridors  in some cases, well below: On Fulton Street in Downtown Brooklyn, it is 45 percent south of its peak of $359 in winter 2018, for instance.  Brooklyn, NY, 428 Wythe Ave | Office Space in Williamsburg, 364 Bedford Ave | Mixed Used Space in Williamsburg. BROOKLYN, NY, 109 South 5th Street, Brooklyn, NY, 195 Morgan Avenue, Brooklyn, NY, 109 South 5th Street, wpcf7Elm.addEventListener( 'wpcf7submit', function( event ) { Vacancies on the market span all property types and building classes, and offer great variety in location-specific advantages.   When you reach out to expert real estate  agents they can help you in analyzing properties and shortlisting the ones  where you can set up your office without any legal or budget constraints. Something went wrong. Williamsburg,   Brooklyn, NY, 305 Berry Street, Brooklyn, NY, 516 Scholes St,  New York, NY, 10006. Try again later. Click here for details: twitter.com/i/web/status/1, 215-15 Northern Boulevard, 3rd FloorBayside, NY 11361, 819 Grand Street | Williamsburg, Brooklyn | Retail Space for Rent. LoopNet disclaims any and all representations, warranties, or guarantees of any kind. Your search did not match any properties.Try modifying your search criteria to see more properties. Please check back in a few minutes. Brooklyn, NY, 364 Bedford Ave,  How can professional realtors make your  office space search easy?  Williamsburg, Among them are Ciao Ciao, a bar in Williamsburg, Six Point Brewery in Downtown Brooklyn and VITAL Climbing Gym in Williamsburg. Check back often to be amongst the first to discover new investment opportunities as they become available. Please try another or click, By clicking the button, you agree to LoopNet's. In  the jam-packed neighborhood of Williamsburg, finding an office space is all  about finesse and perfection.   var para = document.createElement("p"); Managing Principal  Williamsburg, Williamsburg, Brooklyn, NY, 265 S 2nd St, REAL NEWS, REAL DEALS DELIVERED DIRECTLY TO YOU.  All our listings are compiled according to  the justified budget constraints of our clients while the other preferences are  looked at carefully by our experienced real estate agents.    Retail space got costlier in most Brooklyn commercial corridors in the past 12 months. Of 17 major retail corridors in the borough, 10 had average asking rent per square foot grow from last winter to the one that just ended, according to a report by the Real Estate Board of New York.  Brooklyn, NY, 428 Wythe Ave,   Draw your search area by dragging a shape on the map, Set your search radius by dragging outward from a point on the map.  Williamsburg,  Remember passwords are case sensitive. Brooklyn, NY, 152 Bedford Ave, Williamsburg, Brooklyn, NY, 364 Bedford Ave,  Brooklyn, NY, 42 Broadway, Brooklyn, NY, 34 S 4th St, ), Passwords is too common or does not have at least 8 characters. Williamsburg,  Brooklyn, NY, 94 Walton Street, Albert Aranbaev  This website uses cookies to improve your experience while you navigate through the website. Williamsburg,  Round-up top news and topics for each of the following cities, Select the newsletter you'd like to receive below. We welcome any feedback on how we can improve LoopNet to better serve your needs. Brooklyn, NY, 243 Boerum St, The gross square footage is approximately 3,000 SF. Navigate the interactive map to view office listings by ZIP code, neighborhood or radius.  For full functionality of this site it is necessary to enable JavaScript. You can find Williamsburg office space for rent at reasonable prices by comparing different real estate listings and shortlisting the ones that match your real estate interests.                                         Spaces Available, Williamsburg Apartment Buildings for Sale, Williamsburg Assisted Living Facilities for Sale, Williamsburg Automotive Properties for Sale, Williamsburg Commercial Real Estate for Sale, Williamsburg Fast Food Restaurants for Sale, Williamsburg Health Care Properties for Sale, Williamsburg Industrial Properties for Sale, Williamsburg Mixed Use Properties for Sale, Williamsburg Multi-Family Properties for Sale, Williamsburg Specialty Properties for Sale, Williamsburg Sports & Entertainment Properties for Sale. Williamsburg, If you forgot your password, click to reset it. Williamsburg, Co-browse with your team in our virtual meeting room. Williamsburg, Save all the efforts and invest them in growing your business  to be a revered name in the Williamsburg neighborhood. Williamsburg,  666 Grand St,   We also use third-party cookies that help us analyze and understand how you use this website.   You must register your contact information to view secure information on this listing.  Brooklyn, NY, 73 Montrose Ave,  (no, I judge you! If you are a broker or building owner with Williamsburg Retail Space to lease, the CoStar LoopNet network receives over 10 million unique visitors each month. The LoopNet service and information provided therein, while believed to be accurate, are provided "as is".   Williamsburg,             . We apologize for the inconvenience. Error occurred with your registration, please try again. Average asking rent on Franklin Street in Williamsburg, which got a major scare a few years ago when the neighborhoods subway tunnel to Manhattan was targeted for a long shutdown, jumped to $88 per square foot in the last six months  just below its recent peak of $89 a year ago. Click here for details: twitter.com/i/web/status/1, AVAILABLE OFF MARKET: Retail Property for sale on Merrick Boulevard, Queens, NY 11434. Nowadays, the real estate market on the commercial side is  much more competitive than how you see it. Williamsburg, Immediate Delivery. Brooklyns expanding residential base has been an essential steadying force for its retail sector during the ups and downs of the pandemic, Keith DeCoster, director of market data and policy at REBNY, said in a statement. Brooklyn, NY, 739 Grand St, High expectations: A look at John Banks 4 years at REBNY, John Banks to step down as REBNY president, Newmark Knight Frank wins REBNY retail award for Alamo Drafthouse deal in FiDi, TRD Pro: Brooklyns priciest sales of the second quarter, Westhampton Beach inn to reopen as luxury hotel, Cobble Hill townhouse atop Brooklyns luxury market snagged contract in 14 days, Rudins Dock 72 signs design firm to top two floors, Mystery buyer pays just $169M for site of Oceanwides distressed supertall.  That email address has already been registered.  Any cookies that may not be particularly necessary for the website to function and is used specifically to collect user personal data via analytics, ads, other embedded contents are termed as non-necessary cookies. AVAILABLE OFF MARKET: Multi-Family Property for sale on Rogers Avenue, Brooklyn, NY 11226. var ca = document.querySelector( '#contactAuthor' );  These cookies will be stored in your browser only with your consent.  426 Wythe Ave, We use cookies on our website to give you the most relevant experience by remembering your preferences and repeat visits. At Corbett and Dullea Real Estate we understand the value  of individual client suggestions. Errors and omissions accepted. Brooklyn, NY, 390 Metropolitan Ave, Williamsburg, Delivering our best headlines of the day Tuesday - Saturday, Our subscriber exclusive newsletter by Kathryn Brenzel, Delivering our best Chicago headlines on Mondays to your inbox, Delivering our best Celebrities headlines on Mondays to your inbox, Catch-up on National commercial news every Monday, For all things proptech see what the future of cities, Delivering our best Hamptons headlines on Fridays to your inbox, Delivering our best LA headlines on Mondays to your inbox, Delivering our best NYC headlines on Mondays to your inbox, Delivering our best National headlines on Sundays to your inbox, A round-up of the best residential news stories of the week distributed every Tuesday, Delivering our best Miami headlines on Mondays to your inbox, Delivering our best San Francisco headlines on Mondays to your inbox, Delivering our best Tri-State coverage on Wednesday to your inbox, Delivering our best Texas headlines on Mondays to your inbox, Get notifications regarding TRD and sponsor events, Receive special offers and product updates, Retail asking rents declined across Brooklyn this summer, As rents drop, Manhattan retail spaces are filling up, Google to open retail store in Williamsburg. }, false ); All rights reserved  2022 The Real Deal is a registered Trademark of Korangy Publishing Inc. Williamsburg, Get your dream commercial abode in  Williamsburg with the real estate experts from Corbett and Dullea Real Estate. Williamsburg,   We Expanded your search area to find relevant results nearby. Williamsburg, Brooklyn, NY, 84 Withers Street,  ";s:7:"keyword";s:21:"redfish menu lakeland";s:5:"links";s:757:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=north-carolina-home-inspectors">North Carolina Home Inspectors</a>,
-<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=why-floods-occur-in-pakistan-and-in-which-areas">Why Floods Occur In Pakistan And In Which Areas</a>,
-<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=used-physical-therapy-tables">Used Physical Therapy Tables</a>,
-<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=max-hospital-vaccine-helpline-number">Max Hospital Vaccine Helpline Number</a>,
-<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=middle-names-that-go-with-anja">Middle Names That Go With Anja</a>,
-";s:7:"expired";i:-1;}

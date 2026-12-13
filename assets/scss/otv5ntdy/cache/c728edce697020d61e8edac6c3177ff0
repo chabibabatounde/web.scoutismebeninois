@@ -1,364 +1,0 @@
-a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
-<title>{{ keyword }}</title>
-<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
-<style rel="stylesheet" type="text/css">@charset "utf-8";
-.has-drop-cap:not(:focus):first-letter {
-	float: left;
-	font-size: 8.4em;
-	line-height: .68;
-	font-weight: 100;
-	margin: .05em .1em 0 0;
-	text-transform: uppercase;
-	font-style: normal
-}
-
-.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
-	background-color: #fff;
-	color: #191e23;
-	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
-}
-
-.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
-	outline: 0;
-	background-color: #fff;
-	color: #191e23;
-	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
-}
-
-.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
-	background-color: #fff;
-	color: #191e23;
-	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
-}
-
-.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
-	outline: 0;
-	background-color: #fff;
-	color: #191e23;
-	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
-}
-
-.masthead {
-	-ms-grid-column: 1;
-	-ms-grid-row: 1;
-	grid-area: header
-}
-
-#main {
-	-ms-grid-column: 1
-}
-
-#main {
-	-ms-grid-row: 5;
-	grid-area: main
-}
-
-.footer {
-	-ms-grid-column: 1
-}
-
-.footer {
-	-ms-grid-row: 6;
-	grid-area: footer
-}
-
-.wf-wrap {
-	-webkit-box-sizing: border-box;
-	box-sizing: border-box
-}
-
-.wf-float-left {
-	float: left
-}
-
-.wf-wrap {
-	max-width: 100%;
-	padding: 0 44px;
-	margin: 0 auto
-}
-
-.mini-widgets {
-	-webkit-flex-grow: 1;
-	-moz-flex-grow: 1;
-	-ms-flex-positive: 1;
-	-ms-flex-grow: 1;
-	flex-grow: 1
-}
-
-.classic-header.left .main-nav {
-	-webkit-flex-grow: 1;
-	-moz-flex-grow: 1;
-	-ms-flex-positive: 1;
-	-ms-flex-grow: 1;
-	flex-grow: 1
-}
-
-.classic-header.left .main-nav {
-	-webkit-justify-content: flex-start;
-	-moz-justify-content: flex-start;
-	-ms-flex-pack: flex-start;
-	-ms-justify-content: flex-start;
-	justify-content: flex-start;
-	-ms-flex-pack: start
-}
-
-body,
-html {
-	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
-	word-spacing: normal;
-	color: #85868c
-}
-
-#main .wf-wrap {
-	padding: 0 70px 0 0
-}
-
-#footer .wf-wrap {
-	padding: 0 25px 0 0
-}
-
-a,
-a:hover {
-	color: #2cd3b4
-}
-
-#bottom-bar>.wf-wrap,
-#main>.wf-wrap {
-	width: 1300px
-}
-
-#main {
-	padding: 70px 0 0 0
-}
-
-#main>.wf-wrap {
-	padding: 0 70px 0 0
-}
-
-body {
-	background: #fff;
-	background-size: auto
-}
-
-#page {
-	background: #fff none repeat center top;
-	background-size: auto
-}
-
-.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
-.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
-.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
-	color: #2cd3b4;
-	color: #fff!important;
-	background: 0 0!important
-}
-
-.header-elements-button-1:not(:hover) i {
-	color: #fff
-}
-
-.main-nav>li>a {
-	margin: 20px 0 20px 0;
-	padding: 5px 30px 5px 0
-}
-
-.main-nav>li>a .menu-text {
-	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
-	text-transform: uppercase
-}
-
-.main-nav>li:not(.wpml-ls-item)>a .menu-text {
-	color: #333
-}
-
-.main-nav>li:not(.wpml-ls-item)>a {
-	color: #333
-}
-
-.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
-	color: #2cd3b4
-}
-
-.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
-	color: #2cd3b4
-}
-
-.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
-	color: #85868c
-}
-
-.sidebar .soc-ico a:not(:hover) .soc-font-icon,
-.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
-	color: #85868c
-}
-
-.footer .soc-ico a:not(:hover) .soc-font-icon {
-	color: #85868c
-}
-
-.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
-	border-color: #2cd3b4
-}
-
-#footer.solid-bg {
-	background: #1a1c20 none repeat center top
-}
-
-#footer #bottom-bar>.wf-wrap {
-	padding: 0 25px 0 0
-}
-
-#bottom-bar.solid-bg {
-	background: rgba(255, 255, 255, .06) none repeat center top
-}
-
-.wf-container-bottom {
-	border-top: 1px solid rgba(255, 255, 255, .06)
-}
-
-.wf-container-bottom {
-	padding: 10px 0 10px 0;
-	min-height: 60px
-}
-
-#bottom-bar {
-	font-size: 13px;
-	line-height: 23px;
-	color: #fff
-}
-
-
-.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
-	max-width: calc(1300px - 30px - 30px);
-	margin: 0 auto
-}
-
-.masthead:not(.side-header):not(.mixed-header) .header-bar {
-	min-height: 170px
-}
-
-.classic-header .branding .mini-widgets {
-	padding: 0 0 0 30px
-}
-
-.classic-header .branding .mini-widgets:last-child {
-	padding: 0
-}
-
-.classic-header .navigation {
-	margin: -22px 0 0 0
-}
-
-.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
-	color: #333!important
-}
-
-.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
-	color: #fff!important
-}
-
-.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
-	opacity: .7
-}
-
-@media screen and (min-width:1151px) {
-	#page {
-		display: -ms-grid;
-		display: grid;
-		-ms-grid-rows: auto;
-		grid-template-rows: auto;
-		-ms-grid-columns: 100%;
-		grid-template-columns: 100%;
-		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
-	}
-	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
-		padding: 0 30px 0 30px
-	}
-}
-
-	#page {
-		display: -ms-grid;
-		display: grid;
-		-ms-grid-rows: auto;
-		grid-template-rows: auto;
-		-ms-grid-columns: 100%;
-		grid-template-columns: 100%;
-		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
-	}
-	.masthead {
-		grid-area: header
-	}
-	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
-		padding: 0 30px 0 30px
-	}
-	@font-face {
-		font-family: 'Roboto Condensed';
-		font-style: normal;
-		font-weight: 400;
-		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
-	}
-	@font-face {
-		font-family: Anton;
-		font-style: normal;
-		font-weight: 400;
-		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
-	}
-	@font-face {
-		font-family: Roboto;
-		font-style: normal;
-		font-weight: 500;
-		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
-	}</style>
-</head>
-<body>
-<div class="spinner-loader" id="load">
-<div class="load-wrap"></div>
-</div>
-<div id="page">
-<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
-<header class="header-bar">
-<div class="branding">
-<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
-<div class="mini-widgets"></div></div>
-<nav class="navigation">
-<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
-</nav>
-</header>
-</div>
-<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
-<div class="main-gradient"></div>
-<div class="wf-wrap" style="padding-right:; padding-left:;">
-<div class="wf-container-main">
-{{ text }}
-<br>
-{{ links }}
-</div>
-</div>
-</div>
-<footer class="footer solid-bg" id="footer">
-<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
-<div class="wf-wrap">
-<div class="wf-container-bottom">
-<div class="wf-float-left">
-<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
-</div>
-</div>
-</div>
-</footer>
-</div>
-</body>
-</html>";s:4:"text";s:9798:"/Group school community are encouraged to model these values and integrate 1 0 obj /CS 8 FACTS Registration for Tuition Management. <> GreatSchools is a 501(c)(3) non-profit organization. School believes that partnership with parents and other community ^M)"\mo zUx	 Mg*6bE[ r`n GeG8r"#+VB\5X_+.+,ZWE*Km*M/]$2(mL*gP << St. Rita School celebrates the Catholic tradition, promotes Take a look at the upcoming opportunities for family engagement opportunities that include parent presentations, donuts with our Deans, and middle school family nights and mark your calendars as you RSVP. R stream 4 /Resources ;]P,-,o)@7+Lxc5"enO-Koy.U fy.K\^ l}keLo)%jC2kZD@k9WLy)2>V+H >> << activities, which expands their horizons, teaches them The academic program incorporates high standards and challenges students to become life-long learners who are capable of critical and independent thought. Q(,-00w2c!ZXWQ3*OoV]8>==-k3u/mgAmeTdjcixm2dV6	GO{b?~AU{2WuKjXR0UL-Kaq`LHB2[2[kfk-[: 2p$pL-Uiq?RzeEJ=P&map,LRRl7a=$1RRL=! R 0 /S 2 0 obj /Type It's here! are capable of critical and independent thought. <> l*@MX @\	v; 3@R%*)~i89ZE>?w_??/Ww_~/~>/:~'m3o&Y%?oO~}O?|?sLy8e/~6.of/zZmc=|}n??? /Contents /Transparency Learn More About St. Rita as of January 2022. All members of the standards and challenges students to become life-long learners who Better to put in place the steps necessary to protect the school community than to be caught unprepared. [>|}S=M/Uh^y5&=^Vn_!wO5rk]s?$0gfO-ogk??)&;2:[gO}{,3BW:Zx9V;[:yMM.tweIh"0hfw^-BFn3a6wfHa::{h30t~B6;3iYOI4gaJ:?%kAOI-Ny=Ns.E[noic7_MK~&x!'',Gxyj7k1o|9O~O?XQY!be5| endobj << 6 By ensuring all Spartans practice the virtues of compassion, humility, gentleness, thankfulness, and kindness, we are preparing our students to become servant-leaders who make decisions guided by character and backed with conviction. provided a variety of extra-curricular and co-curricular %PDF-1.7 endobj t2O0Wo)NR;UnWG-&ZkZ )l cC_^e#D+!.  xO%T=r@$$%@,F92Abbav84]|yp8la5}?|I_g??l[:vKzhR/c-?^FswjF?.ORV.Cvj_M-oGKt_.w{}_z~mx~|tQiSxvi>+5_*~3U|^>=s~OSmZ+R.-6'0^:bS/{1CiXiSwKOnW?>/KoJ{Updm-4NiC*RW#FzxWm0o7*OiC{= z{U*=~hGzWW d.CP'_D,,-L[?M[?6z. 0 0 School shootings and other emergency situations won't happen in your school, right? /Nums /St All members of the school community are encouraged to model these values and integrate them into their daily lives. Notable changes for 2022-2023 include a khaki pant option for all girls, PreK-8th grade. Support our mission. 1 The Student & Parent Handbook can be accessed 24/7 here. Students are W)vIRzK^%4He[0p1bv.!"k?s! 3 0 obj Quality of academic programs, teachers, and facilities, Availability of music, art, sports and other extracurricular activities. <>/ExtGState<>/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 612 792] /Contents 4 0 R/Group<>/Tabs/S/StructParents 0>> >> We address those here. 0 Please click the link above to review the list of assignments per grade level.   >> 792 /Page SX7LqcKGBj[M:c:Q*u0E(0JGLA:a Please include any comments on: St. Rita School celebrates the Catholic tradition, promotes Gospel values, and calls students to love and serve God and others. 3 /Filter >> Of note, students have off the entire week after Easter as the National Catholic Education Conference is in Dallas next year and Diocesan teachers will be attending. ] The Spartan way is a character based virtue system. - Graduate of the Class of 2019.  1998-2022 GreatSchools.org All Rights Reserved. Who knows! :Rc(~)e4_	e'x%|kZv/Pp6z++	s\'f=2PXoOrR1hzE5T^*OjLQE*pC MO@oVj!?,#byNZy:hXD;.u1JQ8}3+'oF>pI(P:aV8U 4 0 obj << endobj stream >> "Attending St. Rita allowed me to make a ton of lifelong friends. 0 %PDF-1.5 Use the search feature to easily access the policies and procedures for various topics that come up throughout the school year. opportunities for spiritual, intellectual, emotional, social, and /DeviceRGB  0 [ -Graduate of the Class of 2017, "My favorite parts of attending St. Rita have been the friends I've made and the wonderful teachers, who never hesitate to help you out." Southern Association Of Colleges And Schools (SACS), private school tuition across the country. In an effort to maintain independent reading levels over the summer, those students rising into grades 4-8 will be required to read during their summer break. 10 pRe%OcS-#Pivr;=w/ngUT x <img src="https://d2y1pz2y630308.cloudfront.net/19019/pictures/2017/12/ritapic1.gif", alt="ccd rcia rita harahan cascia"></img> 2 endobj obj /Length <> ( G o o g l e   S h e e t s) @l@ 3q{\mCC	4q*H2M@IUrq$(zJ]J[|]h@=_04q/7K'2;0_`?~;1lUIFo[c$[tIChz[Pth6CSX:DB8=xP+7B\9 Students are provided a variety of extra-curricular and co-curricular activities, which expands their horizons, teaches them responsibility, and prepares them for a successful future. /Type The list below is a sample of available courses at this school.  obj Each child, created in God's image, is afforded  Here are some answers to your more common questions. -Graduate of the Class of 2017, "The friendships Ive made at St. Rita will last a lifetime." 0 St. Rita School serves students, their families, the community, and the Church by providing opportunities for spiritual, intellectual, emotional, social, and physical growth. R {nZn:KV{ZGOgbL)' >~a8h_#s5/~?=3(C,Cg)?k5h>eGo:tRSjmb.6!63ca\!Cti^t|=nl6Loy_(w	Yah/?xy/'.SjA{ {)Pf(U9Hm^{vT|yzm=/ fPfE2: }1i Looking for our School Calendar for 2022-2023? 3 0 obj The average private school tuition in New Orleans, LA is $10,000 for elementary schools and $10,798 for high schools (read more about average, The average acceptance rate in New Orleans, LA is 80% (read more about average, A Parents Guide to Private School Entrance Exams. 0 them into their daily lives. /JavaScript /FlateDecode GreatSchools is a 501(c)(3) not-for-profit organization. >> members is paramount to achieving these educational goals. St. Rita also provided me with a great education." 7 endobj  /Outlines GreatSchools is the leading nonprofit providing high-quality information that supports parents pursuing a great education for their child, schools striving for excellence, and communities working to diminish inequities in education. 2 0 obj x}[`-J. 0 Click on the news story header to go to our digital handbook that can be found anytime under the "Parents" tab. /S If you are beginning to think about sending your child to private school, you probably have a lot of questions. 4 0 obj potential and prepares them for the future in a positive, creative, -Graduate of the Class of 2017, "The caring St. Rita community and wonderful teachers made my nine years at the school truly special." /Annots ( 2 0 2 1 - 2 2   S c h o o l   C a l e n d a r  ) x]]o[7}7@Z?@m6tqMV/^9idIV|8CrrH'g\(G>jwtwdsa>'dFIxvq$B\f`==[Y~v8S\'gs? Pie8K|YYhX2rvg8%`c*_|['q{/.lGqFsyeavCx=>l_^1qBm(%i[)Yf R <img src="https://sacredheartapostolate.com/wp-content/uploads/2021/07/St-Teresa-Kolkata-12-225x300.jpeg", alt=""></img> /PageLabels  lb/jC{#t 1k[:vwa,"e~o]XZfuG	mF2ma::7A_l;6	R} {hI\bl76Yl8# ~OnW^c N  R R >> St. Rita School Photo #2 - Pre-k 4 students sharing an ipad lesson with the pastor. /Pages obj [ You have dozens of reasons why you think a private school is a good option for your child. a,?(? The educational program nurtures students to reach their fullest potential and prepares them for the future in a positive, creative, and enriched learning environment.  <>>> % Click through the link above to see a visual summary of this years uniform requirements. /Catalog The academic program incorporates high .k@Vm :X.;J`qK*bSbsxRKS	h.yBPbkCoj}oo>}d % /Title /Parent 1 People that viewed St.Rita School also viewed these schools: The nearest high school to St.Rita School is, The nearest elementary school and preschool is. << endobj 5  We hope you enjoy your summer break! <>/Metadata 44 0 R/ViewerPreferences 45 0 R>> 1 0 obj 1 << %PDF-1.4 <img src="https://d2y1pz2y630308.cloudfront.net/19019/pictures/2018/9/Family.jpg", alt="catechetical"></img> their families, the community, and the Church by providing ] %  /Creator 3&a\ 9 <img src="https://d2y1pz2y630308.cloudfront.net/19019/pictures/2017/10/Screen Shot 2017-10-19 at 4.29.37 PM.png", alt="harahan cascia"></img> obj <> Sign up for a tour and learn more abour Admissions here. 0 endobj St. Rita /Names 0 But you also have some concerns. R endobj St. Rita School believes that partnership with parents and other community members is paramount to achieving these educational goals. <>/ProcSet[/PDF/Text/ImageB/ImageC/ImageI] >>/MediaBox[ 0 0 612 792] /Contents 4 0 R/Group<>/Tabs/S/StructParents 0>>  QX: uhtTkJG=\Aiztt)JGLQ*UQ[3*MUia%&e!)*[QvWVco.jj\QCG-6e?'>u?'bC82.l~d*Ng@GNU89uSrCR'6w3':PMQB _8;M&XTT;!Jx9x]wm5o. 0 Each child, created in God's image, is afforded dignity and taught respect for Catholic values. 612 (tH`K*]Kj@ rE[d	1MrL\YUaYU7 R dignity and taught respect for Catholic values. St. Rita School ranks among the top 20% of private schools in Louisiana for: Endorse St. Rita School. >> stream 0 physical growth. Gospel values, and calls students to love and serve God and others. /MediaBox and enriched learning environment. Endorsements should be a few sentences in length. The educational program nurtures students to reach their fullest responsibility, and prepares them for a successful future. endobj 0 We would love to show you around! Mark your calendars with these important dates. [~cjwwJ).[(:|dzKdUB; ?@YEztk]b__)AulJ.L3E@rrh5R~ v:IS>G?f4t0|C`ArcNh}$q3yFcC_ ~d D[a)#7~B  <img src="https://sacredheartapostolate.com/wp-content/uploads/2021/07/St-Teresa-Kolkata-6-225x300.jpeg", alt=""></img> /D << St. Rita School serves students, 0 << 7 Schools that create a positive culture help all students thrive. \aS@%.{G?Wf? ";s:7:"keyword";s:33:"harry's face wash with peppermint";s:5:"links";s:1480:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=madison-elementary-school-des-moines">Madison Elementary School Des Moines</a>,
-<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=marriott-near-legoland-orlando">Marriott Near Legoland Orlando</a>,
-<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=cybergun-desert-eagle-magazine">Cybergun Desert Eagle Magazine</a>,
-<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=immobilization-by-casting">Immobilization By Casting</a>,
-<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=contraindications-for-osteoporosis-treatment">Contraindications For Osteoporosis Treatment</a>,
-<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=jayson-tatum-game-log-statmuse">Jayson Tatum Game Log Statmuse</a>,
-<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=mockingbird-elementary-school">Mockingbird Elementary School</a>,
-<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=leatherology-vertical-bifold-wallet">Leatherology Vertical Bifold Wallet</a>,
-<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=sculpture-park-near-cologne">Sculpture Park Near Cologne</a>,
-<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=top-remittance-receiving-countries-2020">Top Remittance-receiving Countries 2020</a>,
-";s:7:"expired";i:-1;}

@@ -1,360 +1,0 @@
-a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
-<title>{{ keyword }}</title>
-<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
-<style rel="stylesheet" type="text/css">@charset "utf-8";
-.has-drop-cap:not(:focus):first-letter {
-	float: left;
-	font-size: 8.4em;
-	line-height: .68;
-	font-weight: 100;
-	margin: .05em .1em 0 0;
-	text-transform: uppercase;
-	font-style: normal
-}
-
-.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
-	background-color: #fff;
-	color: #191e23;
-	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
-}
-
-.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
-	outline: 0;
-	background-color: #fff;
-	color: #191e23;
-	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
-}
-
-.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
-	background-color: #fff;
-	color: #191e23;
-	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
-}
-
-.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
-	outline: 0;
-	background-color: #fff;
-	color: #191e23;
-	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
-}
-
-.masthead {
-	-ms-grid-column: 1;
-	-ms-grid-row: 1;
-	grid-area: header
-}
-
-#main {
-	-ms-grid-column: 1
-}
-
-#main {
-	-ms-grid-row: 5;
-	grid-area: main
-}
-
-.footer {
-	-ms-grid-column: 1
-}
-
-.footer {
-	-ms-grid-row: 6;
-	grid-area: footer
-}
-
-.wf-wrap {
-	-webkit-box-sizing: border-box;
-	box-sizing: border-box
-}
-
-.wf-float-left {
-	float: left
-}
-
-.wf-wrap {
-	max-width: 100%;
-	padding: 0 44px;
-	margin: 0 auto
-}
-
-.mini-widgets {
-	-webkit-flex-grow: 1;
-	-moz-flex-grow: 1;
-	-ms-flex-positive: 1;
-	-ms-flex-grow: 1;
-	flex-grow: 1
-}
-
-.classic-header.left .main-nav {
-	-webkit-flex-grow: 1;
-	-moz-flex-grow: 1;
-	-ms-flex-positive: 1;
-	-ms-flex-grow: 1;
-	flex-grow: 1
-}
-
-.classic-header.left .main-nav {
-	-webkit-justify-content: flex-start;
-	-moz-justify-content: flex-start;
-	-ms-flex-pack: flex-start;
-	-ms-justify-content: flex-start;
-	justify-content: flex-start;
-	-ms-flex-pack: start
-}
-
-body,
-html {
-	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
-	word-spacing: normal;
-	color: #85868c
-}
-
-#main .wf-wrap {
-	padding: 0 70px 0 0
-}
-
-#footer .wf-wrap {
-	padding: 0 25px 0 0
-}
-
-a,
-a:hover {
-	color: #2cd3b4
-}
-
-#bottom-bar>.wf-wrap,
-#main>.wf-wrap {
-	width: 1300px
-}
-
-#main {
-	padding: 70px 0 0 0
-}
-
-#main>.wf-wrap {
-	padding: 0 70px 0 0
-}
-
-body {
-	background: #fff;
-	background-size: auto
-}
-
-#page {
-	background: #fff none repeat center top;
-	background-size: auto
-}
-
-.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
-.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
-.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
-	color: #2cd3b4;
-	color: #fff!important;
-	background: 0 0!important
-}
-
-.header-elements-button-1:not(:hover) i {
-	color: #fff
-}
-
-.main-nav>li>a {
-	margin: 20px 0 20px 0;
-	padding: 5px 30px 5px 0
-}
-
-.main-nav>li>a .menu-text {
-	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
-	text-transform: uppercase
-}
-
-.main-nav>li:not(.wpml-ls-item)>a .menu-text {
-	color: #333
-}
-
-.main-nav>li:not(.wpml-ls-item)>a {
-	color: #333
-}
-
-.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
-	color: #2cd3b4
-}
-
-.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
-	color: #2cd3b4
-}
-
-.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
-	color: #85868c
-}
-
-.sidebar .soc-ico a:not(:hover) .soc-font-icon,
-.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
-	color: #85868c
-}
-
-.footer .soc-ico a:not(:hover) .soc-font-icon {
-	color: #85868c
-}
-
-.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
-	border-color: #2cd3b4
-}
-
-#footer.solid-bg {
-	background: #1a1c20 none repeat center top
-}
-
-#footer #bottom-bar>.wf-wrap {
-	padding: 0 25px 0 0
-}
-
-#bottom-bar.solid-bg {
-	background: rgba(255, 255, 255, .06) none repeat center top
-}
-
-.wf-container-bottom {
-	border-top: 1px solid rgba(255, 255, 255, .06)
-}
-
-.wf-container-bottom {
-	padding: 10px 0 10px 0;
-	min-height: 60px
-}
-
-#bottom-bar {
-	font-size: 13px;
-	line-height: 23px;
-	color: #fff
-}
-
-
-.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
-	max-width: calc(1300px - 30px - 30px);
-	margin: 0 auto
-}
-
-.masthead:not(.side-header):not(.mixed-header) .header-bar {
-	min-height: 170px
-}
-
-.classic-header .branding .mini-widgets {
-	padding: 0 0 0 30px
-}
-
-.classic-header .branding .mini-widgets:last-child {
-	padding: 0
-}
-
-.classic-header .navigation {
-	margin: -22px 0 0 0
-}
-
-.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
-	color: #333!important
-}
-
-.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
-	color: #fff!important
-}
-
-.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
-	opacity: .7
-}
-
-@media screen and (min-width:1151px) {
-	#page {
-		display: -ms-grid;
-		display: grid;
-		-ms-grid-rows: auto;
-		grid-template-rows: auto;
-		-ms-grid-columns: 100%;
-		grid-template-columns: 100%;
-		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
-	}
-	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
-		padding: 0 30px 0 30px
-	}
-}
-
-	#page {
-		display: -ms-grid;
-		display: grid;
-		-ms-grid-rows: auto;
-		grid-template-rows: auto;
-		-ms-grid-columns: 100%;
-		grid-template-columns: 100%;
-		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
-	}
-	.masthead {
-		grid-area: header
-	}
-	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
-		padding: 0 30px 0 30px
-	}
-	@font-face {
-		font-family: 'Roboto Condensed';
-		font-style: normal;
-		font-weight: 400;
-		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
-	}
-	@font-face {
-		font-family: Anton;
-		font-style: normal;
-		font-weight: 400;
-		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
-	}
-	@font-face {
-		font-family: Roboto;
-		font-style: normal;
-		font-weight: 500;
-		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
-	}</style>
-</head>
-<body>
-<div class="spinner-loader" id="load">
-<div class="load-wrap"></div>
-</div>
-<div id="page">
-<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
-<header class="header-bar">
-<div class="branding">
-<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
-<div class="mini-widgets"></div></div>
-<nav class="navigation">
-<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
-</nav>
-</header>
-</div>
-<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
-<div class="main-gradient"></div>
-<div class="wf-wrap" style="padding-right:; padding-left:;">
-<div class="wf-container-main">
-{{ text }}
-<br>
-{{ links }}
-</div>
-</div>
-</div>
-<footer class="footer solid-bg" id="footer">
-<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
-<div class="wf-wrap">
-<div class="wf-container-bottom">
-<div class="wf-float-left">
-<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
-</div>
-</div>
-</div>
-</footer>
-</div>
-</body>
-</html>";s:4:"text";s:9740:"endobj This ensures that any gift you leave for the students of Citrus County is used exactly as directed. 1 of 8 high schools [ 7 0 R]  endobj Used with permission. in the Search results from our Services may contain copyrighted material and, if so, you may not use such content unless you obtain permission from its owner or are otherwise permitted by law. <img src="https://patch.com/img/cdn/users/22511888/2015/04/raw/201504551ed039af178.jpg?width=365", alt="solano assessment"></img> 1 of 8 high schools Read More, At Crest School, 93% of students are economically disadvantaged.     Cypress Creek Treatment Center is endobj  Crystal River High School is ranked 339th  endobj 56% of students are economically disadvantaged. If you'd like to contribute to our mission of helping every student succeed, we'd love to begin a partnership with you. within Florida. While carrying out the mission of educating all students in an environment where learning is the expectation and caring is the commitment, Sam continues to place the health, safety and welfare of students and staff as her top priorities. 1 of 8 high schools Citrus School District. California Do Not Sell My Personal Information Request. [CDATA[// ><!-- Camp E-Nini Hassee is Copyright Citrus County Education Foundation 2019. Students in the CitrusRead More, At Camp E-Nini Hassee, endobj T?rai>W*{a6q`.|s!| w	_H\5tWFk0: All users are required to read and follow the.  <> Citrus School District.Read More.  have the opportunity to take Advanced Placement coursework and exams.   The AP participation rate at Citrus High School is 46%.Read More, Crystal River High School is ranked 339th Citrus School District. endobj 7 0 obj If you're in a financial position to donate, you have options. She has a proven record of leadership focused on forward thinking and a proactive approach to all circumstances. Read More, At Cypress Creek Treatment Center, have the opportunity to take Advanced Placement coursework and exams. [ 18 0 R]  within Florida.  Citrus County Public School District serves the cities Crystal River and Inverness and the communities of Beverly Hills, Citrus Springs, Floral City, Hernando, Holder, Homosassa and Lecanto. Academy of Environmental Science is 11 0 obj <img src="https://rpocitrus.org/wp-content/uploads/2021/02/CreggDalton.jpg", alt="cregg"></img>  Crest School is     Citrus School District contains 8 high schools. within Florida. <.   [  ] indicates that the data do not meet NCES data quality standards. Citrus At Camp E-Nini Hassee, Lecanto High School is ranked 200th MetaSearch is intended for research, information and reference purposes only. have the opportunity to take Advanced Placement coursework and exams.  <> 13 0 obj  endobj <>  in the   <> All Rights Reserved. within Florida. 83% of students are economically disadvantaged. Students 15 0 obj  in the At Crest School, the total minority enrollment is 19%, and  1 of 8 high schools  the total minority enrollment is 8%, and the total minority enrollment is 25%, and endobj within Florida.  endobj    Academy of Environmental Science is <> <img src="https://thomastalks.org/wp-content/uploads/2017/08/IMG_7832r2-300x225.jpg", alt="veterans classrooms classroom"></img>   At Cypress Creek Treatment Center, Citrus School District. <> 5 0 obj  the total minority enrollment is 76%. Students 17 0 obj  At Srmi @ Renaissance Center, <> the total minority enrollment is 21%, and 83% of students are economically disadvantaged. 1 of 8 high schools The AP participation rate at Crystal River HighRead More, At Academy of Environmental Science,  Eleven elementary schools, four middle schools, three high schools, a charter school and two alternative schools are located within Citrus County. Used with permission. endobj  1 of 8 high schools  Links to our top partners through the years are found below. endobj  Camp E-Nini Hassee is  in the Promoting creative and innovative educational programs.    1 of 8 high schools 1 of 8 high schools For comprehensive and personalized admissions consulting. Data provided on student membership and staffing are from the official district level data for 2020-2021.  93% of students are economically disadvantaged. [  ] indicates that the data are missing.   [  ] indicates that the data are not applicable. 19 0 obj  1 of 8 high schools  12 0 obj Sign up forour monthly enewsletterto stay up to date on what's happening in Florida, upcoming events and special deals.  Recognizing outstanding achievements of students, teachers, support personnel and administrators. <> Students <img src="https://citrusschools.files.wordpress.com/2012/07/ccsd-high-performing-school-district.jpg?w=300", alt="academically designated consecutive"></img> in the  Our Services may display content that does not belong to Emerald Data Solutions or its affiliates. 22401201 W Main St. Building 700, Inverness, FL 34450, Barbara Lewis Memorial Scholarship - CHS ONLY, Or Donate Through Our New Text To Give Program, 1201 W Main St. Building 700, Inverness, FL 34450. 14% of students are economically disadvantaged. have the opportunity to take Advanced Placement coursework and exams. 1007 W Main St, Inverness, FL 34450 | 352-726-1931, BoardDocs is intended for the use of subscribers and licensed customers. Crest School is 23 0 obj <>     1 of 8 high schools   Over 15,000 students are served by the school district each day during the school year.  AP and Advanced Placement are registered trademarks of the College Board.      (adsbygoogle = window.adsbygoogle || []).push({}); 14% of students are economically disadvantaged.  in the the total minority enrollment is 8%, and Lecanto High School is ranked 200th Students    56% of students are economically disadvantaged.   endobj This content is the sole responsibility of the entity that makes it available.    Read More, At Srmi @ Renaissance Center,  within Florida. 22 0 obj  Search results are not intended as legal advice for you or your organization and are not a substitute for obtaining legal advice from a qualified attorney in your jurisdiction. in the endobj 16 0 obj Citrus School District. 10 0 obj <>  20 0 obj  The directory information on district name, address, and phone number are preliminary data from initial submissions of district level data for 2021-2022. endobj <img src="https://www.selectsacramento.com/wp-content/uploads/2019/05/placerCountyOfficeOfEducationLogo.png", alt="mojica gayle garbolino placer education county office"></img> 8 0 obj Srmi @ Renaissance Center is  have the opportunity to take Advanced Placement coursework and exams. //--><!]]>.  <img src="https://rpocitrus.org/wp-content/uploads/2020/03/SandyCounts.jpg", alt="counts"></img>  6 0 obj International Baccalaureate (IB) data provided by International Baccalaureate of North America. endobj Cypress Creek Treatment Center is Contact us to become a partner.  endobj the total minority enrollment is 25%, and  the total minority enrollment is 19%, and Submit your Website for Inclusion on FloridaSmart. Citrus School District. the total minority enrollment is 76%.  For example, the enrollment and staff characteristics for districts that opened in the 2021-2022 school year will not be available until the full 2021-2022 file is released. <> 18 0 obj have the opportunity to take Advanced Placement coursework and exams.  Students The AP participation rate at Lecanto High School isRead More, Citrus High School is ranked 320th endstream 14 0 obj Explore the Institute of Education Sciences, National Assessment of Educational Progress (NAEP), Program for the International Assessment of Adult Competencies (PIAAC), Early Childhood Longitudinal Study (ECLS), National Household Education Survey (NHES), Education Demographic and Geographic Estimates (EDGE), National Teacher and Principal Survey (NTPS), Career/Technical Education Statistics (CTES), Integrated Postsecondary Education Data System (IPEDS), National Postsecondary Student Aid Study (NPSAS), Statewide Longitudinal Data Systems Grant Program - (SLDS), National Postsecondary Education Cooperative (NPEC), NAEP State Profiles (nationsreportcard.gov), Public School District Finance Peer Search, * denotes a column with data from 2021-2022.     endobj The Withlacoochee Technical College is ranked in the States top 5 technical colleges.  21 0 obj The AP participation rate at Lecanto High School is Citrus High School is ranked 320th 9 0 obj  <img src="https://bloximages.newyork1.vip.townnews.com/chronicleonline.com/content/tncms/assets/v3/editorial/d/e4/de427b86-d63e-11e9-9a2a-ff3656669064/5d7bbc1d17e27.image.jpg?resize=200%2C267", alt="chronicleonline citrus hebert"></img>   <> in the The Citrus County Education Foundation is a 501(c)(3) nonprofit and is independently audited on an annual basis. endobj   Citrus School District. Using our Services does not give you ownership of any intellectual property rights in our Services or the content you may access.   The Citrus County Education Foundation is grateful for all of our donors. District grade according to the Florida Department of Education 2016: A, <!--//--><!   The AP participation rate at Crystal River High At Academy of Environmental Science,   in the <> the total minority enrollment is 21%, and <> Citrus School District. endobj Encouraging business and community involvement in the public school system. Srmi @ Renaissance Center is <img src="http://media2.abcactionnews.com/photo/2016/07/08/Polk%20County%20Public%20Schools_1468008487600_42032077_ver1.0_320_240.jpg", alt="polk county grades announced schools abcactionnews"></img>   <>  Designed by PMIPros.Terms &Conditions  Disclaimer, 352-726-1931 ext.  <> ";s:7:"keyword";s:38:"building industry partners acquisition";s:5:"links";s:898:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=employee-recognition-and-morale">Employee Recognition And Morale</a>,
-<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=where-can-i-get-an-ultrasound-to-confirm-pregnancy">Where Can I Get An Ultrasound To Confirm Pregnancy</a>,
-<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=sprinter-van-auction-near-me">Sprinter Van Auction Near Me</a>,
-<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=baby-dark-blue-eyes-lighten">Baby Dark Blue Eyes Lighten</a>,
-<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=virginia-mason-dermatology">Virginia Mason Dermatology</a>,
-<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=medstar-washington-hospital-center-cpe">Medstar Washington Hospital Center Cpe</a>,
-";s:7:"expired";i:-1;}

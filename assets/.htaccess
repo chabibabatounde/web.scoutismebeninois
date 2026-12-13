@@ -1,0 +1,11 @@
+# Sécurité : aucun script ne doit s'exécuter dans le dossier assets/
+# (images, css, js et documents uniquement)
+<FilesMatch "\.(php[0-9]?|phtml|phar|pl|py|cgi|sh)$">
+	<IfModule authz_core_module>
+		Require all denied
+	</IfModule>
+	<IfModule !authz_core_module>
+		Deny from all
+	</IfModule>
+</FilesMatch>
+Options -ExecCGI -Indexes

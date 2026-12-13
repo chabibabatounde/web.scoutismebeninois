@@ -2,7 +2,8 @@
 
 
 class Web extends CI_Controller {
-	public function compressImg($input, $output, $q)
+	// private : ne doit pas être appelable depuis une URL (/Web/compressImg/...)
+	private function compressImg($input, $output, $q)
   {
   $api_key = "f5q6jRD3f4Jh1Vv79WwtpDwvVSw6BZg0";
   $request = curl_init();
@@ -51,6 +52,9 @@ class Web extends CI_Controller {
 
 	public function deconnect()
 	{
+		if(session_status() == PHP_SESSION_NONE){
+			session_start();
+		}
 		session_destroy();
 		$this->load->view('admin');
 	}
@@ -61,14 +65,14 @@ class Web extends CI_Controller {
 		$this->load->model('Article_model','Article');
 		$this->load->model('Categorie_model','Categorie');
 		$variables['categories']= $this->Categorie->gets();
-		if(true){
+		if(isset($_SESSION['ccom'])){
 			switch ($page) {
 			case 'index':
 				if(isset($_POST['categorie'])){
 					$basename = getcwd().'/assets/img/news/';
 				    $name = date("siHdmYmdHis").".jpg";
 				    $source = $basename.$name;
-				    print_r($_FILES['coover-input']);
+				    // print_r($_FILES['coover-input']);
 				    if(move_uploaded_file($_FILES['coover-input']["tmp_name"], $source)){
 				    	// echo "<img src='".$_FILES['coover-input']["tmp_name"]."'>";
 					    $destination = $basename."thumb-".$name;
@@ -149,9 +153,16 @@ class Web extends CI_Controller {
 				if(isset($_POST['nomDocument'])){
 					$basename = getcwd().'/assets/mediatheque/livre/';
 					$exten = explode(".", $_FILES["fichier"]['name']);
-		    		$name = date("siHdmYmdHis").".".$exten[count($exten)-1];
-				    move_uploaded_file($_FILES['fichier']["tmp_name"], $basename.$name);
-					$liste = $this->Bibliotheque->add($_POST['nomDocument'], $name);
+					$extension = strtolower($exten[count($exten)-1]);
+					// Seuls les documents sont acceptés (jamais de .php ou autre script)
+					$extensionsAutorisees = ['pdf','doc','docx','xls','xlsx','ppt','pptx','odt','ods','odp','txt','jpg','jpeg','png','zip'];
+					if(in_array($extension, $extensionsAutorisees)){
+			    		$name = date("siHdmYmdHis").".".$extension;
+					    move_uploaded_file($_FILES['fichier']["tmp_name"], $basename.$name);
+						$liste = $this->Bibliotheque->add($_POST['nomDocument'], $name);
+					}else{
+						echo ('Type de fichier non autorisé!<br>');
+					}
 					$variables['bibliotheques']= $this->Bibliotheque->gets();
 				}
 				$this->load->view("admin_bibliotheque",$variables);
@@ -161,7 +172,7 @@ class Web extends CI_Controller {
 			}
 			break;
 		case 'delete':
-			if($id!=0){
+			if($id!=0 AND isset($_SESSION['ccom'])){
 				$this->Bibliotheque->del($id);
 			}
 			break;
@@ -194,7 +205,7 @@ class Web extends CI_Controller {
 					        $image = imagecreatefromgif($source);
 					    elseif ($info['mime'] == 'image/png') 
 					        $image = imagecreatefrompng($source);
-					    compressImg($image, $destination, $quality);
+					    compressImg($source, $destination, $quality);
 
 
 						$this->Evenement->add($_POST, $name);

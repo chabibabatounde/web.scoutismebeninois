@@ -38,6 +38,9 @@ class Finances extends CI_Controller {
 
 	public function deconnect()
 	{
+		if(session_status() == PHP_SESSION_NONE){
+			session_start();
+		}
 		session_destroy();
 		$url = lien("Finances","login");
 		header('Location:'.$url);

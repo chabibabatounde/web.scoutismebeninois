@@ -3,6 +3,10 @@ if ( ! defined('BASEPATH')) exit('No direct script access allowed');
 
 if ( ! function_exists('initSession')){
 	function initSession($titre, $sessionImage=''){
+	// Démarre la session PHP (sans cela $_SESSION n'est jamais conservé d'une page à l'autre)
+	if(session_status() == PHP_SESSION_NONE){
+		session_start();
+	}
 	$reponse = array(
 		'titrePage'=>$titre,
 		'sessionImage'=>img_url($sessionImage),

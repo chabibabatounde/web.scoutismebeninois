@@ -7,7 +7,7 @@ from mysql.connector import Error
 DB_CONFIG = {
     'host': 'localhost',         # Remplacez par votre hôte MySQL
     'user': 'scoutismebeninois', # Remplacez par votre utilisateur MySQL
-    'password': 'aobpl?vhsdc1jrtz', # Remplacez par votre mot de passe MySQL
+    'password': os.environ.get('DB_PASSWORD', ''), # Mot de passe lu dans la variable d'environnement DB_PASSWORD (ne jamais l'écrire ici)
     'database': 'scoutismebeninois_db' # Remplacez par le nom de votre base de données
 }
 DESTINATION_FOLDER = "/home/scoutismebeninois/htdocs/assets/recovery"  # Dossier où les pièces jointes seront déplacées

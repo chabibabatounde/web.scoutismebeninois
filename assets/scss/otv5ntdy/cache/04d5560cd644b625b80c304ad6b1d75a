@@ -1,361 +1,0 @@
-a:5:{s:8:"template";s:8901:"<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" name="viewport">
-<title>{{ keyword }}</title>
-<link href="//fonts.googleapis.com/css?family=Roboto%3A400%2C500%2C600%2C700%7CRoboto+Condensed%3A400%2C600%2C700%7CRaleway%3A400%2C600%2C700&amp;ver=8.0.0" id="dt-web-fonts-css" media="all" rel="stylesheet" type="text/css">
-<style rel="stylesheet" type="text/css">@charset "utf-8";
-.has-drop-cap:not(:focus):first-letter {
-	float: left;
-	font-size: 8.4em;
-	line-height: .68;
-	font-weight: 100;
-	margin: .05em .1em 0 0;
-	text-transform: uppercase;
-	font-style: normal
-}
-
-.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):hover {
-	background-color: #fff;
-	color: #191e23;
-	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
-}
-
-.wc-block-product-categories__button:not(:disabled):not([aria-disabled=true]):active {
-	outline: 0;
-	background-color: #fff;
-	color: #191e23;
-	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
-}
-
-.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):hover {
-	background-color: #fff;
-	color: #191e23;
-	box-shadow: inset 0 0 0 1px #e2e4e7, inset 0 0 0 2px #fff, 0 1px 1px rgba(25, 30, 35, .2)
-}
-
-.wc-block-product-search .wc-block-product-search__button:not(:disabled):not([aria-disabled=true]):active {
-	outline: 0;
-	background-color: #fff;
-	color: #191e23;
-	box-shadow: inset 0 0 0 1px #ccd0d4, inset 0 0 0 2px #fff
-}
-
-.masthead {
-	-ms-grid-column: 1;
-	-ms-grid-row: 1;
-	grid-area: header
-}
-
-#main {
-	-ms-grid-column: 1
-}
-
-#main {
-	-ms-grid-row: 5;
-	grid-area: main
-}
-
-.footer {
-	-ms-grid-column: 1
-}
-
-.footer {
-	-ms-grid-row: 6;
-	grid-area: footer
-}
-
-.wf-wrap {
-	-webkit-box-sizing: border-box;
-	box-sizing: border-box
-}
-
-.wf-float-left {
-	float: left
-}
-
-.wf-wrap {
-	max-width: 100%;
-	padding: 0 44px;
-	margin: 0 auto
-}
-
-.mini-widgets {
-	-webkit-flex-grow: 1;
-	-moz-flex-grow: 1;
-	-ms-flex-positive: 1;
-	-ms-flex-grow: 1;
-	flex-grow: 1
-}
-
-.classic-header.left .main-nav {
-	-webkit-flex-grow: 1;
-	-moz-flex-grow: 1;
-	-ms-flex-positive: 1;
-	-ms-flex-grow: 1;
-	flex-grow: 1
-}
-
-.classic-header.left .main-nav {
-	-webkit-justify-content: flex-start;
-	-moz-justify-content: flex-start;
-	-ms-flex-pack: flex-start;
-	-ms-justify-content: flex-start;
-	justify-content: flex-start;
-	-ms-flex-pack: start
-}
-
-body,
-html {
-	font: normal 15px/27px Roboto, Helvetica, Arial, Verdana, sans-serif;
-	word-spacing: normal;
-	color: #85868c
-}
-
-#main .wf-wrap {
-	padding: 0 70px 0 0
-}
-
-#footer .wf-wrap {
-	padding: 0 25px 0 0
-}
-
-a,
-a:hover {
-	color: #2cd3b4
-}
-
-#bottom-bar>.wf-wrap,
-#main>.wf-wrap {
-	width: 1300px
-}
-
-#main {
-	padding: 70px 0 0 0
-}
-
-#main>.wf-wrap {
-	padding: 0 70px 0 0
-}
-
-body {
-	background: #fff;
-	background-size: auto
-}
-
-#page {
-	background: #fff none repeat center top;
-	background-size: auto
-}
-
-.dt-mobile-header .soc-ico a:not(:hover) .soc-font-icon,
-.masthead .mini-widgets .soc-ico a:not(:hover) .soc-font-icon,
-.masthead .mobile-mini-widgets .soc-ico a:not(:hover) .soc-font-icon {
-	color: #2cd3b4;
-	color: #fff!important;
-	background: 0 0!important
-}
-
-.header-elements-button-1:not(:hover) i {
-	color: #fff
-}
-
-.main-nav>li>a {
-	margin: 20px 0 20px 0;
-	padding: 5px 30px 5px 0
-}
-
-.main-nav>li>a .menu-text {
-	font: normal bold 16px/20px Raleway, Helvetica, Arial, Verdana, sans-serif;
-	text-transform: uppercase
-}
-
-.main-nav>li:not(.wpml-ls-item)>a .menu-text {
-	color: #333
-}
-
-.main-nav>li:not(.wpml-ls-item)>a {
-	color: #333
-}
-
-.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover .menu-text {
-	color: #2cd3b4
-}
-
-.main-nav>li:not(.act):not(.wpml-ls-item)>a:hover {
-	color: #2cd3b4
-}
-
-.upwards-line>li .soc-ico a:not(:hover) .soc-font-icon {
-	color: #85868c
-}
-
-.sidebar .soc-ico a:not(:hover) .soc-font-icon,
-.sidebar-content .soc-ico a:not(:hover) .soc-font-icon {
-	color: #85868c
-}
-
-.footer .soc-ico a:not(:hover) .soc-font-icon {
-	color: #85868c
-}
-
-.dt-arrow-border-on .owl-carousel .owl-nav a:not(:hover):before {
-	border-color: #2cd3b4
-}
-
-#footer.solid-bg {
-	background: #1a1c20 none repeat center top
-}
-
-#footer #bottom-bar>.wf-wrap {
-	padding: 0 25px 0 0
-}
-
-#bottom-bar.solid-bg {
-	background: rgba(255, 255, 255, .06) none repeat center top
-}
-
-.wf-container-bottom {
-	border-top: 1px solid rgba(255, 255, 255, .06)
-}
-
-.wf-container-bottom {
-	padding: 10px 0 10px 0;
-	min-height: 60px
-}
-
-#bottom-bar {
-	font-size: 13px;
-	line-height: 23px;
-	color: #fff
-}
-
-
-.masthead:not(.side-header):not(.side-header-menu-icon) .header-bar {
-	max-width: calc(1300px - 30px - 30px);
-	margin: 0 auto
-}
-
-.masthead:not(.side-header):not(.mixed-header) .header-bar {
-	min-height: 170px
-}
-
-.classic-header .branding .mini-widgets {
-	padding: 0 0 0 30px
-}
-
-.classic-header .branding .mini-widgets:last-child {
-	padding: 0
-}
-
-.classic-header .navigation {
-	margin: -22px 0 0 0
-}
-
-.sidebar-content:not(.mega-menu-widgets) .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
-	color: #333!important
-}
-
-.footer .widget:not(.widget_icl_lang_sel_widget) ul.product_list_widget li a:not(:hover) {
-	color: #fff!important
-}
-
-.woocommerce-cart-wrap .update-cart-button input[type=submit]:not(:disabled):hover {
-	opacity: .7
-}
-
-@media screen and (min-width:1151px) {
-	#page {
-		display: -ms-grid;
-		display: grid;
-		-ms-grid-rows: auto;
-		grid-template-rows: auto;
-		-ms-grid-columns: 100%;
-		grid-template-columns: 100%;
-		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
-	}
-	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
-		padding: 0 30px 0 30px
-	}
-}
-
-	#page {
-		display: -ms-grid;
-		display: grid;
-		-ms-grid-rows: auto;
-		grid-template-rows: auto;
-		-ms-grid-columns: 100%;
-		grid-template-columns: 100%;
-		grid-template-areas: "header" "slider" "title" "fancyheader" "checkout" "main" "footer"
-	}
-	.masthead {
-		grid-area: header
-	}
-	.masthead:not(.side-header):not(.side-header-v-stroke):not(.side-header-menu-icon) {
-		padding: 0 30px 0 30px
-	}
-	@font-face {
-		font-family: 'Roboto Condensed';
-		font-style: normal;
-		font-weight: 400;
-		src: local('Roboto Condensed'), local('RobotoCondensed-Regular'), url(https://fonts.gstatic.com/s/robotocondensed/v18/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7CA.ttf) format('truetype')
-	}
-	@font-face {
-		font-family: Anton;
-		font-style: normal;
-		font-weight: 400;
-		src: local('Anton Regular'), local('Anton-Regular'), url(http://fonts.gstatic.com/s/anton/v11/1Ptgg87LROyAm3Kz-Co.ttf) format('truetype')
-	}
-	@font-face {
-		font-family: Roboto;
-		font-style: normal;
-		font-weight: 500;
-		src: local('Roboto Medium'), local('Roboto-Medium'), url(http://fonts.gstatic.com/s/roboto/v20/KFOlCnqEu92Fr1MmEU9fBBc9.ttf) format('truetype')
-	}</style>
-</head>
-<body>
-<div class="spinner-loader" id="load">
-<div class="load-wrap"></div>
-</div>
-<div id="page">
-<div class="masthead classic-header left widgets full-height surround shadow-decoration small-mobile-menu-icon dt-parent-menu-clickable show-device-logo show-mobile-logo" role="banner">
-<header class="header-bar">
-<div class="branding">
-<h1 class="assistive-text" id="site-title">{{ keyword }}</h1>
-<div class="mini-widgets"></div></div>
-<nav class="navigation">
-<ul class="main-nav underline-decoration upwards-line level-arrows-on" id="primary-menu" role="navigation"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-1002 first"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 0 }}"><span class="menu-item-text"><span class="menu-text">Home</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-999"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 1 }}"><span class="menu-item-text"><span class="menu-text">Q &amp; A</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-996"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 2 }}"><span class="menu-item-text"><span class="menu-text">Blog</span></span></a></li> <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-997"><a data-level="1" href="{{ KEYWORDBYINDEX-ANCHOR 3 }}"><span class="menu-item-text"><span class="menu-text">Contact</span></span></a></li> </ul>
-</nav>
-</header>
-</div>
-<div class="sidebar-none sidebar-divider-off" id="main" style="padding-top:; padding-bottom:;">
-<div class="main-gradient"></div>
-<div class="wf-wrap" style="padding-right:; padding-left:;">
-<div class="wf-container-main">
-{{ text }}
-<br>
-{{ links }}
-</div>
-</div>
-</div>
-<footer class="footer solid-bg" id="footer">
-<div class="solid-bg logo-left" id="bottom-bar" role="contentinfo">
-<div class="wf-wrap">
-<div class="wf-container-bottom">
-<div class="wf-float-left">
-<i class="fa fa-copyright"></i>{{ keyword }} 2021</div>
-</div>
-</div>
-</div>
-</footer>
-</div>
-</body>
-</html>";s:4:"text";s:16707:"RRgrGG/dk8+CxjkG2p0O1FWW+UPLXm3T7u5vNTg8uWV1POqzT6PYTJJc2kaURZHeVGSQHpX1FA7Y   0000025688 00000 n           59RkKOskcJ1G+EKyLI0ocRiYKTyboagAAAADFWrvyNoN2YmuH1B2hQxRsNT1FDwbqCUuF5VoKk7n bSc;6P 5)H7p6.OaWUN+"k|d!-zUtsB}JZ%&$}d"Y/b)FNG4CMNR$r6JR"KfVxXzv5j                                   False lPoyu5k4vcnkwXiVJ2VRPkX8uNYlm1DzTomoxNZ6pFNDo4tZJtP9CCWdyVj9exk4AKaqyRfaJp/M It is equipped with the new generation of the Datalogic Star Cordless System wireless radio system that further enhances the outstanding features of versatility, ease of use and range range. ow/MyFaseACiJV24gVJ71Jy91amF88vXk2nRqypQr6xZT8PPqCP5qde2KrivnVuQL6eg9EcWT1i3           %%EOF  0000017401 00000 n ofYxVPPK+rwxeYjb6V5c8z6bELhbe7kbStKs7OT45f3skgjjmkjZ5S5ZDUdduTclXq2KuxV4Nfa9 8brKPq8aoDLJ6oqiL16qdlXoP5fXNra28WkJdajclIz6Kz6HPpFpHGlFUIDaW8atQVI57mvFVWiq UWdpLx7lNNnZnke4r8HHS5PTkCOUWksnQN8IZjiqBOh3NjErWmisrXgChItOnX0YObUWRo9A5s6G 0000026015 00000 n The Zebra ZT411 is a versatile model thanks to its different versions with up to three levels of resolution and two different print widths. 0000274322 00000 n 0000122858 00000 n  0000045768 00000 n Free shipping Over 250. 0000008405 00000 n AAIRAQMRAf/EAaIAAAAHAQEBAQEAAAAAAAAAAAQFAwIGAQAHCAkKCwEAAgIDAQEBAQEAAAAAAAAA r8hX7QI9On04qp20HnlVU3FxYSOrLy4iRVZCQGqONQQu60PXrttiqd2v1r6tF9b4fWuC+v6VfT50 0000015741 00000 n                                                                                                                xmp.did:341ee1a2-997d-4286-8890-5a242a8b4a06 pvToN+2KpJc+e4ogoW2hEhVucct/ZIQ4VWQCkr1V+WzdfEUxVbF5+hR40v7RLUyGQAC7tmoI3VOR 4u/FKKs+8uWOuWOmJba1qi6xeoTW+W3W1LKTUBo0d1qOlRT5Yqkf5ixWslnaCW21C4mRpJLU6bZ2 87X2q+dJrnU2h8qNq6213qSade+jcXHNmuXE3qiCZEWkXwqjJ8RHUnbG0Uhbi885W19cRp5Svpoo WVctAxeF45ZIXViKEhomRuh8cVW2Gj2Fg8j2qupl+2GllkXqW+FXZgu7E7YqjcVS+fQdOnnad/XE YqoRefPI8tr9bi8w6bJaczH9YW8gMfNQWK8w/GvEVxVSj/MX8vpATH5n0lwFMhIvrY/AG4lvt/Z5                   xmp.iid:229e2cc7-93f5-4f2b-bf74-9af4deeff857 QL+JFMCXiGqXMl5OGVCkCGiqevxUqT74Uvsn/nHSPj+VOmyf7+munH/SQ6/8a4AgvS8KHYq7FXYq 0000018557 00000 n 0000036389 00000 n RG0iYwDgQqgn+8+IhqsR0p3xVTXy95tSCYJ5mb6xKBSZrSJwrgRgsqFqAHg3wj+b2xVU/QfmwCML +JacVf4U4Go+zT375vuw5Ayyb8W4vaunTc205ej2DOgaXYq7FXYq7FXYq8aTX9Daecv5H024t5dS 0000005434 00000 n 0 %%EOF endstreamendobj48 0 obj<>endobj49 0 obj<>stream GklaJcRSW8goaHlHKqOOncb9tsVef/mDpwu9UmhaOaksUYWSLTZL5WRtp4XePTbgokionIi5rsNl 0000022208 00000 n              rm/l1W9Frp8Op3z27Pp1CkbXglaWK/fTLsBtmkJEh+zX4QpKqrdQhaaee/0Z9It30KOOeO4uLCa4 0000013855 00000 n 4D31ZJJAihAycuScmXYkqoaLzL5Ysjph1DQ9Oa1msp5jeQafpUvpxh5hNCyQzt/dI9XCGrb1QfEM           0000039588 00000 n 0000005386 00000 n 0000167495 00000 n Jh8LsZgA5Yn4NqrzVR8H5ra3Naw6jBNbTQyrz9KUafap6COgkkHPVH+JQ3E1mHFiKp1xVGax+Y2r : power supply, power cord (EU), fits for: EDA50, EDA51, EDA70, Power supply cord UK, 2.5 mPower supply cord EU, 2.5 m, black, UK, C13, Honeywell USB power supplyUSB power supply, 5 V, 2 A, incl: plugs (US, UK, EU, AU), order separately: USB connection cable, fits for: EDA50, EDA51, EDA50hc, CN80, Honeywell battery charging station, 4 slotsBattery charging station, 4 slots, incl.                   MyriadPro-Regular <img src="https://www.posnet.com.pl/files/products_gallery/349/frontend/honeywell-sp51-08.png", alt="scanpal eda51 honeywell posnet"></img>                                                                                                      0000001567 00000 n hb``b``f`e`ab@ !	K 2 _ew"&.li lR@Z"]l_6T800W6p=c0AsJ/~&"30\` s"?w 0cR.XPm f`3p  c1i 0000029764 00000 n : power supply, power cord, fits for: EDA50, EDA51, Honeywell battery charging station, 4 slots, Battery charging station, 4 slots, incl. GkljZHnI+GqlRVWVRB8k6lZailtL5aebTQiE6uZ4kvJLlZTLaqsbamkRMMkh5MxJcjpiqYw6P5w5                 0000005733 00000 n 0000032598 00000 n 0000016912 00000 n brk0BuJtJuovSRNx/pP2zw4nYYq3bjS9Ut9Sl0ix9VIo2tDHaW0920c5SgR4X0ZSEZYY6UIC8FU0 iN$(VGA>!/'8blN$ i 0000042886 00000 n 0000048750 00000 n              0000097344 00000 n 0000007999 00000 n VuayLaQBgw/aBCVrt1xVOsVdirsVSzUvK/lrVGZ9T0mzvmdlZjc28U1WVeKn41bcLtiqEj/L/wAh ldNiiV4JmZ5aRpoUv7wLFGOLlWPT4dqqs08srqfCS80nylplhJEpgilneewuHH7unNf0bHxV4kQn 0000004414 00000 n 0000005948 00000 n                 %PDF-1.7% 7FXjM8ttZvq3r3c31Wzu7mVFa5t7WD1jcLInqousW7Oy8l4eqIwUA+EE1ZVA3A0VNJMH1vTiXje0 0000009807 00000 n 'g/' 4zcKiNcRRszBC9fsl0iZlqrBW4itMy9Pq8WcE45CVc6NsZRI5o7Mhi7FXYq7FXYq7FXk8mmeaLnU 67pms6Zolha3V62pRi+kbVWuLi4jgWF2MJCxQvHK3osAqxyVqGXny44pZXpvm38w9au7IWOiW2mW : power suppy, power cord (UK), fits for: EDA51, Honeywell charging station, 4 slotsCharging station, 4 slots, incl.                                                                                                      uI9ZUUsCATTFVS7/AOcivI9pcX8NxaX6pp7TRSzKLV1aWA3AEYVLhpEeT6nJwEirtQmgZSVWReWf 0000100996 00000 n V81/n9b3Nx5/ubGOz+uxz6Xby+mBV0kluPRWVAN+fKFUFOzEdzgMSeSeIAbvH28t331EagLaX9Hi           JJJ9zIqSTTR8lkLqnIsin7L/AA1KjFXtekXFxcaXaT3LQtcywo8zWxYwlyoLenzAbjXpy3xViv5n 0000039174 00000 n Ii58ked5jLFp+nzaVbtFBMt7bpZySPLbyUjhW2n1GZAAgR+bT9jUGoAbWmTPL+acOmmztLe9FA0c                                                                                                      0000032068 00000 n 0000041870 00000 n                   xmp.iid:341ee1a2-997d-4286-8890-5a242a8b4a06 startxref 0000097508 00000 n FXYq7FXYq7FXYq7FXYq7FXYq7FXYq7FXYq7FXYq7FXYq7FXYq7FXYq7FXYq7FXYq8ol/LmSznvJL H\n@C_Ow,KH>aEZcoSSVZ$f?Jv.,8.1++rkwOY%V._^|Y}}Oar}k>g^4. 0000005631 00000 n /Sn9SnN5w8qwmMPq1oTNKsEapMjkyueKrRCx3O2JzQHUMo9m6iV1jlsL5EbD3pvljhOxV2KuxV2K With a fast Qualcomm Snapdragon SDM450 processor and robust wireless connectivity, your workers can access crucial business apps and information when they need it  and provide the best possible service View moreto your customers.Key Features:  Investment Protection and Lower TCO Intuitive, Easy to Use Design Easy Data Capture with Integrated ScannerWhats in the box: Mobile computer, battery, USB charger; Warranty: 1 year;ROW EDA51,WAN,3601,13M,2/16G,O-GMS, Honeywell hand strapHand strap, fits for: EDA51, Honeywell spare batterySpare battery, 3.8 V, 4000 mAh, fits for: EDA50, EDA51, EDA70, EDA71, IH40, Honeywell charging station, USBCharging station, USB (Micro), order separately: power supply, connection cable, fits for: EDA50, EDA51, Honeywell pistol gripPistol grip, fits for: EDA51, Honeywell screen protector, pack of 10Screen protector, pack of 10, fits for: EDA51, Honeywell charging stationCharging station, 1x device slot, 1x spare battery slot, incl. <img src="https://www.netnest.com.au/Content/images/MediumImages/EDA50-HB-R.png", alt=""></img> 0000152452 00000 n 0000005990 00000 n                 0000015482 00000 n /JpUCu+Ks0uh/oMolo37phIaEKfh325Db/ZfTirAYWWxhMyRm0heAQ20cl5wMfwVCEm+T7XFQlCS 0000012165 00000 n 0000039695 00000 n 8r/PGneZLHVrvz/fana2k8ryabcRSiKaGUELE4S5EZZORIcxnenw7Yqym70fzfJe3L23mBYbSYkw                                                                                                      0000031881 00000 n 0000003885 00000 n 0000015105 00000 n ViCqmOgRa5o815J5Y0qe2vZm5tbXVvcxW4ITgrpGdJR4hIsLUUTcezNy41VZpdec/N9vdrB9RikK HL02hvJ123JLBa4qyjTfKVhdQpqV/b39hq13biO7g/S19K0PJg7RJKk4Wiv0ZKfR0xVEx+R/LaXV 0000008666 00000 n 0000010795 00000 n ek3BXGzcWp2pXFWRC4gYSESIRCSspDD4CBUhvCgNd8VXgg9DXFXYq7FXYq7FXYq7FXYq7FXYq7FX r6zvLC8upEkupbQpfmBxbSTB0QelqwlKuuw5BVB4rRRUhVStNH/MGRYhKL2cxSAXq+uI2WWRW5LH AoqojUZTt8dBT4lUc35b68I5kuYdKuUEKK0Uz2KRqnqI5QKmjKUHGLjzqa8R8KniUVRd1+WlzfX9 All prices are quoted excluding VAT. 0000005006 00000 n FDrGzEoshUlWferEd/Hriqd4q8r8nflz5u0nzrLqV9dRyWql2a7DktPzIP2KgqT35bDtXFXqmKpR IxV4J+e4uYfNUN9aWnqXkCUtruCZ47lGZEBWixycVYGgP7VWFNhnIdqmJ1UoSlUTGNggGJ+rzG/3                    2018-10-08T07:51:46-05:00 0000032804 00000 n                                   saved                                                                                                      j28VzdSX5uXVhLyJjilSOIB0AWoZd6npT4lU+mn8/vND6NnpVvCGP1gvdXM7FKHjwAt4ADWla1/D bSK9hpupqLgrGLR5pLiNEC+oylDrsUKL0QUAA4kbqwxVBN5H813iyQXK6jFyknijlkuJp4VjDo8c The Zebra TC26 offers a rugged design that delivers reliable operation, day in and day out.  2022 LOGISCENTER  All rights reserved, to your customers.Key Features:  Investment Protection and Lower TCO Intuitive, Easy to Use Design Easy Data Capture with Integrated ScannerWhats in the box: Mobile computer, battery, USB charger; Warranty: 1 year;ROW EDA51,WAN,3601,13M,2/16G,O-GMS, Spare battery, 3.8 V, 4000 mAh, fits for: EDA50, EDA51, EDA70, EDA71, IH40, Charging station, USB (Micro), order separately: power supply, connection cable, fits for: EDA50, EDA51, Screen protector, pack of 10, fits for: EDA51, Charging station, 1x device slot, 1x spare battery slot, incl. It stands out with its ease of use thanks to its touch screen. VWay+XvzTutPe0k1lLL0l428tvcpJNLxrx9aV9PQqfhSrIN/i26DFWZaFb6lbaLY2+pzi51GKCNL aj3RRdhJJ6XpvvVy3IEhhx/xUy1X5UD914hPfLhoeVAb++4+57DlrgOxV5VfeW/MF1qV2JPKtibS  Va31BJCqozKF5U3qQSMVdD5D8wWuoW19aatbJOkvK4ka3u3PpsvxBFlvZUr9pE5g8ENF6Hkqnzaf toXTUL/9ISkqUl9FYOICKpHFCQauC3007YqjcVdirsVdirsVdirsVefN+e/5bQXN/bahqEmn3Gm3     sunW80FzfCV+Fnbw2TGSIAMyMH1VSJY14ts32XB4deKrOdSW6aOMW7XCMW+Jrb6vyAoT8X1gFadv                Cyan 0000045426 00000 n POWERSCAN PM9500 Barcode ReaderThe Datalogic PowerScan PM9500 is a robust wireless industrial reader ideal for harsh environments. Images are not binding and may not correspond to the product described. <img src="https://www.netnest.com.au/Content/images/MediumImages/MCHWEDA50CB0.png", alt="honeywell eda50 eda51 charge slots netnest"></img> AoFABsABirsVdirsVdiqUS+T/KUzzPNolhI9w/qXDPawsZHqTyclfiapJqcVWR+SfJkUolj0DTkl h3+jFUnVtQjaK5M+ovbSI0nxSadxjAAkA2pzDKGHLkadf8oKtOupc0kM+qSoGYLIJNNRFcoUCcV4 0000097657 00000 n                                                                                                      0000006608 00000 n           This rugged mobile device helps businesses automate work in indoor or outdoor warehouses, distribution centers and retail backrooms.                                     <img src="https://www.netnest.com.au/Content/images/MediumImages/Honeywell_Service.png", alt=""></img> 0000114369 00000 n 4mg30+6InnWOSN5gonWVop/XcOQxKfCwO/HG1pH/AOIrFxBN+hr23GrwwWguRY3DBJI0g4fCNQWR HONEYWELL EDA52The EDA52 mobile terminal from the renowned Honeywell brand provides reliable and secure connectivity between frontline workers and back-end commercial systems. HUpI6GVYmES8f8qtJB6Ta0znyv8AnZZny/HHf6TqU+s2jpaT6dbIbm8PWNZHE31cs7PGwZU5EdT3 9o81u13asmrWyTSVkktecjmRqlOR4Xs0f2n4nly5MPYUVTDzZJOv1KOBW5yO4aRZfRKLw3bkXi8a SVHf63LC8+nlCgkkCfWFTRg4QEOwZnZuSU5faOKpbYeTvL9pNWzvdDuJitbcy3Om80u/Q9QBTFpq !&?"fl=sj&5	c5i0aqkeOUB_up-\H`(bWS)N0:],;A@hp+V4\Q&#{B k^#cxE(i\~=$hIvK9TK"h u'i-|p$>]m^9c*Vn{J9FYnV9V.>M&5nN{aU,rBo?&O+dAB>xIG^B[                             HoneywellSans-Book.otf                   MyriadPro-Regular.otf You must have JavaScript enabled in your browser to utilize the functionality of this website. n&3Dvdha}"Sv]3Pm>jBVGoDgyzhZ^A'V4EDhvy;VHeA9\) o-Ix. Equipped with Qualcomm Snapdragon octa-core 2.0 GHz processor and robust wireless connectivity via NFC, Wi-Fi 5, Bluetooth 5.1 and 4G LTE communication. 0000009709 00000 n <img src="https://www.netnest.com.au/Content/images/50141383-001.jpg", alt="honeywell adaptor jack audio netnest alert request email"></img> 0000010165 00000 n 0000002638 00000 n tDYW1zNNZ+gIpba4+q28gi+GMXN0uozSykQUqogA9qFSFULaD83KRrD5cIi9Yx3UbaxLeTQFTExf 0000026042 00000 n /dVkIo4J6b1xpNs70ryQmkiOLTtXvLWyiLGKwgisIrdebKzfBHapyPw0qxJ3O9d8VRtnoN/b6kLy                   Honeywell Sans 0000040348 00000 n <img src="https://www.netnest.com.au/Content/images/MediumImages/50141384-001.png", alt="eda51 psu ad8 gms netnest nfc"></img> TXb1Y5Oxp8sjHsPEDZ3+FfdS+KWbeVfJ2m+W45Esmd/UjiiZpCWYiJpGDMzFmLEzNXfwAApmT2d2              obHwFMHR4SNCFVJicvEzJDRDghaSUyWiY7LCB3PSNeJEgxdUkwgJChgZJjZFGidkdFU38qOzwygp S4lZZRpWlyF1d1DSky6kWaWRR9tlGw3QkgBVGN5V1W2nA0/QLC0IjVJZrbSbBI5QXjBRv9yKSgJR It stands out with its ease of use thanks to its touch screen. e4t7y0uLOO2n1O4QycGimurxCZEWilq2rVjO/wBkcSe9NgqnnlnRoY7x7mO61gegSjW+oSN6Ujsv 391 0 obj<>stream                             Centimeters          Adobe Illustrator CC 23.0 (Macintosh)                   Extrabold 0000082471 00000 n endstreamendobj3 0 obj<>endobj5 0 obj<>/Resources<>/Font<>/ProcSet[/PDF/Text/ImageC]/Properties<>/XObject<>>>/Thumb 21 0 R/TrimBox[0.0 0.0 595.276 841.89]/Type/Page>>endobj14 0 obj<>/Resources<>/Font<>/ProcSet[/PDF/Text]/Properties<>>>/Thumb 24 0 R/TrimBox[0.0 0.0 595.276 841.89]/Type/Page>>endobj22 0 obj<>stream             xmp.iid:ead25abd-f445-4344-9842-fee8c340f090 6cGADSU6E8tqU+IKoe6/MnzJEltOmgqbeWQI54ayW+Jfg2/RSlQWZQGo1TsB1IVZF5d83Qapbwep Honeywell EDA61K Mobile ComputingThe EDA61K is a Honeywell business PDA designed for small and medium businesses to perform work in lightweight warehouse, distribution center and retail applications. 0000028089 00000 n 0000001850 00000 n ksTLLq8kLsVt3IpG0bufsE8uXagyzDg4CTZN97hdo9qHVRhHghAQ4q4RX1V+pkZTzdHJKUe0lh5F <img src="https://www.posnet.com.pl/files/products_gallery/349/frontend/honeywell-sp51-06.png", alt="honeywell scanpal eda51"></img>             xmp.did:F17AF300992EE711944B9FC20BA92718                 tJIllWIiSGaWQFy8kXwsJqCnLodulQUh4+3kr8/tKsrrSYLXVHtRIwls7dJ3hkkPwM/Ix+lKCu1Q 8x%nU,w	dz=;HFA#SIZS>8p0se8xSCC+b5:Ww\h.2p @\.PAz$4D!}teTBruTDa;_&YkeR5'Q0BB67=!D~oRbHBXSf*eZ; LNN?s&. 309 83 0000002571 00000 n 3oCNqUJZaMqjYvLMnozWzeW7EipkaabTrCk0j80lLLHd05OgpyK9HFa/EAqlR0TzJHdR/VfKGnQf                   Adobe Illustrator CC 23.0 (Macintosh) UlncRzwSsQ0Ugi9Q+isoSN3NFMnEnrSmKpVN/wA5NflVHLeKt3cSw20ZeC4SH4LlxGshiiUsJFb4 UQfWxG3perxDGP1KcefHela0wq+r/wDnHn/yT3l89yLon/pMmxCC9FxV2KuxV2KuxV5bZeX9astT H\n0E 0000004061 00000 n startxref y4Ty/wCVhLcev61w9krFyyqQ0jFDUiYMX5VrQd8VTvQPKXl7Tpra4l0fR7TWI/Ua0msbaKJ1RkCy hGUgPxbdhwSyGo8PxlGP2yIDANPm/OS7s7hYNX1gtEDA095oek27iY8eUiCS/t1dVKnhxBXfcvTK mhAlCr6wTTQkcfpws3GNVaJyRtuSqnelXHk670+yubLU7+9vharcLY6dp2kNKVtJAq+lCbBJCqSq iAQ5HxsGbYv4qMVWS6XplqhuJjHDFGQ7SOzqgIYMCayU+0Biq5tK068ihkAjliUVhdC3GjMHqCr0 0000002746 00000 n The EDA52 mobile terminal from the renowned Honeywell brand provides reliable and secure connectivity between frontline workers and back-end commercial systems. %%EOF 0000014678 00000 n                                                                                                      0000004970 00000 n Fi0heWOFgSGAoNsVZDiry78wfJfmXVtelutPs/Xgb0KP6kSfYK8tndTtTFWZeQtLv9K8o6dp9/F6 kSh3VgqdfhJbsNhiqeW0sksKySQvbua1hkKFhQ03MbOv3HFVTFXYq7FXYq8KGgG8u9QttQgTVLa5 0000003774 00000 n The Zebra TC26 offers a rugged design that delivers reliable operation, day in and day out. \c 0000015561 00000 n             21.000014 1CCSRYp/q0wRpEDXGtOpcGFql3YbH+Vgyqy5RNOis9O0XUbbTNDtovRF1HqUcc8iTRtJFKrDVE+A endstreamendobj31 0 obj<>>>endobj32 0 obj<>endobj33 0 obj</LastModified/NumberofPages 1/OriginalDocumentID/PageTransformationMatrixList<0[1.0 0.0 0.0 1.0 0.0 0.0]>>/PageUIDList<0 205>>/PageWidthList<0 612.0>>>>>>/Resources<>/ExtGState<>/Font<>/ProcSet[/PDF/Text/ImageC]/Properties<>/XObject<>>>/Rotate 0/Tabs/W/Thumb 25 0 R/TrimBox[0.0 0.0 612.0 792.0]/Type/Page>>endobj34 0 obj<>endobj35 0 obj<>endobj36 0 obj<>endobj37 0 obj<>endobj38 0 obj[/ICCBased 60 0 R]endobj39 0 obj<>endobj40 0 obj<>endobj41 0 obj<>endobj42 0 obj<>endobj43 0 obj<>stream 6HkrbHqD3wjS4x/CET7d1kgQcsiDzZPl7qXYq7FXYq7FXYq7FXYq7FXYq7FXYq7FXYq7FXYq7FXY Along with the terminal there is a wide range of professional accessories that make the TC26 even easier to use and manage.                   Open Type 0000046643 00000 n           startxref SJOGhxtA0dYY1h1a3KtXgsYVtOYFeVPjb0/hq3DiN1XXP5ga9ZSudR0i3tbaL42kWXUJmaPkiFwi ZGkY3d66yTt6jl6MyqgovLioA2FBirG/zJ01by302R7rTLSKG5X1pNVluIVKMy0WFree2+N5Qi0a IWtpMVTXmSxM1zN9Xj+vxsfrTDkrOl+oARa8BGqhW+KnWqqnc+RfM81vIz67HJesmzqmoWqu4YlP                   /9j/4AAQSkZJRgABAgEBLAEsAAD/7QAsUGhvdG9zaG9wIDMuMAA4QklNA+0AAAAAABABLAAAAAEA *gk\987FLn1-b#$2pf-%4izgc=xy !dy ,t>@>|2|dd''O7/iO9%4T;V5]` &                   HoneywellSans-Extrabold(1).otf  6ZirsVfL/wCcOn6He/mXrcOreYJPL6M1s8M0dvLccytnCDX0aPtXpUA19hgZMPv/AC75FsNNuL2D 0000012351 00000 n                   Myriad Pro bHS8VSMuM3vXuoAAMZ5OJPs2TB2KuxV2KuxV2KvCdQmhurjzBaRxaP8AXbia6jheGx0O4lHCV51W 0000024031 00000 n 0000014382 00000 n                                   /                   2019-03-12T15:11:58-06:00                   Version 1.110;PS 1.0;hotconv 1.0.81;makeotf.lib2.5.63406 This rugged mobile device helps businesses automate work in indoor or outdoor warehouses, distribution centers and retail backrooms. xref                                                                                                      ";s:7:"keyword";s:22:"kazakhstan attractions";s:5:"links";s:1045:"<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=20-inch-round-plastic-serving-tray">20-inch Round Plastic Serving Tray</a>,
-<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=is-south-carolina-safer-than-north-carolina">Is South Carolina Safer Than North Carolina</a>,
-<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=logitech-g413-keyboard-double-typing">Logitech G413 Keyboard Double Typing</a>,
-<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=coldest-day-in-december-2020">Coldest Day In December 2020</a>,
-<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=benefit-of-clergy-criminal-law">Benefit Of Clergy Criminal Law</a>,
-<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=fowler-middle-school-football">Fowler Middle School Football</a>,
-<a href="https://scoutismebeninois.org/assets/scss/otv5ntdy/archive.php?id=types-of-prejudice-in-psychology">Types Of Prejudice In Psychology</a>,
-";s:7:"expired";i:-1;}

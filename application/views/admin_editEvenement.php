@@ -18,7 +18,7 @@
 		</select>
 		<input value="<?php echo $evenement[0]['titre'] ?>" required="" placeholder="Titre de l'evenement" class="selection" type="text" name="titre">
 		<input value="<?php echo $evenement[0]['dateEvenement'] ?>" required="" placeholder="Titre de l'evenement" class="selection" type="date" name="dateEvenement">
-		<textarea required="" name="contenu" class="selection" placeholder="Saisissez le contenu" rows="5"><?php echo $evenement[0]['titre'] ?></textarea>
+		<textarea required="" name="contenu" class="selection" placeholder="Saisissez le contenu" rows="5"><?php echo htmlspecialchars($evenement[0]['contenu']) ?></textarea>
 		<input class="selection" type="submit" value ="Modifier">
 	</form>
 </center>

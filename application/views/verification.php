@@ -34,15 +34,15 @@
 
 								<br><br>
 
-								<input style="margin-top: 20px; width:99%; border:none; padding-bottom:05px; padding-top:05px;	 border-bottom: solid 1px black;"  name="find" placeholder="Nom">
+								<input style="margin-top: 20px; width:99%; border:none; padding-bottom:05px; padding-top:05px;	 border-bottom: solid 1px black;"  name="nom" placeholder="Nom">
 
 								<br><br>
 
-								<input style="margin-top: 20px; width:99%; border:none; padding-bottom:05px; padding-top:05px;	 border-bottom: solid 1px black;"  name="find" placeholder="Prénom">
+								<input style="margin-top: 20px; width:99%; border:none; padding-bottom:05px; padding-top:05px;	 border-bottom: solid 1px black;"  name="prenom" placeholder="Prénom">
 
 								<br><br>
 
-								<select style="margin-top: 20px; width:99%; border:none; padding-bottom:05px; padding-top:05px;	 border-bottom: solid 1px black;">
+								<select name="annee" style="margin-top: 20px; width:99%; border:none; padding-bottom:05px; padding-top:05px;	 border-bottom: solid 1px black;">
 									<option value=""> -- Année de cotisation -- </option>
 				                    <?php
 				                      for ($i=date('Y')+3; $i > 2021; $i--) {
@@ -71,8 +71,6 @@
 					$cotisation = $cotisation[0];
 				?>
 				<h3 class="mb-30">Chèr(e) <?php echo $cotisation['prenom']." ".$cotisation['nom'] ?>, <br><br> <span class="fa fa-hand-peace-o"></span> Votre reçu est authentique </h3>
-				<?
-			?>
 					<div class="progress-table">
 						<h4 style="display: inline;">Date de Paiement : </h4> <?php echo $cotisation['datePaiement']; ?><br>
 						<h4 style="display: inline;">N° de Transaction : </h4> 00<?php echo $cotisation['idCotisation']; ?><br><br>
@@ -100,7 +98,7 @@
 						<li>- Vous faites bien la différence entre le chiffre zéro et la lettre "O"</li>
 					</ol>
 
-					Besoin d'aide? <a target="_blank" href="https://wa.me/22940168496?text=Bonjour, Je n'arrive pas à authentifier mon reçu dont le numéro est le suivant :<?php echo $_GET['find'] ?> ">Cliquez ici pour</a> envoyez un message whatsapp à l'administrateur du système pour plus d'information. <br><br><br>
+					Besoin d'aide? <a target="_blank" href="https://wa.me/22940168496?text=Bonjour, Je n'arrive pas à authentifier mon reçu dont le numéro est le suivant :<?php echo htmlspecialchars(urlencode($_GET['find'])) ?> ">Cliquez ici pour</a> envoyez un message whatsapp à l'administrateur du système pour plus d'information. <br><br><br>
 
 					<?php
 					}
@@ -119,15 +117,15 @@
 
 							<br><br>
 
-							<input style="margin-top: 20px; width:99%; border:none; padding-bottom:05px; padding-top:05px;	 border-bottom: solid 1px black;"  name="find" placeholder="Nom">
+							<input style="margin-top: 20px; width:99%; border:none; padding-bottom:05px; padding-top:05px;	 border-bottom: solid 1px black;"  name="nom" placeholder="Nom">
 
 							<br><br>
 
-							<input style="margin-top: 20px; width:99%; border:none; padding-bottom:05px; padding-top:05px;	 border-bottom: solid 1px black;"  name="find" placeholder="Prénom">
+							<input style="margin-top: 20px; width:99%; border:none; padding-bottom:05px; padding-top:05px;	 border-bottom: solid 1px black;"  name="prenom" placeholder="Prénom">
 
 							<br><br>
 
-							<select style="margin-top: 20px; width:99%; border:none; padding-bottom:05px; padding-top:05px;	 border-bottom: solid 1px black;">
+							<select name="annee" style="margin-top: 20px; width:99%; border:none; padding-bottom:05px; padding-top:05px;	 border-bottom: solid 1px black;">
 								<option value=""> -- Année de cotisation -- </option>
 			                    <?php
 			                      for ($i=date('Y')+3; $i > 2021; $i--) {

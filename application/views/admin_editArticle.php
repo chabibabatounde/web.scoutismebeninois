@@ -17,7 +17,7 @@
 			?>
 		</select>
 		<input value="<?php echo $article[0]['titre'] ?>" required="" placeholder="Titre de l'article" class="selection" type="text" name="titre">
-		<textarea required="" name="contenu" class="selection" placeholder="Saisissez le contenu" rows="5"><?php echo $article[0]['titre'] ?></textarea>
+		<textarea required="" name="contenu" class="selection" placeholder="Saisissez le contenu" rows="5"><?php echo htmlspecialchars($article[0]['contenu']) ?></textarea>
 		<input class="selection" type="submit" value ="Modifier">
 	</form>
 </center>

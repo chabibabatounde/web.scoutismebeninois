@@ -74,7 +74,6 @@ class Collecte extends CI_Controller {
 			$variables = initSession("Payer sa cotisation annuelle");
 			$this->load->model('Cotisation_model', 'Cotisation');
 			$variables['cotisation']=$this->Cotisation->getFromTransat($transactionId);
-			$cotisation = $variables['cotisation'][0];
 			if(sizeof($variables['cotisation'])==1){
 				$variables['cotisation'] = $variables['cotisation'][0];
 				$this->load->view('cotisation_success',$variables);
@@ -93,7 +92,6 @@ class Collecte extends CI_Controller {
 			$variables = initSession("Payer sa cotisation annuelle");
 			$this->load->model('Cotisation_model', 'Cotisation');
 			$variables['cotisation']=$this->Cotisation->getFromTransat($transactionId);
-			$cotisation = $variables['cotisation'][0];
 			if(sizeof($variables['cotisation'])==1){
 				$variables['cotisation'] = $variables['cotisation'][0];
 				$server_output = sendHttpGET("https://stanza.rodolpho-babatounde.net/qrcode/getcode/".$variables['cotisation']['transactionId']."@".$variables['cotisation']['idCotisation']);
