@@ -2,10 +2,26 @@
 
 class Recensement_model extends CI_Model
 {
-	public function regions()
+	// $formulaire = true : sans la région « Non définie » (non proposée dans le formulaire public)
+	public function regions($formulaire = false)
 	{
-		$query = $this->db->query('SELECT * FROM Region ORDER BY nomRegion ASC', array());
+		$sql = 'SELECT * FROM Region';
+		if($formulaire) $sql .= " WHERE TRIM(nomRegion) <> 'Non définie'";
+		$query = $this->db->query($sql.' ORDER BY nomRegion ASC', array());
 		return ($query->result_array());
+	}
+
+	public function regionChoisissable($region)
+	{
+		$query = $this->db->query("SELECT idRegion FROM Region WHERE idRegion = ? AND TRIM(nomRegion) <> 'Non définie'", array($region));
+		return (sizeof($query->result_array()) == 1);
+	}
+
+	// La commune doit appartenir à la région ; une région sans commune rattachée (ex. UAC) accepte toutes les communes
+	public function communeDansRegion($commune, $region)
+	{
+		$query = $this->db->query('SELECT idCommune FROM Commune WHERE idCommune = ? AND (region = ? OR NOT EXISTS (SELECT 1 FROM Commune c2 WHERE c2.region = ?))', array($commune, $region, $region));
+		return (sizeof($query->result_array()) == 1);
 	}
 
 	public function districts($region)
@@ -80,11 +96,12 @@ class Recensement_model extends CI_Model
 			$unite['facebook'],
 		));
 		$idUnite = $this->db->insert_id();
-		$this->db->query('INSERT INTO EncadrementUnite (unite, chefUnite, adjoint, assistant1, assistant2) VALUES (?,?,?,?,?)',
+		$this->db->query('INSERT INTO EncadrementUnite (unite, chefUnite, adjoint, telephoneAdjoint, assistant1, assistant2) VALUES (?,?,?,?,?,?)',
 		array(
 			$idUnite,
 			$unite['chefUnite'],
 			$unite['adjoint'],
+			$unite['telephoneAdjoint'],
 			$unite['assistant1'],
 			$unite['assistant2'],
 		));
@@ -97,7 +114,7 @@ class Recensement_model extends CI_Model
 
 	public function liste($region = 0)
 	{
-		$sql = 'SELECT Unite.*, EncadrementUnite.chefUnite, EncadrementUnite.adjoint, EncadrementUnite.assistant1, EncadrementUnite.assistant2,
+		$sql = 'SELECT Unite.*, EncadrementUnite.chefUnite, EncadrementUnite.adjoint, EncadrementUnite.telephoneAdjoint, EncadrementUnite.assistant1, EncadrementUnite.assistant2,
 				Region.nomRegion, District.nomDistrict, Branche.intituleBranche, Commune.nomCommune, Arrondissement.nomArrondissement
 			FROM Unite
 			LEFT JOIN EncadrementUnite ON EncadrementUnite.unite = Unite.idUnite

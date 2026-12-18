@@ -21,6 +21,9 @@
 				<div class="col-lg-9">
 					<h2 class="contact-title">Recensement des unités au Scoutisme Béninois</h2>
 					<p>Remplissez les 4 étapes du formulaire. Les champs marqués d'une <strong>*</strong> sont obligatoires.</p>
+					<div class="alert alert-warning note-importante">
+						<strong>Note importante :</strong> La participation à ce recensement constitue une démarche purement statistique et administrative ; elle ne vaut en aucun cas reconnaissance tacite des unités scoutes enregistrées.
+					</div>
 
 					<div class="etapes">
 						<div class="etape active" data-etape="1">1. Localisation</div>
@@ -82,7 +85,7 @@
 											<?php
 											foreach ($communes as $commune) {
 											?>
-											<option value="<?php echo $commune['idCommune'] ?>"><?php echo htmlspecialchars($commune['nomCommune']) ?></option>
+											<option value="<?php echo $commune['idCommune'] ?>" data-region="<?php echo $commune['region'] ?>"><?php echo htmlspecialchars($commune['nomCommune']) ?></option>
 											<?php
 											}
 											?>
@@ -159,13 +162,18 @@
 										<input class="form-control RegistraForm" id="email" name="email" type="email" maxlength="255" placeholder="Adresse e-mail">
 									</div>
 								</div>
-								<!--div class="col-md-12">
+								<div class="col-md-6">
 									<div class="form-group">
-										<label class="champ" for="adjoint"><i class="fa fa-user-plus"></i> Adjoint(e) Chef/Cheftaine d'Unité</label>
-										<input class="form-control RegistraForm" id="adjoint" name="adjoint" type="hidden" maxlength="255" placeholder="Nom et prénoms">
+										<label class="champ" for="adjoint"><i class="fa fa-user-plus"></i> Chef / Cheftaine d'unité adjoint.e</label>
+										<input class="form-control RegistraForm" id="adjoint" name="adjoint" type="text" maxlength="255" placeholder="Nom et prénoms">
 									</div>
-								</div-->
-								<input class="form-control RegistraForm" id="adjoint" name="adjoint" type="hidden" maxlength="255" placeholder="Nom et prénoms">
+								</div>
+								<div class="col-md-6">
+									<div class="form-group">
+										<label class="champ" for="telephoneAdjoint"><i class="fa fa-phone"></i> Téléphone Chef/Cheftaine d'unité adjoint.e</label>
+										<input class="form-control RegistraForm" id="telephoneAdjoint" name="telephoneAdjoint" type="tel" pattern="\+?[0-9 ]{8,20}" placeholder="Numéro de téléphone">
+									</div>
+								</div>
 
 								<div class="col-md-6">
 									<div class="form-group">
@@ -203,6 +211,7 @@
 								</div>
 								<div class="row ligne"><div class="col-md-12"><strong><i class="fa fa-user"></i>Chef d'unité</strong> : <span class="field" data-champ="chefUnite"></span></div></div>
 								<div class="row ligne"><div class="col-md-12"><strong><i class="fa fa-user"></i>Adjoint(e)</strong> : <span class="field" data-champ="adjoint"></span></div></div>
+								<div class="row ligne"><div class="col-md-12"><strong><i class="fa fa-phone"></i>Téléphone adjoint(e)</strong> : <span class="field" data-champ="telephoneAdjoint"></span></div></div>
 								<div class="row ligne">
 									<div class="col-md-6"><strong><i class="fa fa-user-plus"></i>1er(e) Assistant(e)</strong> : <span class="field" data-champ="assistant1"></span></div>
 									<div class="col-md-6"><strong><i class="fa fa-user-plus"></i>2eme Assistant(e)</strong> : <span class="field" data-champ="assistant2"></span></div>
@@ -220,7 +229,7 @@
 					<div class="navigation">
 						<button type="button" class="secondary-btn" id="prevBtn" style="display: none;"><i class="fa fa-arrow-left"></i> Précédent</button>
 						<button type="button" class="primary-btn" id="nextBtn">Suivant <i class="fa fa-arrow-right"></i></button>
-						<button type="button" class="primary-btn" id="submitBtn" style="display: none;"><i class="fa fa-check"></i> Valider</button>
+						<button type="button" class="primary-btn" id="submitBtn" style="display: none;" disabled title="Cochez d'abord la case d'attestation"><i class="fa fa-check"></i> Valider</button>
 					</div>
 				</div>
 			</div>
@@ -247,7 +256,21 @@
 			select.niceSelect("update");
 		}
 
+		// Toutes les communes (chargées dans la page) : on n'affiche que celles de la région choisie
+		var toutesCommunes = $("#commune option").filter(function () { return this.value != ""; }).map(function () {
+			return { idCommune: this.value, nomCommune: $(this).text(), region: $(this).data("region") };
+		}).get();
+
+		function filtrerCommunes(region) {
+			var liste = toutesCommunes.filter(function (c) { return c.region == region; });
+			// Région sans commune rattachée (ex. Université d'Abomey-Calavi) : toutes les communes
+			if (liste.length == 0) liste = toutesCommunes;
+			remplirSelect("commune", liste, "idCommune", "nomCommune", "Choisir la commune");
+			remplirSelect("arrondissement", [], "", "", "Choisir l'arrondissement");
+		}
+
 		$("#region").on("change", function () {
+			filtrerCommunes(this.value);
 			if (this.value == "") { remplirSelect("district", [], "", "", "Choisir votre district"); return; }
 			remplirSelect("district", [], "", "", "Chargement...");
 			$.getJSON(URL_DISTRICTS + this.value, function (liste) {
@@ -306,6 +329,7 @@
 				email: $("#email").val(),
 				chefUnite: $("#chefUnite").val(),
 				adjoint: $("#adjoint").val(),
+				telephoneAdjoint: $("#telephoneAdjoint").val(),
 				assistant1: $("#assistant1").val(),
 				assistant2: $("#assistant2").val()
 			};
@@ -335,8 +359,13 @@
 			afficherPage(pageActuelle - 1);
 		});
 
+		// Le bouton Valider reste inactif tant que l'attestation n'est pas cochée
+		$("#acceptTerms").on("change", function () {
+			$("#submitBtn").prop("disabled", !this.checked);
+		});
+
 		$("#submitBtn").on("click", function () {
-			if (!pageValide(4)) return;
+			if (!$("#acceptTerms").is(":checked") || !pageValide(4)) return;
 			var bouton = $(this);
 			bouton.prop("disabled", true);
 			$("#erreurs").hide();

@@ -6,7 +6,7 @@ class Recensement extends CI_Controller {
 	{
 		$variables = initSession("Recensement des unités au Scoutisme Béninois");
 		$this->load->model('Recensement_model','Recensement');
-		$variables['regions'] = $this->Recensement->regions();
+		$variables['regions'] = $this->Recensement->regions(true);
 		$variables['communes'] = $this->Recensement->communes();
 		$variables['branches'] = $this->Recensement->branches();
 		// Jeton anti-envoi frauduleux (CSRF) : vérifié dans enregistrer()
@@ -65,12 +65,15 @@ class Recensement extends CI_Controller {
 			'telephone' => $texte('telephone'),
 			'email' => $texte('email'),
 			'adjoint' => $texte('adjoint'),
+			'telephoneAdjoint' => $texte('telephoneAdjoint'),
 			'assistant1' => $texte('assistant1'),
 			'assistant2' => $texte('assistant2'),
 		);
 
 		$erreurs = [];
 		if(!$this->Recensement->districtDansRegion($unite['district'], $unite['region'])) $erreurs[] = "Région ou district invalide.";
+		if(!$this->Recensement->regionChoisissable($unite['region'])) $erreurs[] = "Région invalide.";
+		if(!$this->Recensement->communeDansRegion($unite['commune'], $unite['region'])) $erreurs[] = "Cette commune n'appartient pas à la région choisie.";
 		if(!$this->Recensement->arrondissementDansCommune($unite['arrondissement'], $unite['commune'])) $erreurs[] = "Commune ou arrondissement invalide.";
 		if(!$this->Recensement->brancheExiste($unite['branche'])) $erreurs[] = "Branche invalide.";
 		if($unite['quartier']=="") $erreurs[] = "Le village / quartier est obligatoire.";
@@ -79,6 +82,7 @@ class Recensement extends CI_Controller {
 		if($unite['effectifFemme'] + $unite['effectifHomme'] == 0) $erreurs[] = "L'effectif total ne peut pas être nul.";
 		if($unite['chefUnite']=="") $erreurs[] = "Le nom du chef / de la cheftaine d'unité est obligatoire.";
 		if($unite['telephone']=="" OR !preg_match('/^[0-9 +().-]{8,20}$/', $unite['telephone'])) $erreurs[] = "Le téléphone est invalide.";
+		if($unite['telephoneAdjoint']!="" AND !preg_match('/^[0-9 +().-]{8,20}$/', $unite['telephoneAdjoint'])) $erreurs[] = "Le téléphone de l'adjoint(e) est invalide.";
 		if($unite['email']!="" AND !filter_var($unite['email'], FILTER_VALIDATE_EMAIL)) $erreurs[] = "L'adresse e-mail est invalide.";
 		if(!isset($_POST['acceptTerms'])) $erreurs[] = "Vous devez attester l'exactitude des informations.";
 
@@ -144,11 +148,11 @@ class Recensement extends CI_Controller {
 		header('Content-Disposition: attachment; filename="recensement_unites_'.date('Y-m-d').'.csv"');
 		$sortie = fopen('php://output', 'w');
 		fwrite($sortie, "\xEF\xBB\xBF"); // BOM pour les accents dans Excel
-		fputcsv($sortie, array('Unité','Branche','Région','District','Commune','Arrondissement','Quartier','Filles','Garçons','Total','Chef d\'unité','Téléphone','E-mail','Adjoint(e)','1er assistant','2e assistant','Facebook','Date'), ';');
+		fputcsv($sortie, array('Unité','Branche','Région','District','Commune','Arrondissement','Quartier','Filles','Garçons','Total','Chef d\'unité','Téléphone','E-mail','Adjoint(e)','Téléphone adjoint(e)','1er assistant','2e assistant','Facebook','Date'), ';');
 		foreach ($unites as $u) {
 			fputcsv($sortie, array($u['nomUnite'], $u['intituleBranche'], $u['nomRegion'], $u['nomDistrict'], $u['nomCommune'], $u['nomArrondissement'], $u['quartier'],
 				$u['effectifFemme'], $u['effectifHomme'], $u['effectifFemme'] + $u['effectifHomme'],
-				$u['chefUnite'], $u['telephone'], $u['email'], $u['adjoint'], $u['assistant1'], $u['assistant2'], $u['facebook'], $u['dateRecensement']), ';');
+				$u['chefUnite'], $u['telephone'], $u['email'], $u['adjoint'], $u['telephoneAdjoint'], $u['assistant1'], $u['assistant2'], $u['facebook'], $u['dateRecensement']), ';');
 		}
 		fclose($sortie);
 	}

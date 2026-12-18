@@ -58,7 +58,7 @@ foreach ($statistiques as $s) { $totalUnites += $s['unites']; $totalFilles += $s
 			<td><?php echo $u['effectifHomme'] ?></td>
 			<td><?php echo htmlspecialchars($u['chefUnite']) ?></td>
 			<td><?php echo htmlspecialchars($u['telephone']) ?><br><small><?php echo htmlspecialchars($u['email']) ?></small></td>
-			<td><small><?php echo htmlspecialchars(implode(' / ', array_filter(array($u['adjoint'], $u['assistant1'], $u['assistant2'])))) ?></small></td>
+			<td><small><?php echo htmlspecialchars(implode(' / ', array_filter(array(trim($u['adjoint'].($u['telephoneAdjoint']!='' ? ' ('.$u['telephoneAdjoint'].')' : '')), $u['assistant1'], $u['assistant2'])))) ?></small></td>
 			<td><small><?php echo $u['dateRecensement'] ? $showDate($u['dateRecensement']) : '' ?></small></td>
 		</tr>
 		<?php } ?>
