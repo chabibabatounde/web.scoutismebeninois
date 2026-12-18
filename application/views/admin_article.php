@@ -181,7 +181,14 @@
     }
 
     function crop() {
-	    $("#coover-img").cropper('getCroppedCanvas').toBlob(function(blob) {
+	    // Image redimensionnée (max 1600x1200) et encodée en JPEG : sinon le navigateur
+	    // envoie un PNG pleine résolution (~30 Mo) qui dépasse post_max_size sur le serveur
+	    $("#coover-img").cropper('getCroppedCanvas', {
+	        maxWidth: 1600,
+	        maxHeight: 1200,
+	        fillColor: '#fff',
+	        imageSmoothingQuality: 'high'
+	    }).toBlob(function(blob) {
 	        var fd = new FormData();
 	        fd.append('categorie', $('#categorie').val());
 	        fd.append('couverture', $('#couverture').val());
@@ -263,7 +270,7 @@
 	            }, 20000);
 	        });
 	        */
-	    });
+	    }, 'image/jpeg', 0.85);
 	}
 </script>
 	<script src="<?php echo js_url('form'); ?>"></script>

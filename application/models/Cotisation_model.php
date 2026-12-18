@@ -27,6 +27,11 @@ class Cotisation_model extends CI_Model
 		return ($query->result_array());
 	}
 
+	public function getFromActiveTransat($id){
+		$query = $this->db->query('SELECT * FROM Cotisation, Region, District where Cotisation.status=1 AND Cotisation.transactionId = ? AND Cotisation.region = Region.idRegion AND Cotisation.district = District.idDistrict  ORDER BY idCotisation DESC LIMIT 1 ', array($id));
+		return ($query->result_array());
+	}
+
 	public function getAll(){
 		$query = $this->db->query('SELECT * FROM Cotisation, Region, District where Cotisation.status=1 AND Cotisation.region = Region.idRegion AND Cotisation.district = District.idDistrict  ORDER BY datePaiement DESC', array());
 		return ($query->result_array());
