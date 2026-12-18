@@ -1,0 +1,9 @@
+# Adresses sans "index.php" (Apache / XAMPP). Sur le serveur nginx, l'équivalent est try_files.
+<IfModule mod_rewrite.c>
+	RewriteEngine On
+	# Les fichiers et dossiers qui existent (images, css, js...) sont servis tels quels
+	RewriteCond %{REQUEST_FILENAME} !-f
+	RewriteCond %{REQUEST_FILENAME} !-d
+	# Tout le reste passe par CodeIgniter ; les anciens liens /index.php/... marchent toujours
+	RewriteRule ^(.*)$ index.php/$1 [L]
+</IfModule>

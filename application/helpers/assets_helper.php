@@ -30,7 +30,7 @@ if ( ! function_exists('img_url')){
 }
 if ( ! function_exists('lien')){
 	function lien($controler, $method){
-		return urlDeBase() . 'index.php/' . $controler."/".$method ;
+		return urlDeBase() . $controler."/".$method ;
 	}
 }
 if ( ! function_exists('lib_url')){
