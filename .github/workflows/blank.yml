@@ -37,3 +37,5 @@ jobs:
             git fetch origin
             git checkout $BRANCH
             git pull origin $BRANCH
+            sudo chgrp -R www-data assets/img/news assets/piecejointe
+            sudo chmod 775 assets/img/news assets/piecejointe
