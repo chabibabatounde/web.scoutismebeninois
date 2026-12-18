@@ -211,7 +211,8 @@
 	        const xhr = new XMLHttpRequest();
 			xhr.open(
 				'POST', 
-				"<?php echo lien('Web','articles/index')?>",
+				// URL relative : même origine que la page (évite le blocage http/https ou domaine différent)
+				"<?php echo parse_url(lien('Web','articles/index'), PHP_URL_PATH)?>",
 				true
 				);
 			xhr.send(fd);
@@ -227,11 +228,12 @@
 		            */
 
                 } else {
-                    alert(xhr.statusText);
+                    alert('Erreur serveur ' + xhr.status + ' : ' + xhr.statusText);
+                    console.log(xhr.responseText);
                 }
             };
             xhr.onerror = function() {
-                alert('Request failed');
+                alert('Request failed (requête bloquée ou connexion interrompue, voir la console du navigateur)');
             };
 			
 	        /*

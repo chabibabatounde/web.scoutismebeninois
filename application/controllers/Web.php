@@ -16,11 +16,23 @@ class Web extends CI_Controller {
       CURLOPT_HTTPHEADER => array("Content-Type: application/octet-stream")
   ));
 
+  curl_setopt($request, CURLOPT_CONNECTTIMEOUT, 10);
+  curl_setopt($request, CURLOPT_TIMEOUT, 30);
   $response = curl_exec($request);
+  curl_close($request);
   $response_data = json_decode($response, true);
 
-  $compressed_url = $response_data["output"]["url"];
-  file_put_contents($output, file_get_contents($compressed_url));
+  // Si l'API de compression échoue (quota, réseau, clé invalide), on garde l'image d'origine
+  $ok = false;
+  if(isset($response_data["output"]["url"])){
+    $data = @file_get_contents($response_data["output"]["url"]);
+    if($data !== false){
+      $ok = (file_put_contents($output, $data) !== false);
+    }
+  }
+  if(!$ok){
+    copy($input, $output);
+  }
   }
 
 
@@ -71,6 +83,7 @@ class Web extends CI_Controller {
 				if(isset($_POST['categorie'])){
 					$basename = getcwd().'/assets/img/news/';
 				    $name = date("siHdmYmdHis").".jpg";
+				    $couverture = $name;
 				    $source = $basename.$name;
 				    // print_r($_FILES['coover-input']);
 				    if(move_uploaded_file($_FILES['coover-input']["tmp_name"], $source)){
@@ -93,8 +106,10 @@ class Web extends CI_Controller {
 					    		$fichiers[] =  "pj-".$name;
 					    	}
 					    }
-				    	$this->Article->add($_POST, $name, $fichiers);
+				    	$this->Article->add($_POST, $couverture, $fichiers);
 						echo ('Article ajouté!<br>');
+				    }else{
+						echo ("Erreur : impossible d'enregistrer l'image de couverture (droits d'écriture sur assets/img/news ?)<br>");
 				    }
 				}
 				$variables['articles']= $this->Article->getAll();
