@@ -55,35 +55,28 @@
 								</li>
 								<li>
 									<?php
+										// Compteur de visites : en cas de problème de fichier (droits...), on ne l'affiche pas
+										// au lieu de bloquer la fin de la page (scripts JS, menu).
 										try{
-											if(file_exists('compteur_visites.txt')){
-												$compteur_f = fopen('compteur_visites.txt', 'r+');
-												$compte = fgets($compteur_f);
-											}
-											else{
-												$compteur_f = fopen('compteur_visites.txt', 'a+');
-												$compte = 0;
-											}
-											$now = time();
-											if(isset($_SESSION['compteur_de_visite'])){
-												if($now > $_SESSION['compteur_de_visite']) {
+											$compteur_f = @fopen('compteur_visites.txt', file_exists('compteur_visites.txt') ? 'r+' : 'a+');
+											if($compteur_f !== false){
+												$compte = intval(fgets($compteur_f));
+												$now = time();
+												if(!isset($_SESSION['compteur_de_visite']) OR $now > $_SESSION['compteur_de_visite']){
 													$_SESSION['compteur_de_visite'] = $now + 300;
 													$compte++;
-													fseek($compteur_f, 0);
-													fputs($compteur_f, $compte);
+													if(flock($compteur_f, LOCK_EX)){
+														ftruncate($compteur_f, 0);
+														fseek($compteur_f, 0);
+														fputs($compteur_f, $compte);
+														flock($compteur_f, LOCK_UN);
+													}
 												}
+												echo "<a href='#'>".($compte+1)." visites depuis le 25/01/2022 </a>";
+												fclose($compteur_f);
 											}
-											else{
-												$_SESSION['compteur_de_visite'] = $now + 300;
-												$compte++;
-												fseek($compteur_f, 0);
-												fputs($compteur_f, $compte);
-											}
-											echo "<a href='#'>".($compte+1)." visites depuis le 25/01/2022 </a>";
-											fclose($compteur_f);
 										}
-										catch (Exception $e) {
-
+										catch (Throwable $e) {
 										}
 									?>
 								</li>

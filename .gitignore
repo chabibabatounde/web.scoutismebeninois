@@ -1,3 +1,6 @@
 application/config/database.php
 application/helpers/assets_helper.php
 compteur_visites.txt
+
+# Mots de passe en clair des comptes CDS/CSR : ne jamais versionner ni déployer
+sql/identifiants_validation_recensement.csv

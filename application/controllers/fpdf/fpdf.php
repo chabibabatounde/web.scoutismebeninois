@@ -1027,8 +1027,8 @@ protected function _dochecks()
 	// Check mbstring overloading
 	if(ini_get('mbstring.func_overload') & 2)
 		$this->Error('mbstring overloading must be disabled');
-	// Ensure runtime magic quotes are disabled
-	if(get_magic_quotes_runtime())
+	// Ensure runtime magic quotes are disabled (fonction dépréciée en PHP 7.4, supprimée en PHP 8)
+	if(PHP_VERSION_ID < 70400 && function_exists('get_magic_quotes_runtime') && get_magic_quotes_runtime())
 		@set_magic_quotes_runtime(0);
 }
 
